@@ -8,6 +8,10 @@ A prototype can be disposable. A product with real users, personal information o
 
 ## Start here
 
+If you're learning on your own, begin with Chapters 1 and 2. You'll trace one click through a web app and turn an idea into a plan you can check. Both exercises work on paper; you don't need an agent, an account, or a paid service. Try each exercise before opening its suggested answer. If you already have a project, do the exercise once with the fake invoice tracker, then repeat it with a small feature from your own project.
+
+The numbered chapters give you one route through the material. Some are still short reference guides while the self-paced lessons are being expanded.
+
 1. [Foundations and mental models](guides/01-foundations.md)
 2. [Planning and effective prompting](guides/02-planning.md)
 3. [Choosing tools and architecture](guides/03-stack.md)
@@ -36,6 +40,8 @@ A prototype can be disposable. A product with real users, personal information o
 Discover → Define → Design → Plan → Build → Verify → Release → Iterate.
 
 Build one end-to-end feature at a time. Review the diff, run checks, and commit before moving on. If a check cannot run, record that limitation rather than claiming success.
+
+See the [handbook development plan](PLAN.md) for what has been expanded and what still needs work.
 
 ## For educators
 
