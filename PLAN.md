@@ -1,0 +1,35 @@
+# Self-paced handbook: editorial plan
+
+The handbook teaches readers to make and verify software decisions with help from agents. It should work for someone studying alone, with no paid tools and no live personal data. Terms should be introduced when they explain something the reader can see or decide. Separate the ability to read the public repository from permission to redistribute the text: do not claim a reuse license without confirming it with the maintainer.
+
+## Progress
+
+| Chapter | Current status | Next editorial move |
+|---|---|---|
+| 1. Foundations | Expanded for independent study | Revisit the request-flow diagram in GitHub and align terms with the glossary. |
+| 2. Planning | Expanded for independent study | Carry the acceptance criteria and uncertain-save example into the worked project. |
+| 3. Stack | Short guide | Compare no backend, managed backend, and custom server for the same project; add a decision exercise and a portability check. |
+| 4. Data | Short guide | Model ownership, dates, currency, and constraints using invented rows; distinguish stored facts from derived status. |
+| 5. Workflow | Short guide | Walk through a small branch, diff, and handoff; practice permission choices before agent execution. |
+| 6. Verification | Short guide | Turn criteria into evidence; add a benign debugging lab, Git checkpoints, and a manual/automated test decision. |
+| 7. Security | Short guide | Explain boundaries, secrets, basic access policy, dependencies, and privacy using defensive examples and invented data. |
+| 8. Release | Short guide | Add accessible UI checks, release gates, recovery practice, budget controls, and ownership after launch. |
+
+The first pass starts with a single question: what does “Invoice saved” actually prove? Chapters 1 and 2 follow it from the browser to the data store and then back into planning. Keep the same example through the remaining chapters unless a different example is needed for a specific idea. The starter example and templates predate this expanded path and still need an alignment pass. Add a no-cost capstone plus an answer key once Chapters 3–8 can support it.
+
+## Research log
+
+- [MDN: Overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview) supports separating the client request, server response, and app-specific storage decisions. A success banner is not independent proof of persistence.
+- [MDN: Browser developer tools](https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools) documents the Network inspector and console. These can provide observations, not access to the server's private state by themselves.
+- [Cucumber: Gherkin reference](https://cucumber.io/docs/gherkin/reference/) documents Given/When/Then as context, action, and observable result. No test framework is required for the handbook's paper exercise.
+- [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow) documents branches, commits and PRs; continue with the Git project documentation when expanding Chapters 5–6. Keep application data recovery distinct from source recovery.
+- [GitHub diagram support](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams) and [Mermaid flowchart syntax](https://mermaid.js.org/syntax/flowchart.html) support the diagram format. Keep a plain-text equivalent alongside every teaching diagram.
+- [Research review](resources/research-review.md) records the source report's limitations. Verify version-specific provider behavior, recommendations, and prices against current primary documentation before publishing any claim about them.
+
+## Before calling a section ready
+
+1. Read it as a beginner: can you explain what could fail, how you'd notice, and what to do next without asking an agent for the answer?
+2. Check claims against primary sources and make the supporting links easy to find. Label teaching simplifications and distinguish a provider example from a general rule.
+3. Try the exercise as written. Include a suggested answer and a way to assess a different valid answer. Use synthetic data, not production credentials or services.
+4. Check relative links and the GitHub-rendered diagrams. Keep examples consistent across chapters, the glossary and the capstone. For runnable examples, report what actually ran and any limitations.
+5. Keep changes reviewable on a handbook feature branch. Update this plan with what was learned, the next coherent unit and any unresolved decision. Do not merge or publish on the default branch without maintainer review.
