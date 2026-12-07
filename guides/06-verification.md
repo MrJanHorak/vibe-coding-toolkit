@@ -55,4 +55,6 @@ It needed a case where the label must appear as well as a case where it must not
 
 **Sources:** [Playwright best practices](https://playwright.dev/docs/best-practices) covers user-visible behavior and test isolation, [MDN's browser developer tools guide](https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools) explains Console and Network, and [GitHub's status checks documentation](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/collaborating-on-repositories-with-code-quality-features/about-status-checks) explains checks associated with commits.
 
+**Optional extension:** [Try a small agent eval](../examples/invoice-tracker-agent-evals.md). Instead of testing the app, judge whether an agent can distinguish useful evidence from a merely green check. [Anthropic's guide to agent evals](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) explains how tasks, trials and scoring fit together.
+
 **Next:** [Protect data and limit what the app can do](07-security.md).

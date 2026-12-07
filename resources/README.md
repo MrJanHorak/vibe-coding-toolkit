@@ -34,4 +34,4 @@
 8. [Playwright](https://playwright.dev/docs/intro) — browser testing.
 9. [AGENTS.md](https://agents.md/) and [MCP](https://modelcontextprotocol.io/) — agent workflows.
 10. [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) — accessibility.
-
+11. [Anthropic: Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) — tasks, trials and graders; use with the [paper exercise](../examples/invoice-tracker-agent-evals.md).
