@@ -1,6 +1,6 @@
 # Worked documents: one invoice feature from brief to release
 
-These are filled-out examples, not blank forms. Read them after the [capstone](invoice-tracker-capstone.md) if you want to make the release decision yourself first. They describe a fictional shared app. No app, accounts, hosting, or passing tests are implied.
+These are filled-out examples, not blank forms. Read them after the [capstone](invoice-tracker-capstone.md) if you want to make the release decision yourself first. They describe a fictional shared app. No app, accounts, hosting, or passing tests are implied. If you're adapting these for your own project, start with the [template guide](../templates/README.md).
 
 ## Product requirements document
 

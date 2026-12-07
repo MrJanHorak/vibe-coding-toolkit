@@ -24,6 +24,7 @@ Follow the chapters in order if you're new to the subject. Each one teaches a de
 ## Put it into practice
 
 - [Lifecycle checklists](checklists/README.md)
+- [How to use the templates](templates/README.md): choose the right document and check whether your draft is useful.
 - [Initial prompt](templates/INITIAL_PROMPT.md)
 - [Product requirements](templates/PRD.md)
 - [Agent instructions](templates/AGENTS.md)
