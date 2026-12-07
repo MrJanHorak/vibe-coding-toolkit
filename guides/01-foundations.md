@@ -1,30 +1,73 @@
 # 1. Foundations and mental models
 
-Vibe coding originally described a style of accepting generated code without closely inspecting it. AI-assisted engineering instead treats generated changes as contributions requiring verification. The distinction matters more as stakes rise.
+Imagine you ask an agent to build an invoice tracker. A minute later there's a form, a Save button and a green banner that says “Invoice saved.” It looks convincing. But does the invoice survive a reload? Could another account see it? What happens if the connection drops just as you click Save?
 
-## Understand the moving parts
+You don't need to know how to implement all of that yet. You do need to know that these are different questions, and that a polished screen answers none of them on its own. This is the difference between accepting plausible output and using an agent to help you build something reliable. The agent can propose changes and help check them. You decide what counts as good evidence.
 
-- Frontend: the interface running on a user's device; assume users can inspect or modify its requests.
-- Backend: trusted application logic, authentication checks and authorization decisions.
-- Database: persistent records and constraints.
-- API: a contract for exchanging requests and responses.
-- Hosting: infrastructure running or serving the application.
-- Git: history of source changes, not a backup of live data.
+## Follow one click through the system
 
-A typical request moves from browser to API to database and back. A managed database may also offer a browser-facing API; its authorization policies must protect the data.
+In a typical web app, the **frontend** is the part the user interacts with. It collects the form values and displays a result. The **backend** handles the request and applies rules: does this person have permission, and are these values acceptable? A **database** gives the app somewhere to keep records beyond the life of a page. An **API** is an interface with agreed inputs and outputs; here the browser uses it to ask the app to create an invoice.
 
-## Match the process to risk
+```mermaid
+flowchart LR
+    A["Browser: submit form"] --> B["API: receive request"]
+    B --> C{"Signed in, allowed, and valid?"}
+    C -->|No| D["Return an error; do not save"]
+    C -->|Yes| E["Database: try to store invoice"]
+    E --> F{"Write confirmed?"}
+    F -->|Yes| G["Return success"]
+    F -->|Known failure| H["Return an error"]
+    D --> I["Browser: show the result"]
+    G --> I
+    H --> I
+```
 
-| Project | Minimum approach |
-|---|---|
-| Disposable learning demo | Fake data, no privileged keys, local or isolated hosting |
-| Internal tool | Access rules, tests, approved services, ownership and recovery |
-| Public product | Threat model, abuse controls, monitored deployment, backups and maintenance |
-| Sensitive or regulated product | Qualified review and organizational approval before real data |
+In words: the browser asks, the application checks, and the database attempts the write. Only after a confirmed write should this app say the invoice was saved. If the browser loses the response, the outcome may be unknown: a missing confirmation is not proof that nothing was written. That distinction matters when a retry could create a second invoice. We'll turn it into a requirement in [Chapter 2](02-planning.md).
 
-Prototype risky assumptions with a throwaway spike. Never connect that spike to production credentials. Measure success against a user outcome, not the number of generated screens.
+The boxes are responsibilities, not a shopping list. One service can provide more than one, and some apps call a managed data API directly rather than running their own application server. In that case the provider's access rules must enforce what each user can do. A browser can provide a helpful early warning, but the rule protecting the data cannot depend on the browser being honest. A static portfolio, by contrast, might not need a database or any custom backend at all.
 
-Agents can generate plausible but wrong code, invent dependencies, misunderstand ownership, or declare tests passed without running them. Treat output as a proposal. Ask the agent to explain changes in language you understand; seek a qualified reviewer if you cannot assess a high-stakes decision.
+## Know which copy you're looking at
 
-Read: [Simon Willison on vibe coding](https://simonwillison.net/2025/Mar/19/vibe-coding/), [MDN learning path](https://developer.mozilla.org/en-US/docs/Learn_web_development).
+**Local** usually means the copy running on your own computer. A **preview** is a separately reachable copy, often for review. **Production** is the one people rely on. These copies may look identical while having different settings, data, and consequences. Before an agent runs a command that changes records, have it identify the environment and make sure it's using test data and isolated credentials. A preview label does not guarantee isolation.
 
+**Hosting** is how people reach the running app. **Git** records versions of source files so you can review or recover the code. If you restore yesterday's source files, yesterday's invoices do not automatically come back. Ask separately how you would recover code, configuration and data.
+
+## Decide how much proof you need
+
+A disposable demo with invented records is a good place to learn. If it forgets an invoice, the cost is a reset. If a business relies on it to know who hasn't paid, missing records can cost real money. Before inviting others in, learn who can see or change data, show that the important workflows work beyond your own account, and decide who responds when something goes wrong. If you can't assess a high-stakes decision involving sensitive records or payments, get qualified help before using real data.
+
+An experiment can also be the *right* answer. If you don't yet know whether an invoice tracker solves a real problem, a paper mockup or a disposable test may answer that more cheaply than a hosted app. Use fake records and no production credentials either way.
+
+## Try it: What does “saved” prove?
+
+No software setup needed. Read these observations about an imaginary app: the green banner appears, the invoice remains after a refresh, and it appears in a new browser session signed in as the same fake user. For each observation, write down what it supports, what it doesn't establish, and one next check you'd want before relying on the app.
+
+<details>
+<summary>Suggested reasoning</summary>
+
+The banner proves the interface displayed a message. The refresh is stronger, but the browser could still be reading from local storage. Seeing the invoice in a fresh session with no previous local data supports the idea that the app can retrieve it outside the original session. It still doesn't show that a different fake user is denied or that records can be recovered after data loss. For a real release, I'd ask for evidence of a successful server-side write and retrieval, then check access as a second test user.
+
+</details>
+
+**Ask an agent, without giving it write access:**
+
+> Trace the paper design for submitting one fake invoice. Describe what each part receives, what it decides, and what the user sees if it fails. Tell me where you are stating a fact about the design and where you are making an assumption. Propose one check I can do myself. Don't write code or connect to a real service.
+
+### Check your understanding
+
+1. Why doesn't a green success banner establish that an invoice was written?
+2. Which parts of the diagram would be unnecessary for a static portfolio?
+3. What question would you ask before letting an agent run a command that changes stored data?
+
+<details>
+<summary>Compare your answers</summary>
+
+1. Rendering a banner and writing a record are separate actions; the UI could show success without confirmation.
+2. A static portfolio generally needs a browser and hosting to serve files, but no invoice API, write logic, or application database.
+3. Which environment and credentials will the command use, and what records can it change? Use isolated test data while learning.
+
+</details>
+
+**Sources and further reading:** [MDN's overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview) explains requests and responses; [MDN's guide to developer tools](https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools) shows how to see them. [Simon Willison's discussion of vibe coding](https://simonwillison.net/2025/Mar/19/vibe-coding/) gives context for the term.
+
+**Next:** [Turn an idea into a plan you can check](02-planning.md).
