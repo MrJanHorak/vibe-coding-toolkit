@@ -70,4 +70,6 @@ Signing in tells you who Eli is, not what he can do. Verify the record is unchan
 
 **Sources and further reading:** [OWASP authorization](https://cheatsheetseries.owasp.org/cheatsheets/Authorization_Cheat_Sheet.html), [input validation](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html), [logging](https://cheatsheetseries.owasp.org/cheatsheets/Logging_Cheat_Sheet.html) and [secrets management](https://cheatsheetseries.owasp.org/cheatsheets/Secrets_Management_Cheat_Sheet.html). [GitHub's guide to removing sensitive data](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository) explains why credential rotation and history cleanup solve different problems.
 
+**Optional:** [Compare authorization rules and where they can be enforced](authorization-options.md).
+
 **Next:** [Prepare to release, respond and recover](08-release.md).

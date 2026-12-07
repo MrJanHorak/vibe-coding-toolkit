@@ -39,6 +39,10 @@ Follow the chapters in order if you're new to the subject. Each one teaches a de
 
 ## Optional: go deeper
 
+- [Choose an authorization approach](guides/authorization-options.md): work out who can do what and where to enforce it.
+- [Choose a deployment platform](guides/deployment-options.md): compare static hosting, functions, services and workers based on what you’re shipping.
+- [Design for growth without guessing](guides/scalability.md): find the first bottleneck and decide what the app should do when it gets busy.
+
 - [Worked invoice tracker documents](examples/invoice-tracker-worked-documents.md): a filled-out PRD, architecture decision, data model, and verification and release checklist.
 - [Evaluate an agent's review](examples/invoice-tracker-agent-evals.md): score how well an agent judges the evidence, or work the cases by hand. No setup required.
 
