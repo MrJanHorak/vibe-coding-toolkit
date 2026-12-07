@@ -71,6 +71,6 @@ Code export may omit data, identity, uploads and configuration. A local-only ver
 
 **Sources and further reading:** [MDN's introduction to server-side development](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Introduction), [SQLite's guidance on when to use it](https://www.sqlite.org/whentouse.html), and [Supabase's row-level security documentation](https://supabase.com/docs/guides/database/postgres/row-level-security) as one example of a managed data API's policy model.
 
-**Optional:** [Compare deployment options by workload](deployment-options.md).
+**Optional:** [Compare deployment options by workload](deployment-options.md) and [write a scalability decision](scalability.md).
 
 **Next:** [Decide what the app stores and what it calculates](04-data.md).
