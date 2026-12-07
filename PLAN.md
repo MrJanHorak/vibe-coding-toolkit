@@ -60,6 +60,10 @@ Added a short guide beside the templates. It explains when to use each document,
 
 Two optional guides cover common access models, where policies run, and how to match deployment models to workloads. They use fictional cases and verified links to OWASP, standards documentation and official provider docs. Provider examples are not endorsements or pricing promises. Keep links and provider-specific details current before using them to make a deployment decision.
 
+## Scalability extension
+
+Added a short lesson on defining workload and capacity, measuring bottlenecks, choosing a bounded response to overload, and checking cost. The queue calculation is a paper model, not benchmark evidence. Links to Google SRE, Microsoft and Cloud Run document the underlying practices and one provider example.
+
 ## Before calling a section ready
 
 1. Read it as a beginner: can you explain what could fail, how you'd notice, and what to do next without asking an agent for the answer?
