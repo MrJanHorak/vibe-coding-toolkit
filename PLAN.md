@@ -10,14 +10,18 @@ The handbook teaches readers to make and verify software decisions with help fro
 | 2. Planning | Expanded for independent study | Carry the acceptance criteria and uncertain-save example into the worked project. |
 | 3. Stack | Expanded for independent study | Revisit the architecture diagram in GitHub and carry the trade-offs into the workflow lesson. |
 | 4. Data | Expanded for independent study | Carry the sample record rules into verification and the capstone; keep the distinction between schema rules and access policy explicit. |
-| 5. Workflow | Short guide | Walk through a small branch, diff, and handoff; practice permission choices before agent execution. |
-| 6. Verification | Short guide | Turn criteria into evidence; add a benign debugging lab, Git checkpoints, and a manual/automated test decision. |
+| 5. Workflow | Expanded for independent study | Carry the sample diff and narrowly scoped agent permissions into the capstone. |
+| 6. Verification | Expanded for independent study | Turn the due-date paper lab into an optional offline runnable exercise; don't require setup for the main path. |
 | 7. Security | Short guide | Explain boundaries, secrets, basic access policy, dependencies, and privacy using defensive examples and invented data. |
 | 8. Release | Short guide | Add accessible UI checks, release gates, recovery practice, budget controls, and ownership after launch. |
 
-The first pass starts with a single question: what does “Invoice saved” actually prove? Chapters 1 and 2 follow it from the browser to the data store and then back into planning. Keep the same example through the remaining chapters unless a different example is needed for a specific idea. The starter example now links to the architecture choices and fake invoice records. The remaining chapters and templates still need an alignment pass. Add a no-cost capstone plus an answer key once Chapters 3–8 can support it.
+The first pass starts with a single question: what does “Invoice saved” actually prove? Chapters 1 and 2 follow it from the browser to the data store and then back into planning. Keep the same example through the remaining chapters unless a different example is needed for a specific idea. The starter example now links to the architecture choices and fake invoice records. The remaining chapters and templates still need an alignment pass. Next: defensive design, privacy, and recovery after release. Add a no-cost capstone plus an answer key once Chapters 3–8 can support it.
 
 ## Research log
+
+- [Git diff](https://git-scm.com/docs/git-diff), [Git status](https://git-scm.com/docs/git-status) and [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow) support the staged/unstaged distinctions and review workflow. A summary is not a diff; a diff is not a test result.
+- [Playwright best practices](https://playwright.dev/docs/best-practices) supports user-visible checks and isolation. [GitHub status checks](https://docs.github.com/en/pull-requests/reference/status-checks) distinguishes reported check results for commits from broader release readiness. The three worked date cases were checked independently: the correct comparison passes all three, an inclusive comparison fails the due-today case, and hiding the label fails the overdue case.
+- [The MCP specification](https://modelcontextprotocol.io/specification/latest) defines the tool and context interface. Repository guidance remains separate from enforceable permissions.
 
 - Revisited the original *Vibe Coding Toolkit and Checklist* as a map of topics. Keep benchmark percentages out of lessons unless the original study and its scope support a specific teaching point; cite primary sources rather than publishing the research draft.
 - [SQLite's suitability guide](https://www.sqlite.org/whentouse.html) supports a local or small server option without implying it fits every deployment. [Supabase's policy documentation](https://supabase.com/docs/guides/database/postgres/row-level-security) illustrates a managed data API, table grants, row rules and privileged bypass.
