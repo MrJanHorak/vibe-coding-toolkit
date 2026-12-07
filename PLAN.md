@@ -2,20 +2,24 @@
 
 The handbook teaches readers to make and verify software decisions with help from agents. It should work for someone studying alone, with no paid tools and no live personal data. Terms should be introduced when they explain something the reader can see or decide. Separate the ability to read the public repository from permission to redistribute the text: do not claim a reuse license without confirming it with the maintainer.
 
+## Review status
+
+The eight-chapter beginner path and paper capstone are ready for maintainer review. Checked the chapter sequence, relative links, exercise and answer-key consistency, and the four Mermaid previews in GitHub (Chapters 1, 2, 3 and 5). This was a documentation and paper-exercise review; no live app was deployed or tested.
+
 ## Progress
 
 | Chapter | Current status | Next editorial move |
 |---|---|---|
-| 1. Foundations | Expanded for independent study | Revisit the rendered request-flow diagram in GitHub. |
+| 1. Foundations | Expanded for independent study | Request-flow diagram rendered and checked. |
 | 2. Planning | Expanded for independent study | Carry the acceptance criteria and uncertain-save example into the worked project. |
-| 3. Stack | Expanded for independent study | Revisit the architecture diagram in GitHub and carry the trade-offs into the workflow lesson. |
+| 3. Stack | Expanded for independent study | Architecture diagram rendered and checked; further worked alternatives are optional. |
 | 4. Data | Expanded for independent study | Carry the sample record rules into verification and the capstone; keep the distinction between schema rules and access policy explicit. |
 | 5. Workflow | Expanded for independent study | Carry the sample diff and narrowly scoped agent permissions into the capstone. |
-| 6. Verification | Expanded for independent study | Turn the due-date paper lab into an optional offline runnable exercise; don't require setup for the main path. |
+| 6. Verification | Expanded for independent study | Optional follow-up: turn the due-date paper lab into an offline runnable exercise. |
 | 7. Security | Expanded for independent study | Carry the permissions matrix and privacy review into the capstone; keep practice offline or isolated. |
 | 8. Release | Expanded for independent study | Carry the accessibility, safe-retry and recovery checks into the no-cost capstone. |
 
-The first pass starts with a single question: what does “Invoice saved” actually prove? Chapters 1 and 2 follow it from the browser to the data store and then back into planning. Keep the same example through the remaining chapters unless a different example is needed for a specific idea. The starter example now links to the architecture choices and fake invoice records. The eight chapters, README, and capstone are in place. The first review pass clarified the self-paced entry point, added worked pointers to the requirements, architecture and data templates, and extended the glossary. The no-cost capstone and answer key are now linked from the README and invoice example. It asks readers to review a green but insufficient test, reason through access and uncertain-save cases, and make a release decision. A paper walkthrough confirmed that the earlier lessons cover the capstone's decisions on persistence, access, retries, keyboard use and recovery; Chapter 8 now links directly to the capstone. The remaining validation is a visual check of the four rendered diagrams in GitHub.
+The first pass starts with a single question: what does “Invoice saved” actually prove? Chapters 1 and 2 follow it from the browser to the data store and then back into planning. Keep the same example through the remaining chapters unless a different example is needed for a specific idea. The starter example now links to the architecture choices and fake invoice records. The eight chapters, README, and capstone are in place. The first review pass clarified the self-paced entry point, added worked pointers to the requirements, architecture and data templates, and extended the glossary. The no-cost capstone and answer key are now linked from the README and invoice example. It asks readers to review a green but insufficient test, reason through access and uncertain-save cases, and make a release decision. A paper walkthrough confirmed that the earlier lessons cover the capstone's decisions on persistence, access, retries, keyboard use and recovery; Chapter 8 now links directly to the capstone. The four rendered diagrams have now been checked in GitHub.
 
 ## Research log
 
