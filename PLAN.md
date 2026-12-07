@@ -8,16 +8,20 @@ The handbook teaches readers to make and verify software decisions with help fro
 |---|---|---|
 | 1. Foundations | Expanded for independent study | Revisit the request-flow diagram in GitHub and align terms with the glossary. |
 | 2. Planning | Expanded for independent study | Carry the acceptance criteria and uncertain-save example into the worked project. |
-| 3. Stack | Short guide | Compare no backend, managed backend, and custom server for the same project; add a decision exercise and a portability check. |
-| 4. Data | Short guide | Model ownership, dates, currency, and constraints using invented rows; distinguish stored facts from derived status. |
+| 3. Stack | Expanded for independent study | Revisit the architecture diagram in GitHub and carry the trade-offs into the workflow lesson. |
+| 4. Data | Expanded for independent study | Carry the sample record rules into verification and the capstone; keep the distinction between schema rules and access policy explicit. |
 | 5. Workflow | Short guide | Walk through a small branch, diff, and handoff; practice permission choices before agent execution. |
 | 6. Verification | Short guide | Turn criteria into evidence; add a benign debugging lab, Git checkpoints, and a manual/automated test decision. |
 | 7. Security | Short guide | Explain boundaries, secrets, basic access policy, dependencies, and privacy using defensive examples and invented data. |
 | 8. Release | Short guide | Add accessible UI checks, release gates, recovery practice, budget controls, and ownership after launch. |
 
-The first pass starts with a single question: what does “Invoice saved” actually prove? Chapters 1 and 2 follow it from the browser to the data store and then back into planning. Keep the same example through the remaining chapters unless a different example is needed for a specific idea. The starter example and templates predate this expanded path and still need an alignment pass. Add a no-cost capstone plus an answer key once Chapters 3–8 can support it.
+The first pass starts with a single question: what does “Invoice saved” actually prove? Chapters 1 and 2 follow it from the browser to the data store and then back into planning. Keep the same example through the remaining chapters unless a different example is needed for a specific idea. The starter example now links to the architecture choices and fake invoice records. The remaining chapters and templates still need an alignment pass. Add a no-cost capstone plus an answer key once Chapters 3–8 can support it.
 
 ## Research log
+
+- Revisited the original *Vibe Coding Toolkit and Checklist* as a map of topics. Keep benchmark percentages out of lessons unless the original study and its scope support a specific teaching point; cite primary sources rather than publishing the research draft.
+- [SQLite's suitability guide](https://www.sqlite.org/whentouse.html) supports a local or small server option without implying it fits every deployment. [Supabase's policy documentation](https://supabase.com/docs/guides/database/postgres/row-level-security) illustrates a managed data API, table grants, row rules and privileged bypass.
+- [PostgreSQL constraints](https://www.postgresql.org/docs/current/ddl-constraints.html) distinguish row validity, required values and foreign keys; these do not establish caller permissions. [PostgreSQL transactions](https://www.postgresql.org/docs/current/tutorial-transactions.html) explain grouped operations. [Stripe's currency documentation](https://docs.stripe.com/currencies) gives counterexamples to a universal two-decimal assumption; its API conventions are not the handbook's accounting rules.
 
 - [MDN: Overview of HTTP](https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview) supports separating the client request, server response, and app-specific storage decisions. A success banner is not independent proof of persistence.
 - [MDN: Browser developer tools](https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools) documents the Network inspector and console. These can provide observations, not access to the server's private state by themselves.
