@@ -36,6 +36,11 @@ Follow the chapters in order if you're new to the subject. Each one teaches a de
 - [Glossary and learning resources](resources/README.md)
 - [Research review and limitations](resources/research-review.md)
 
+## Optional: go deeper
+
+- [Worked invoice tracker documents](examples/invoice-tracker-worked-documents.md): a filled-out PRD, architecture decision, data model, and verification and release checklist.
+- [Evaluate an agent's review](examples/invoice-tracker-agent-evals.md): score how well an agent judges the evidence, or work the cases by hand. No setup required.
+
 ## The loop
 
 Discover → Define → Design → Plan → Build → Verify → Release → Iterate.
