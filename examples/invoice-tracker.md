@@ -29,3 +29,4 @@ Accounts A and B in the worked records are Mara and Eli, respectively, in [Chapt
 ## Independent or classroom exercise
 First, draft the plan and schema on paper and explain where input is validated and who can read it. Check your reasoning against the worked rows in Chapter 4. If you also build a test app, implement on a branch, run checks, and use the PR to record the results. Demonstrate the two-account check in the isolated app and describe a recovery plan. Do not use real client information.
 
+When you're ready to put the pieces together, try the [no-setup capstone](invoice-tracker-capstone.md) before opening its answer key.
