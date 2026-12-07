@@ -32,6 +32,7 @@ The numbered chapters give you one route through the material. Some are still sh
 - [Data model](templates/DATA_MODEL.md)
 - [Design brief](templates/DESIGN.md)
 - [Worked example: invoice tracker](examples/invoice-tracker.md)
+- [Capstone: Would you release this invoice tracker?](examples/invoice-tracker-capstone.md) (no setup required; includes an answer key)
 - [Glossary and learning resources](resources/README.md)
 - [Research review and limitations](resources/research-review.md)
 
