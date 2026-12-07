@@ -48,6 +48,10 @@ The first pass starts with a single question: what does “Invoice saved” actu
 
 The answer key distinguishes what the supplied handoff claims from what the observed results show. The release exercise requires safe retry for this specific product, without treating identical invoice fields as evidence of duplication. The capstone is a paper exercise, not a claim that the fictional app or its restore procedure has been tested. The Android article's review-capacity insight informed the option to critique a bounded change; Android tooling and multi-agent orchestration are not prerequisites.
 
+## Optional intermediate extension
+
+Added a worked set of invoice documents (PRD, architecture decision, data model, and verification/release checklist) and a paper eval of an agent's evidence review. Each uses the existing invoice example and leaves the core reading path intact. [Anthropic's agent eval guide](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) supports the distinction among task, trial and scoring; the four fictional reports illustrate those concepts without requiring a tool or claiming benchmark results. A runnable local lab remains optional follow-up work.
+
 ## Before calling a section ready
 
 1. Read it as a beginner: can you explain what could fail, how you'd notice, and what to do next without asking an agent for the answer?
