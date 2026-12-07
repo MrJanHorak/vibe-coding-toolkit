@@ -15,7 +15,7 @@ The handbook teaches readers to make and verify software decisions with help fro
 | 7. Security | Expanded for independent study | Carry the permissions matrix and privacy review into the capstone; keep practice offline or isolated. |
 | 8. Release | Expanded for independent study | Carry the accessibility, safe-retry and recovery checks into the no-cost capstone. |
 
-The first pass starts with a single question: what does “Invoice saved” actually prove? Chapters 1 and 2 follow it from the browser to the data store and then back into planning. Keep the same example through the remaining chapters unless a different example is needed for a specific idea. The starter example now links to the architecture choices and fake invoice records. The remaining chapters and templates still need an alignment pass. Next: a no-cost capstone plus an answer key, followed by a full beginner-path read-through, template alignment and visual diagram checks.
+The first pass starts with a single question: what does “Invoice saved” actually prove? Chapters 1 and 2 follow it from the browser to the data store and then back into planning. Keep the same example through the remaining chapters unless a different example is needed for a specific idea. The starter example now links to the architecture choices and fake invoice records. The remaining chapters and templates still need an alignment pass. The no-cost capstone and answer key are now linked from the README and invoice example. It asks readers to review a green but insufficient test, reason through access and uncertain-save cases, and make a release decision. Next: a full beginner-path read-through, template alignment and visual diagram checks.
 
 ## Research log
 
@@ -39,6 +39,10 @@ The first pass starts with a single question: what does “Invoice saved” actu
 - [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow) documents branches, commits and PRs; continue with the Git project documentation when expanding Chapters 5–6. Keep application data recovery distinct from source recovery.
 - [GitHub diagram support](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams) and [Mermaid flowchart syntax](https://mermaid.js.org/syntax/flowchart.html) support the diagram format. Keep a plain-text equivalent alongside every teaching diagram.
 - [Research review](resources/research-review.md) records the source report's limitations. Verify version-specific provider behavior, recommendations, and prices against current primary documentation before publishing any claim about them.
+
+## Capstone review notes
+
+The answer key distinguishes what the supplied handoff claims from what the observed results show. The release exercise requires safe retry for this specific product, without treating identical invoice fields as evidence of duplication. The capstone is a paper exercise, not a claim that the fictional app or its restore procedure has been tested. The Android article's review-capacity insight informed the option to critique a bounded change; Android tooling and multi-agent orchestration are not prerequisites.
 
 ## Before calling a section ready
 
