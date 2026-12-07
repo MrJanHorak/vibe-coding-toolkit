@@ -52,6 +52,10 @@ The answer key distinguishes what the supplied handoff claims from what the obse
 
 Added a worked set of invoice documents (PRD, architecture decision, data model, and verification/release checklist) and a paper eval of an agent's evidence review. Each uses the existing invoice example and leaves the core reading path intact. [Anthropic's agent eval guide](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) supports the distinction among task, trial and scoring; the four fictional reports illustrate those concepts without requiring a tool or claiming benchmark results. A runnable local lab remains optional follow-up work.
 
+## Template guidance
+
+Added a short guide beside the templates. It explains when to use each document, how to judge the result, and how the worked example traces a requirement to evidence. Keep the guidance separate from the copyable forms.
+
 ## Before calling a section ready
 
 1. Read it as a beginner: can you explain what could fail, how you'd notice, and what to do next without asking an agent for the answer?
