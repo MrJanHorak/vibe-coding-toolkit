@@ -20,6 +20,8 @@ First, write down the longest time an operation may take, whether it needs an op
 
 Before release, verify a preview cannot write to production, check the important workflow, and make sure you can see errors without logging sensitive values. Decide who can roll back a build and how you'd recover data separately. The [release chapter](08-release.md) gives a fuller walkthrough.
 
+If you expect a traffic spike, see [Design for growth without guessing](scalability.md) for what to measure and how to choose between a queue, more capacity, or accepting less work.
+
 ## Try it: Same website, two jobs
 
 A web page accepts an invented clip and requests a render that can take several minutes. What would you compare before deciding where to deploy it? What would you measure before choosing GPU hosting?
