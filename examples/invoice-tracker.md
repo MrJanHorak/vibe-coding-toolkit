@@ -11,16 +11,20 @@ User 1 → many invoices. Invoice: id, owner_id, client_name, amount_minor, curr
 
 ## Acceptance matrix
 
+Accounts A and B in the worked records are Mara and Eli, respectively, in [Chapter 7](../guides/07-security.md).
+
 | Scenario | Expected |
 |---|---|
 | Signed-in A submits valid invoice | Saved and visible after reload |
 | Negative amount | Rejected, no record created |
-| A submits twice | Defined duplicate behavior, no accidental extra invoice |
+| A retries the same attempt, if the design promises safe retry | Only one record for that attempt |
+| A deliberately makes a new attempt with the same invoice fields | A distinct invoice is allowed |
 | B requests A's invoice | Denied or no disclosure |
 | Signed-out visitor requests invoice | Denied |
 | Past due and unpaid | Overdue label |
 | Due today | Not overdue |
-| Database unavailable | Clear error, retry possible |
+| App confirms the save failed before any write | No new record; explain failure and offer a retry when available |
+| Save result is unknown because the confirmation was lost | Explain uncertainty and let A check the list before trying again; see [Chapter 8](../guides/08-release.md) |
 
 ## Independent or classroom exercise
 First, draft the plan and schema on paper and explain where input is validated and who can read it. Check your reasoning against the worked rows in Chapter 4. If you also build a test app, implement on a branch, run checks, and use the PR to record the results. Demonstrate the two-account check in the isolated app and describe a recovery plan. Do not use real client information.
