@@ -6,7 +6,7 @@ The handbook teaches readers to make and verify software decisions with help fro
 
 | Chapter | Current status | Next editorial move |
 |---|---|---|
-| 1. Foundations | Expanded for independent study | Revisit the request-flow diagram in GitHub and align terms with the glossary. |
+| 1. Foundations | Expanded for independent study | Revisit the rendered request-flow diagram in GitHub. |
 | 2. Planning | Expanded for independent study | Carry the acceptance criteria and uncertain-save example into the worked project. |
 | 3. Stack | Expanded for independent study | Revisit the architecture diagram in GitHub and carry the trade-offs into the workflow lesson. |
 | 4. Data | Expanded for independent study | Carry the sample record rules into verification and the capstone; keep the distinction between schema rules and access policy explicit. |
@@ -15,7 +15,7 @@ The handbook teaches readers to make and verify software decisions with help fro
 | 7. Security | Expanded for independent study | Carry the permissions matrix and privacy review into the capstone; keep practice offline or isolated. |
 | 8. Release | Expanded for independent study | Carry the accessibility, safe-retry and recovery checks into the no-cost capstone. |
 
-The first pass starts with a single question: what does “Invoice saved” actually prove? Chapters 1 and 2 follow it from the browser to the data store and then back into planning. Keep the same example through the remaining chapters unless a different example is needed for a specific idea. The starter example now links to the architecture choices and fake invoice records. The remaining chapters and templates still need an alignment pass. The no-cost capstone and answer key are now linked from the README and invoice example. It asks readers to review a green but insufficient test, reason through access and uncertain-save cases, and make a release decision. Next: a full beginner-path read-through, template alignment and visual diagram checks.
+The first pass starts with a single question: what does “Invoice saved” actually prove? Chapters 1 and 2 follow it from the browser to the data store and then back into planning. Keep the same example through the remaining chapters unless a different example is needed for a specific idea. The starter example now links to the architecture choices and fake invoice records. The eight chapters, README, and capstone are in place. The first review pass clarified the self-paced entry point, added worked pointers to the requirements, architecture and data templates, and extended the glossary. The no-cost capstone and answer key are now linked from the README and invoice example. It asks readers to review a green but insufficient test, reason through access and uncertain-save cases, and make a release decision. Next: finish the end-to-end read-through and rendered diagram checks.
 
 ## Research log
 
