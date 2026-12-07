@@ -2,6 +2,13 @@
 
 | Term | Meaning |
 |---|---|
+| Acceptance criterion | An observable outcome that tells you whether a requirement was met |
+| Assertion | A specific result a test expects to find |
+| Branch | A distinct line of Git work |
+| Diff | The actual differences between two versions or states |
+| Idempotent retry | Repeating the same identified attempt has no additional effect; a deliberate new attempt can still create a new record |
+| Rollback | Returning to an earlier build or configuration; not necessarily restoring stored records |
+| Restore | Recovering data from an earlier backup or recovery point |
 | API | Contract for communicating between systems |
 | CRUD | Create, read, update, delete |
 | AuthN / AuthZ | Identity verification / permission checks |
