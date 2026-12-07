@@ -65,4 +65,6 @@ An empty list is a valid result; a load failure means the result isn't known. A 
 
 **Sources and further reading:** [W3C accessibility first checks](https://www.w3.org/WAI/test-evaluate/preliminary/) and [WCAG 2.2](https://www.w3.org/TR/WCAG22/); [Stripe's idempotent request documentation](https://docs.stripe.com/api/idempotent_requests) illustrates how one provider identifies attempts, not how every API works; [PostgreSQL backup and restore](https://www.postgresql.org/docs/current/backup.html) describes recovery options for one database. Before release, adapt the [toolkit checklists](../checklists/README.md) to the risks of your project.
 
+**Optional:** [Compare deployment platforms by workload](deployment-options.md).
+
 **Next:** [Try the capstone: Would you release this invoice tracker?](../examples/invoice-tracker-capstone.md) You can decide from the evidence on paper; you don't need a running app.
