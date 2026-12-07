@@ -10,7 +10,7 @@ A prototype can be disposable. A product with real users, personal information o
 
 If you're learning on your own, begin with Chapters 1 and 2. You'll trace one click through a web app and turn an idea into a plan you can check. Both exercises work on paper; you don't need an agent, an account, or a paid service. Try each exercise before opening its suggested answer. If you already have a project, do the exercise once with the fake invoice tracker, then repeat it with a small feature from your own project.
 
-The numbered chapters give you one route through the material. Some are still short reference guides while the self-paced lessons are being expanded.
+Follow the chapters in order if you're new to the subject. Each one teaches a decision you'll make again in the capstone. The main path is paper-first; the templates and further reading are there when you need them, not homework to finish first.
 
 1. [Foundations and mental models](guides/01-foundations.md)
 2. [Planning and effective prompting](guides/02-planning.md)
@@ -19,7 +19,7 @@ The numbered chapters give you one route through the material. Some are still sh
 5. [Agent context and development workflow](guides/05-workflow.md)
 6. [Testing, debugging and Git](guides/06-verification.md)
 7. [Security and privacy](guides/07-security.md)
-8. [UI, deployment and maintenance](guides/08-release.md)
+8. [Release, accessibility and recovery](guides/08-release.md)
 
 ## Put it into practice
 
@@ -46,7 +46,7 @@ See the [handbook development plan](PLAN.md) for what has been expanded and what
 
 ## For educators
 
-Use the invoice example as a classroom exercise. Ask learners to explain the data model, demonstrate a two-account authorization test, review a pull request, and describe recovery before deploying. Assess understanding and evidence, not just visual polish.
+Use the capstone as a paper review in class or as a take-home exercise. Ask learners to defend their release decision before showing the answer key. If the class also builds an isolated test app, learners can demonstrate the two-account check there. Assess understanding and evidence, not just visual polish.
 
 Adapted from a Gemini Deep Research report supplied by Jan Horak, with editorial corrections and selected primary-source checks. This is educational guidance, not a guarantee of application security. See the research review for scope.
 
