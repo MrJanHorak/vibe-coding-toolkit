@@ -46,6 +46,8 @@ For a small practice set, the app might send all three public descriptions with 
 
 When private material is involved, authorization belongs in the trusted application or data service **before** results are provided to the model. A prompt asking it to “only use this user's documents” cannot replace that boundary. Test with separate invented users and records.
 
+**Want to see the pieces in action?** Follow [search and RAG](retrieval-and-rag.md) to understand indexes and embeddings, then try the [small API example](ai-api-example.md) offline or with an optional live model call.
+
 ## Decide what the assistant may do
 
 A helpful way to grow the project is to give the assistant more responsibility only when you can explain and check the new boundary:
@@ -58,6 +60,8 @@ A helpful way to grow the project is to give the assistant more responsibility o
 For example, “Cancel my booking” should not let a model decide who owns the booking. The app must check the actual user and record at the point of action. A confirmation should identify the intended action and target clearly. In a practice environment, check that a denied action leaves the record unchanged and that an authorized action works. Consider retries and duplicate effects for real actions.
 
 An agent can make useful suggestions without access to every service. Limit each tool's permissions, data, and spending or action capacity to what the job requires. A project instruction or model prompt is guidance, not an enforced security control.
+
+For a closer look at choosing and enforcing these boundaries, explore the [autonomy ladder](agent-autonomy.md).
 
 ## When a convincing answer isn't a fact
 

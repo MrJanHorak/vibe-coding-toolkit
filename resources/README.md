@@ -29,6 +29,15 @@ These short definitions are starting points. Follow the links when you need an e
 
 | Term | Plain-language meaning |
 |---|---|
+| Autonomy | How much decision-making or action a system can perform within given boundaries. [Example](../guides/agent-autonomy.md) |
+| Chunk | A piece of a longer document used for retrieval; it should retain useful source details. [Example](../guides/retrieval-and-rag.md) |
+| Context poisoning, distraction, confusion and clash | Patterns where incorrect, excessive, irrelevant or conflicting context can mislead an agent. [Example](../guides/agent-context.md) |
+| Context window | The information a model can consider in a particular request, subject to the tool and model's limits. [Example](../guides/agent-context.md) |
+| Embedding | A numerical representation used to compare content for similarity. [Example](../guides/retrieval-and-rag.md) |
+| Hybrid search | Search that combines approaches, such as keyword and vector search. [Example](../guides/retrieval-and-rag.md) |
+| Index | An organized structure that helps a system find information. [Example](../guides/retrieval-and-rag.md) |
+| Keyword search | Search that matches words or terms in content. [Example](../guides/retrieval-and-rag.md) |
+| Vector database | A system for storing and searching vectors, often with source metadata. [Example](../guides/retrieval-and-rag.md) |
 | Agentic feature | A feature that can use tools or take multiple steps toward a goal, subject to the access it is given. [Example](../guides/building-ai-apps.md) |
 | Backend | Application logic or services that handle work outside the user's interface, such as applying trusted access rules. [Example](../guides/01-foundations.md) |
 | CSS | A language for styling and laying out web content. [Example](../guides/css-and-responsive-design.md) |
@@ -70,6 +79,8 @@ You don't need to finish every course. Choose one that helps with the task you h
 | Practice GitHub's branch and review workflow | [GitHub Hello World](https://docs.github.com/en/get-started/start-your-journey/hello-world) — guided tutorial; GitHub account needed for hands-on steps | While learning to create a branch and pull request. |
 | Practice SQL with small queries | [SQLBolt](https://sqlbolt.com/) — interactive lessons | After the invented records in Chapter 4; start with the first lesson. |
 | Understand and check accessibility | [web.dev Learn Accessibility](https://web.dev/learn/accessibility/welcome) — course and reference | Alongside Chapter 8's keyboard and usability checks. |
+| Trace an AI request and run a small search offline | [Park API example](../guides/ai-api-example.md) — walkthrough and optional live request | After the AI app guide; no account needed for offline mode. |
+| Explore four context failure patterns | [How Long Contexts Fail](https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html) — article | Alongside [agent context](../guides/agent-context.md); compare the claims with your own observations. |
 | Understand retrieval and how it relates to generated answers | [Google Cloud: What is RAG?](https://cloud.google.com/use-cases/retrieval-augmented-generation) — introductory article | After the [AI app guide](../guides/building-ai-apps.md); check its assumptions against your own data and access rules. |
 | Explore prompt injection and possible defenses | [OWASP prompt injection prevention](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html) — technical reference | After the [AI app guide](../guides/building-ai-apps.md); use it as a deeper reference, not a guarantee of prevention. |
 | Practice browser inspection | [MDN browser developer tools](https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools) — guided reading | Alongside the [DevTools side path](../guides/browser-developer-tools.md). |
