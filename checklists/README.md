@@ -1,6 +1,12 @@
 # Lifecycle checklists
 
-Use these as evidence gates, not guarantees. Mark N/A with justification.
+Use these as evidence gates, not guarantees. Choose the sections that fit your project, and mark items that do not apply as N/A with a reason. A checkbox is a reminder to find evidence, not proof by itself.
+
+- **Static practice page:** start with scope, feature review, narrow-screen and keyboard checks. A database migration is N/A if there is no database.
+- **App with accounts or stored data:** add the relevant data, security, release and recovery checks.
+- **App with an AI feature:** use the [AI feature checklist](ai-feature.md) alongside the relevant lifecycle checks.
+
+A small local practice project may not have a staging environment or CI. Record what you checked and what remains untested; apply stronger checks as the project and its risks grow.
 
 ## Before coding
 - [ ] Define user, problem, stakes, scope and non-goals.

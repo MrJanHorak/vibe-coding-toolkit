@@ -32,6 +32,33 @@ The script prints the retrieved descriptions and the prepared request. **It does
 
 Open [the script](../examples/ai-park-demo/park-demo.mjs). Find the fictional `parks` list, the small word-matching search, the `instructions`, and the `input`. The search ranks overlapping words, selects up to two matches and returns none when there are no matches. It does not create embeddings, build a persistent index or use a vector database. Search ties are sorted by name. It is intentionally limited; a production search needs appropriate evaluation and data handling.
 
+### Compare two offline searches
+
+![Cropped terminal output showing River Walk retrieved for the question about shaded benches, with three numbered labels.](../assets/park-search-match.png)
+
+![Cropped terminal output showing no match for the question about sitting in the shade, with three numbered labels.](../assets/park-search-no-match.png)
+
+The numbers mean the same thing in both images:
+
+1. **Retrieved descriptions:** the first search finds River Walk; the second finds none.
+2. **Question:** the words supplied to this search.
+3. **Park descriptions:** the information prepared for the model. In the second image there is no matching description to supply.
+
+Both examples ran offline; neither image shows a generated answer. The screenshots are cropped to remove the local file path; use the commands above from your own copy of the repository.
+
+
+Here is an abbreviated transcript from the same script. You can compare it with your own output:
+
+```text
+Question: Where are shaded benches?
+Retrieved descriptions: River Walk (score 2)
+
+Question: Where can I sit in the shade?
+Retrieved descriptions: none
+```
+
+The first query shares the words “shaded” and “benches” with the River Walk description. The second uses “shade” instead of “shaded,” so this intentionally simple search misses it. Scores are matching-word counts, not a measure of truth. Neither run calls a model.
+
 ## Optional: call a real model
 
 This example uses the **OpenAI Responses API** as one concrete example, not a recommendation that it is the only provider. Follow the [current OpenAI quickstart](https://developers.openai.com/api/docs/quickstart) to create an API account and key, check your available model and current charges, and review the [API pricing](https://developers.openai.com/api/docs/pricing). A ChatGPT subscription and API billing are separate arrangements. A request sends the fictional question and retrieved descriptions to the provider and may incur charges.

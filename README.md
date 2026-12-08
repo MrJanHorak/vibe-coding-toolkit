@@ -14,6 +14,8 @@ You don't have to become an expert engineer before you can build something usefu
 
 A prototype can be disposable. A product with real users, personal information or payments requires engineering discipline. This toolkit is tool-agnostic: use it with an app builder, AI editor or terminal agent.
 
+**Need a quick answer?** Jump to [quick help](resources/quick-help.md), [reusable prompts](resources/quick-prompts.md), or the [checklists](checklists/README.md).
+
 ## Start here
 
 If you're learning on your own, begin with Chapters 1 and 2. You'll trace one click through a web app and turn an idea into a plan you can check. Both exercises work on paper; you don't need an agent, an account, or a paid service. Try each exercise before opening its suggested answer. If you already have a project, do the exercise once with the fake invoice tracker, then repeat it with a small feature from your own project.

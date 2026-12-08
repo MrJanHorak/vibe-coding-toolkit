@@ -6,6 +6,10 @@ Imagine asking a librarian. The librarian finds promising books or passages; you
 
 You can work through the first exercise on paper. The [optional runnable example](ai-api-example.md) uses invented data and needs no account in offline mode.
 
+![A robot librarian offers a visitor illustrated park information cards from a shelf.](../assets/rag-librarian.png)
+
+*The librarian can find a promising card. Someone still needs to check whether it answers the question.*
+
 ## Search, then answer
 
 **Retrieval-augmented generation**, usually shortened to **RAG**, is a pattern: the app retrieves information relevant to a question, adds it to the model's input, and asks the model to respond. It is not the same as retraining the model or giving it permanent memory.
