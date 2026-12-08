@@ -20,8 +20,11 @@ These categories overlap in practice. A framework can include libraries, and pro
 |---|---|---|---|
 | Plain HTML, CSS and JavaScript | Page structure, styling and optional behavior in a browser | A small static park directory or first experiment | Whether it needs persistence, access controls or more complex interactions later |
 | React | JavaScript library for building user interfaces | An interactive interface with reusable components and changing state | How pages are served, where data lives, and where trusted access checks occur |
+| React Native | Framework for building native interfaces using React concepts | A mobile app for Android and/or iOS | Device capabilities, platform-specific testing, build and release steps |
 | Next.js | React framework for web applications | A React project that benefits from its routing, rendering or server-side capabilities | Which features need a server at runtime, how to deploy and secure them, and what the platform costs |
 | Django | Python web framework, commonly used for server-side applications | A data-driven app where Python and its built-in application tools are a good fit | Data model, authorization, deployment, production configuration and which interface approach to use |
+
+For an installable phone app, [React Native](https://reactnative.dev/docs/environment-setup) is another option; it shares React concepts, but its native components and styling differ from the web. The React Native documentation recommends considering a framework such as Expo for new projects. See [mobile apps and publishing](mobile-apps-and-publishing.md) before choosing a distribution route.
 
 React and Next.js are not either/or: Next.js uses React. Django can render HTML itself; it can also provide an API to a separate frontend such as React, but a separate frontend adds integration work and is not mandatory. A Next.js app and a Django app are alternative approaches for some needs; they can also work together if there is a specific reason. None of these choices automatically makes an application secure or ready for real users.
 
@@ -62,5 +65,7 @@ A static page is a reasonable starting point: it meets the described need with f
 </details>
 
 **Learn more:** [React's quick start](https://react.dev/learn), [Next.js documentation](https://nextjs.org/docs), [Django's tutorial](https://docs.djangoproject.com/en/stable/intro/tutorial01/), and [MDN's server-side introduction](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Introduction). Product details and versions change; use the documentation matching the version you actually choose.
+
+**Related:** [CSS and mobile-first design](css-and-responsive-design.md) · [Mobile apps and publishing](mobile-apps-and-publishing.md).
 
 **Return to:** [Choose tools and architecture](03-stack.md) · [What is a server?](what-is-a-server.md) · [First project](first-project.md).
