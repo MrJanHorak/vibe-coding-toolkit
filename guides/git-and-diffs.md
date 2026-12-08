@@ -43,6 +43,8 @@ This diff supports the agent's claim that the notice text changed. It doesn't es
 
 > **Pause and think:** The notice changed in the diff above. What could you see in the browser to check the change, and what would remain unproven?
 
+> **See a real diff:** [VS Code's source-control overview](https://code.visualstudio.com/docs/sourcecontrol/overview) includes a screenshot of staged files beside a comparison. Find the file list, the before side and the after side, then compare them with the example above. Colors and layouts vary; read the actual additions and removals.
+
 ## Review a change in five passes
 
 1. **Remember the request.** What outcome is wanted, and what must remain unchanged?
