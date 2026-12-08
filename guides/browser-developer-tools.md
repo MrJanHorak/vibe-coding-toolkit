@@ -44,6 +44,10 @@ Try adjusting a padding value temporarily. Does the space between the card's tex
 
 ## Check a narrow screen
 
+![Chrome DevTools device toolbar displaying a narrow preview of the fictional park page](../assets/browser-devtools-responsive.png)
+
+*In this Chrome example, the device toolbar is active and the dimensions controls are above the preview. The example page lacks a viewport meta tag, so it appears scaled down: a useful clue to investigate, rather than a finished mobile design.*
+
 In Chrome or Edge, look for **Toggle device toolbar** in DevTools; in Firefox, use **Responsive Design Mode**. Set a narrow viewport and then a wider one. Resize between them and look for:
 
 - Text or buttons clipped at the edge, or unintended horizontal scrolling.
