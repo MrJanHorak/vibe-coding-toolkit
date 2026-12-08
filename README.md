@@ -71,6 +71,9 @@ Choose the next question that fits your project. These are side paths you can vi
 ### Build with AI in your app
 
 - [Build an AI-powered or agentic app](guides/building-ai-apps.md) — plan a useful feature, its boundaries and checks.
+- [How retrieval and RAG work](guides/retrieval-and-rag.md) — follow a question from search to answer.
+- [Try a small AI API request](guides/ai-api-example.md) — explore offline first, then optionally call a model.
+- [Decide how much responsibility an agent gets](guides/agent-autonomy.md) — define its boundaries and checks.
 - [Evaluate a fictional park assistant](examples/park-assistant-evals.md) — practice scoring answers and actions with invented data.
 
 ### Plan and work with your agent

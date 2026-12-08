@@ -62,6 +62,30 @@ A file is not a permission barrier. A sentence saying “do not deploy” does n
 
 A different model can provide an independent perspective, but it can repeat the same assumptions. Compare its claims with your project and checks. Context summaries and persistent memory vary by product; never assume a new session either remembers everything or starts completely blank.
 
+## Four ways context can lead us astray
+
+A conversation can become a messy workbench: an old note sits beside the new plan, an incorrect measurement gets copied, and the tool you need is buried under unrelated projects. These names help describe different problems; they aren't a reliable diagnosis on their own.
+
+| Pattern | What you might notice | What to try |
+|---|---|---|
+| **Context poisoning** | An incorrect assumption enters the conversation or a saved note and is repeated as fact. | Check the claim against the project or another reliable source. Correct the error in saved files and summaries before using them again. |
+| **Context distraction** | A long history appears to pull the agent toward old attempts instead of the current goal. | Make a short, checked handoff focused on the present task. Consider a fresh session; retain relevant evidence and unresolved questions. |
+| **Context confusion** | Unrelated documents, tool descriptions or instructions influence the response or tool choice. | Narrow the task and supply only relevant sources and available tools, while keeping necessary constraints. |
+| **Context clash** | Old and new instructions or sources disagree. | Identify the conflict, check the tool's precedence and which source applies, then update obsolete guidance. A newer date alone doesn't necessarily confer authority. |
+
+A looping agent may also be dealing with an actual bug, the wrong folder, unclear requirements or a failed check. Investigate before deciding context is the cause. Summaries can preserve mistakes, and some tools retain memory or instructions across sessions, so inspect what is carried forward. Use sub-agents or separate runs only when your tool supports them and you can review their handoffs; more agents do not automatically solve a context problem.
+
+**Try it:** A note says “The park site has a database,” but inspection shows only static files. An old plan asks for accounts; your current approved scope says no accounts. The agent keeps adding database code. Which notes need checking, and what would you tell a fresh session?
+
+<details>
+<summary>Compare your reasoning</summary>
+
+The database claim could be poisoning and the two plans could clash. Inspect the actual files and any applicable instruction hierarchy first. Correct the inaccurate note and mark superseded plans clearly; don't delete useful history blindly. Give the next session the verified static-site scope, current task, relevant files and checks. Ask it to inspect before editing, then review what it actually changes.
+
+</details>
+
+**Further reading:** [Drew Breunig: How Long Contexts Fail](https://www.dbreunig.com/2025/06/22/how-contexts-fail-and-how-to-fix-them.html) describes these four patterns and examples. Model behavior differs across tools, tasks and versions.
+
 ## Try it: spot the problem
 
 An agent file for the static guide says, “Always run `npm test` before changing anything. Read DATABASE.md. Never deploy.” The folder has no package manifest or DATABASE.md, and the agent has access to a production hosting account.
