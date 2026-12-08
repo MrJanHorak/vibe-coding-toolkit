@@ -4,6 +4,10 @@ From idea to reliable software: a practical guide for people building with AI co
 
 **AI writes code; you own the decisions and outcomes.**
 
+A powerful tool makes work possible, but you still need to choose the right tool and understand the job. A jackhammer might put a picture on a wall, but the wall might not appreciate it. Planning gives your tools a useful job to do.
+
+You don't have to become an expert engineer before you can build something useful. Starting small, asking questions, checking results and learning from mistakes can help you become a capable builder. As the impact of a project grows, so does your responsibility to seek the expertise and evidence it needs.
+
 A prototype can be disposable. A product with real users, personal information or payments requires engineering discipline. This toolkit is tool-agnostic: use it with an app builder, AI editor or terminal agent.
 
 ## Start here
@@ -21,8 +25,19 @@ Follow the chapters in order if you're new to the subject. Each one teaches a de
 7. [Security and privacy](guides/07-security.md)
 8. [Release, accessibility and recovery](guides/08-release.md)
 
+## Choose your route
+
+- **New and learning solo:** work through Chapters 1 and 2, then try the [first practical project](guides/first-project.md). Return to the chapters as the project raises questions. The chapter exercises work on paper; the practical project needs a computer and editor, while publishing is optional.
+- **Already building:** start with [when you get stuck](guides/when-stuck.md), then use the relevant chapter and checklist to examine one real feature. Use invented data while practicing.
+- **Preparing for real users or a business:** work through the chapters, capstone, [release guidance](guides/08-release.md) and [maintenance guide](guides/maintenance.md). Seek qualified help for risks you cannot assess independently.
+
+These routes build judgment and practical habits; they cannot guarantee security or substitute for every skill needed to operate a production service.
+
 ## Put it into practice
 
+- [First practical project: a community dog park guide](guides/first-project.md)
+- [When you and the agent get stuck](guides/when-stuck.md)
+- [After launch: looking after your project](guides/maintenance.md)
 - [Lifecycle checklists](checklists/README.md)
 - [How to use the templates](templates/README.md): choose the right document and check whether your draft is useful.
 - [Initial prompt](templates/INITIAL_PROMPT.md)
