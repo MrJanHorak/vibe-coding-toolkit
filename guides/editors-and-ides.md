@@ -15,6 +15,8 @@ Think of a workshop: the project folder contains your materials, the editor is y
 
 A browser, a code editor, Git, an agent and a hosting service do different jobs. Some products combine several in one interface, which is convenient but can make the boundaries less obvious.
 
+> **See the editor:** The [VS Code beginner tutorial](https://code.visualstudio.com/docs/editing/getting-started/editor-tutorial) shows the Explorer, editing area and integrated terminal. The screenshots are examples; your editor's layout and version may differ.
+
 ## Which should I choose?
 
 For a first local web project on Windows or macOS, **Visual Studio Code (VS Code)** is a reasonable general-purpose starting point: it has a file explorer, integrated terminal, source-control view and optional extensions. It is a code editor with development features; it is not the same product as the full Visual Studio IDE. Start with the [official VS Code tutorial](https://code.visualstudio.com/docs/editing/getting-started/editor-tutorial).
