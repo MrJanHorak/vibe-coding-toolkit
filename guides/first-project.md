@@ -42,11 +42,15 @@ If you're using Git, create a repository in the practice folder or create one on
 
 ## 4. Make a change and practice recovery
 
-Save a known-good version first: a Git commit, your builder's named version, or a clearly named copy of the folder. Record how you created it. This is your recovery point.
+Keep the notice that the listings are fictional. Ask for one new line under the main heading: “This practice page does not show real park hours.” Reload and check that both notices and all three park names and descriptions are still visible. If something else changed, review the difference before saving.
 
-Now ask for one change: add a sentence explaining that the listings are fictional. Review the change and repeat the checks. Suppose the agent also removes a park, or a heading disappears on mobile. Compare against your recovery point and decide whether to correct just the unwanted change or restore the saved version. In Git, review the actual changes and use your editor's documented discard or revert action only after checking what it will affect. Discarding can permanently remove uncommitted work. A saved code version does not restore data in an external database.
+Save this checked version as a Git commit, a named version in your builder, or a clearly named copy of the folder. Write down where to find it. Then make a separate practice copy: duplicate the local folder, or duplicate the project in your builder if it supports private copies. If you can't make or work in a private copy, don't break the original. Walk through the expected results below and record that you didn't run the drill.
 
-Write down what happened: the intended change, the checks you ran, what passed or failed, and what remains uncertain. If you couldn't test keyboard focus because nothing is interactive, write that too.
+1. In the practice copy, remove one park and reload. Your original check should now fail: there are only two parks. If the check still passes, make it more specific: look for all three names and descriptions, not just a list.
+2. Recover from the saved version. For a local folder, make a fresh copy from the saved folder (or restore the saved `index.html` to the practice copy). In a builder, use its version history in the practice copy if the saved version is available there. Keep your original intact.
+3. Reload the recovered page and run the same check. Look for all three names and descriptions and both notices. If those are back, you have evidence that you recovered the page, not just that you clicked Restore.
+
+Write down what failed, what you restored, and what passed afterward. Note anything you didn't check. This drill restores files for a static page. A saved code version doesn't restore data in an external database.
 
 ## 5. Decide whether to share it
 
