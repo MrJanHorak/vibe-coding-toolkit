@@ -30,6 +30,13 @@ The request was: “Make the fictional dog park notice more visible.” Here is 
  </main>
 ```
 
+| Side of the comparison | Notice in that version |
+|---|---|
+| Before (removed line) | `These are fictional parks.` |
+| After (added line) | `Practice page: These parks are fictional.` |
+
+The table shows the reader-facing wording; the diff above also shows the HTML tags used to emphasize part of it.
+
 The `---` and `+++` headers identify the old and new sides of the comparison. The `@@` line identifies the location of the excerpt, sometimes called a *hunk*; the numbers refer to lines in the old and new versions. Lines beginning with `-` were removed; lines beginning with `+` were added; unchanged lines are context. These prefixes are display markers, not necessarily characters in the file. A visual editor may use colors or side-by-side panels instead. Don't depend on color alone.
 
 This diff supports the agent's claim that the notice text changed. It doesn't establish that the text fits on a phone, that all three parks remain, or that the published site has the change. Open the page and check those separately.
