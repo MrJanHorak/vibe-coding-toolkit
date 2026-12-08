@@ -8,6 +8,8 @@ A chat is a place to work through a decision, not a dependable record of the dec
 
 A shared [agent guidance file](../templates/AGENTS.md) can point to those documents and record the usual check commands and boundaries. Tools differ in which instruction files they find and how they prioritize them. Instead of assuming your tool has seen every file, ask it to name the documents it used and recap the constraints relevant to this task. If you start a fresh session, give it the current branch, the next task and the latest verified result, rather than asking it to recover everything from chat.
 
+**Need a practical walkthrough?** Take the optional [AGENTS.md and context side path](agent-context.md) to create a small instruction file, check what your tool read, and troubleshoot conflicting or missing context. Then return here.
+
 ## When the conversation becomes a poor memory
 
 In early AI-assisted projects, Jan found himself repeating the same correction as a long session continued to make the same mistake. Sometimes important context was buried or inconsistent; sometimes the actual problem needed a better investigation. A long context window is not a guarantee that every detail will receive the right attention, and a fresh session isn't a magic fix.
