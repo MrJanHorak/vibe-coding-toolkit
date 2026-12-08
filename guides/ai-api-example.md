@@ -34,6 +34,19 @@ Open [the script](../examples/ai-park-demo/park-demo.mjs). Find the fictional `p
 
 ### Compare two offline searches
 
+![Cropped terminal output showing River Walk retrieved for the question about shaded benches, with three numbered labels.](../assets/park-search-match.png)
+
+![Cropped terminal output showing no match for the question about sitting in the shade, with three numbered labels.](../assets/park-search-no-match.png)
+
+The numbers mean the same thing in both images:
+
+1. **Retrieved descriptions:** the first search finds River Walk; the second finds none.
+2. **Question:** the words supplied to this search.
+3. **Park descriptions:** the information prepared for the model. In the second image there is no matching description to supply.
+
+Both examples ran offline; neither image shows a generated answer. The screenshots are cropped to remove the local file path; use the commands above from your own copy of the repository.
+
+
 Here is an abbreviated transcript from the same script. You can compare it with your own output:
 
 ```text
