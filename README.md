@@ -68,6 +68,11 @@ Choose the next question that fits your project. These are side paths you can vi
 - [CSS and mobile-first design](guides/css-and-responsive-design.md)
 - [Build and publish a mobile app](guides/mobile-apps-and-publishing.md) — compare a mobile website, PWA and installed app.
 
+### Build with AI in your app
+
+- [Build an AI-powered or agentic app](guides/building-ai-apps.md) — plan a useful feature, its boundaries and checks.
+- [Evaluate a fictional park assistant](examples/park-assistant-evals.md) — practice scoring answers and actions with invented data.
+
 ### Plan and work with your agent
 
 - [How to use the templates](templates/README.md) — choose a document and check whether your draft is useful.

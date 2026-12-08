@@ -28,6 +28,8 @@ Use a maintained authentication library or provider instead of inventing passwor
 
 Add dependencies the same way you'd add a service: ask what job they do, verify the package and publisher against project documentation, and check who will maintain it. Let a lockfile record resolved versions where your ecosystem supports it, review changes to it, and treat scan findings as things to investigate. A clean scan doesn't prove the package is trustworthy or the app is safe.
 
+If an AI feature reads documents or uses tools, the optional [AI-powered app guide](building-ai-apps.md) explores untrusted content, data access and action boundaries.
+
 ## Don't collect what you don't need
 
 Version one can track an invoice without a client's address, tax ID or card details. Not collecting them means they can't accidentally appear in a screenshot, log, export or agent transcript from this app. For the fields you do keep, decide how long you need them and what deletion means for live records, exports, and backups. Don't promise immediate erasure from every backup unless you know how that works.
