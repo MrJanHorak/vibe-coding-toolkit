@@ -8,12 +8,14 @@ A **model** generates responses. A **coding agent** combines a model with an int
 
 | Your situation | A reasonable place to begin | Consider |
 |---|---|---|
-| You prefer a visual editor with files and changes visible | Cursor, or VS Code with a supported coding extension such as GitHub Copilot or Claude Code | You'll choose a project folder and should learn where the change review and terminal are. |
+| You prefer a visual editor with files and changes visible | Cursor, Google Antigravity, or VS Code with a supported coding extension such as GitHub Copilot or Claude Code | You'll choose a project folder and should learn where the change review and terminal are. |
 | You prefer a dedicated app or browser experience | Explore Codex, Claude Code or GitHub Copilot's available app or web options | Check whether work happens locally or remotely, what repository access is requested and how to review the resulting changes. |
 | You already like a terminal | Try the CLI for Codex, Claude Code, Cursor or GitHub Copilot | Learn the working directory and permission prompts; terminal use is optional for the main handbook. |
 | You are using a browser app builder | Start with its preview, version history and export options | Confirm what you can inspect, retrieve and deploy before relying on it. |
 
 These are starting points, not rankings. Tool availability, platform support, subscriptions, free allowances, model choices, privacy terms and limits change. A product subscription and API billing are not automatically the same thing. Before signing in or enabling an integration, check the provider's current documentation, your organization's rules, what data is sent, and any usage or billing limits.
+
+New to editors and IDEs? Start with [what an IDE is and which editor to choose](editors-and-ides.md), then return here.
 
 ## First session: common steps
 
@@ -50,6 +52,16 @@ For the CLI, follow the installation instructions for your operating system, ope
 Cursor is an editor with coding-agent features. Download it from [Cursor's official site](https://cursor.com/download), open your practice folder, sign in if prompted and use the agent interface to send the common prompt. Locate the proposed changes view before accepting an edit.
 
 Cursor also offers a terminal agent. Use the CLI instructions and supported-platform information available from Cursor's official site; setup can change, so check the current documentation rather than assuming an editor install also installs the CLI. Confirm the working directory and permissions before asking it to edit.
+
+### Google Antigravity
+
+Google Antigravity is an agent-oriented development platform with editor and other interfaces. Use Google's [getting-started guide](https://antigravity.google/docs/ide-getting-started/) to select an available interface, install it from the official source and open your practice project. Start with one agent and the common inspection prompt above. Check the current permissions and review view before allowing file changes or commands.
+
+If you prefer a guided lesson, Google also provides a [getting-started codelab](https://codelabs.developers.google.com/getting-started-agy-ide). Availability, account eligibility, limits and pricing can vary; check current terms.
+
+### Replit Agent
+
+Replit offers a browser-based workspace and agent. Its [documentation](https://docs.replit.com/) is a starting point for creating a practice project without first setting up a local editor. Check where the workspace runs, project visibility, usage charges, export options and preview access before sharing anything. Use the same small task and review process as for the other tools.
 
 ### GitHub Copilot
 
