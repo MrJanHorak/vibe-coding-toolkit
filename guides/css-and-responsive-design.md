@@ -34,6 +34,8 @@ A small CSS example:
 
 The **media query** applies its rule when the viewport is at least 40rem wide; that value is an example, not a universal phone/tablet boundary. Choose breakpoints where your content needs them. Flexbox and Grid can also adapt without a media query. CSS alone doesn't guarantee that a page is usable.
 
+> **Pause and think:** If the cards fit a narrow screen, does that also mean the buttons can be used with a keyboard? What would you check separately?
+
 ## Do I need a styling library?
 
 | Approach | What it provides | Trade-off |
