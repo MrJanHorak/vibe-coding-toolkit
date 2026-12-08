@@ -2,6 +2,8 @@
 
 Start with what needs to keep running, not the name of the host. A portfolio might need only files served to a browser. A multiplayer game may need an open connection. A media render might take longer than a browser should wait for a response. These are different jobs, even if they all start with a web page.
 
+New to the difference between a local app, a preview and a deployed site? Start with [localhost and deployment](localhost-and-deployment.md), then return here to compare hosting choices.
+
 ## Match the workload
 
 | What you're shipping | What to look for | Examples to investigate |
