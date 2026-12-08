@@ -22,6 +22,8 @@ Write this in a note called `PLAN.md` in your practice folder, or adapt it to yo
 
 This plan is short because the job is short. A bigger project may need a PRD, data model and release plan. Start with the [template guide](../templates/README.md) when a decision deserves a separate home.
 
+Not sure which agent or editor to use? Take the optional [tool selection side path](choosing-an-agent-tool.md), then return here.
+
 ## 2. Ask for the first version
 
 If you use an agent, give it the plan and the path to your empty practice folder. Ask it to explain the proposed files first. For example:
@@ -29,6 +31,8 @@ If you use an agent, give it the plan and the path to your empty practice folder
 > Create a small static practice page in this folder using HTML and CSS. Follow PLAN.md. Use three invented dog parks and clearly label the content as fictional. No accounts, forms, analytics, external scripts or dependencies. Keep it readable on a phone and use semantic HTML. Do not publish, connect a service or change files outside this folder. Tell me the changed files and how to open and check the page.
 
 A browser-only builder may have different controls or may not provide a traditional folder. Find its preview and export or source-view options first. If you cannot inspect or export a copy, note that limitation and use its version history to review the change. Never assume a preview is private; consult the provider's sharing settings.
+
+If branches and diffs are new to you, the [Git and diff side path](git-and-diffs.md) walks through an example before you review your own change.
 
 ## 3. See what actually changed
 
