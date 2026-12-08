@@ -38,6 +38,8 @@ If branches and diffs are new to you, the [Git and diff side path](git-and-diffs
 
 Need help making a page fit a phone? Explore [CSS and mobile-first design](css-and-responsive-design.md), then return to your checks.
 
+To inspect your page and experiment with its appearance, try the optional [browser developer tools guide](browser-developer-tools.md).
+
 ## 3. See what actually changed
 
 For a local page, locate `index.html` in the folder and open it in your browser. If the agent made a separate CSS file, it should be alongside it or in the location it describes. If the page opens without styling, check whether the stylesheet path points to an existing file; ask the agent to investigate instead of adding a framework.
