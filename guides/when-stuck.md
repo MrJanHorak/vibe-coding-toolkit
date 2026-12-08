@@ -4,6 +4,8 @@ You asked for a small fix. The agent changed three files, said it was done, and 
 
 Before changing anything else, preserve the current state if it is useful and identify a known-good version. Don't run reset, delete, migration or deployment commands until you know what they affect. If real people are experiencing harm or data is being exposed, stop the affected feature or seek qualified help while you investigate.
 
+Need to inspect a layout or find a browser error? The [browser developer tools guide](browser-developer-tools.md) shows where to look and what to avoid sharing.
+
 ## Start with one observation
 
 Write a short report:
