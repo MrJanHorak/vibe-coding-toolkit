@@ -47,6 +47,8 @@ A tool can supply a good starting point, but it doesn't choose readable words, g
 
 React Native uses JavaScript-based styling and native components rather than browser CSS stylesheets in the same way. It supports Flexbox with some differences from web defaults; consult [React Native's styling](https://reactnative.dev/docs/style) and [layout guide](https://reactnative.dev/docs/flexbox). Some libraries support multiple platforms, but do not assume web styles work unchanged in a native app.
 
+Want to try a style change in your browser before editing the project? The [browser developer tools side path](browser-developer-tools.md) shows how to inspect a card and test a temporary change.
+
 ## Check the experience, not just the screenshot
 
 Try your important task at a narrow width, a wider desktop width, and at browser zoom. Check on a real phone where possible. Can people read the text without horizontal scrolling? Are controls large and separated enough to use? Is keyboard focus visible, and can you reach and operate every control? Check meaningful images, labels, contrast, screen-reader use where possible, and error, loading and empty states. Automated tools help find some problems; they do not prove accessibility. Compare with [release and accessibility](08-release.md).
