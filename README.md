@@ -53,6 +53,7 @@ These routes build judgment and practical habits; they cannot guarantee security
 ## Put it into practice
 
 - [Build and publish a mobile app](guides/mobile-apps-and-publishing.md) — compare a mobile website, PWA and installed app.
+- [Inspect and experiment with a page using browser developer tools](guides/browser-developer-tools.md)
 - [CSS and mobile-first design](guides/css-and-responsive-design.md) — make layouts work across screen sizes.
 - [What is a server?](guides/what-is-a-server.md)
 - [Compare frameworks and libraries](guides/frameworks-and-libraries.md) — understand React, Next.js, Django and simpler options.
