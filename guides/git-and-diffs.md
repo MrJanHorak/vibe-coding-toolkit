@@ -34,6 +34,8 @@ The `---` and `+++` headers identify the old and new sides of the comparison. Th
 
 This diff supports the agent's claim that the notice text changed. It doesn't establish that the text fits on a phone, that all three parks remain, or that the published site has the change. Open the page and check those separately.
 
+> **Pause and think:** The notice changed in the diff above. What could you see in the browser to check the change, and what would remain unproven?
+
 ## Review a change in five passes
 
 1. **Remember the request.** What outcome is wanted, and what must remain unchanged?
