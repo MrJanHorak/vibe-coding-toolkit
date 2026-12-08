@@ -35,7 +35,14 @@ An agent may still make mistakes or misunderstand instructions. Check actual per
 
 ![A VS Code Copilot session and suggested edits for a fictional park guide. The comparison shows an added paragraph, with Keep and Undo controls in the chat panel.](../assets/agent-review-park-guide.png)
 
-*In this VS Code Copilot example, the request and agent's response appear on the right. The comparison shows the original file on the left and the added paragraph on the right. The session controls offer **Keep** and **Undo**. Read the actual change and check the result before deciding; other tools and modes may apply changes or present review controls differently.*
+**Follow this Copilot example:**
+
+1. The original file appears on the left side of the comparison.
+2. The working version on the right includes the added paragraph.
+3. The chat panel contains the request and the agent's response.
+4. The session offers **Keep** and **Undo** controls near the bottom of the chat panel.
+
+Read the actual change and check the result before deciding; other tools and modes may apply changes or present review controls differently.
 
 ## Pick a tool and follow its current setup
 

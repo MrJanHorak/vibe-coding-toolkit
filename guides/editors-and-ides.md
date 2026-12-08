@@ -19,7 +19,13 @@ A browser, a code editor, Git, an agent and a hosting service do different jobs.
 
 ![VS Code showing a fictional park guide HTML file in its editing area, with the search panel open on the left.](../assets/vscode-editor-park-guide.png)
 
-*Here, the open file tabs sit above the editor; the large area shows the HTML, and the left sidebar currently shows Search. The sidebar can show other views, such as your project's files or source control. Your editor and its extensions may look different.*
+**A look around this editor:**
+
+1. The open file tabs are above the editing area.
+2. The large editing area shows the HTML for the selected file.
+3. The left sidebar currently shows Search; it can also show other views, such as your project's files or source control.
+
+Your editor and its extensions may look different.
 
 ## Which should I choose?
 

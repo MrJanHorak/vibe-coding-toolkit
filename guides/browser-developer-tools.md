@@ -23,7 +23,13 @@ On Windows and Linux, `Ctrl+Shift+I` commonly opens DevTools; on a Mac, `Cmd+Opt
 
 ![Chrome DevTools beside a fictional park guide, showing the page structure and CSS styles](../assets/browser-devtools-park-guide.png)
 
-*Example in Chrome: the practice page is on the left. The Elements panel on the upper right shows the page structure, and Styles below it shows CSS for the selected body element. Your browser may arrange these panels differently.*
+**Find your bearings:**
+
+1. The practice page as it appears in the browser.
+2. The Elements panel, showing the page structure (the DOM).
+3. The Styles area, showing CSS for the selected body element.
+
+Your browser may arrange these panels differently.
 
 ## Try a temporary design change
 
@@ -46,7 +52,13 @@ Try adjusting a padding value temporarily. Does the space between the card's tex
 
 ![Chrome DevTools device toolbar displaying a narrow preview of the fictional park page](../assets/browser-devtools-responsive.png)
 
-*In this Chrome example, the device toolbar is active and the dimensions controls are above the preview. The example page lacks a viewport meta tag, so it appears scaled down: a useful clue to investigate, rather than a finished mobile design.*
+**In this narrow-screen view:**
+
+1. The device toolbar and its dimension controls sit above the preview.
+2. The preview shows the page at the selected narrow width.
+3. The Elements panel still shows the page structure.
+
+This practice page lacks a viewport meta tag, so it appears scaled down: a useful clue to investigate, rather than a finished mobile design.
 
 In Chrome or Edge, look for **Toggle device toolbar** in DevTools; in Firefox, use **Responsive Design Mode**. Set a narrow viewport and then a wider one. Resize between them and look for:
 

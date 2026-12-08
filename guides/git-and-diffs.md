@@ -47,7 +47,12 @@ This diff supports the agent's claim that the notice text changed. It doesn't es
 
 ![A VS Code comparison of two versions of the fictional park guide. The earlier wording is shown on the left and the changed wording on the right.](../assets/git-diff-park-guide.png)
 
-*In this VS Code example, the left side shows the earlier sentence and the right side shows the working version. The highlighted lines are a replacement: “Find a place to play” became “Find a dog-friendly place to play.” Extra blank lines also appear as additions, so inspect those too. Your editor may display changes differently.*
+**Read the comparison:**
+
+1. The left side shows the earlier sentence.
+2. The right side shows the working version.
+
+The highlighted lines replace “Find a place to play” with “Find a dog-friendly place to play.” Extra blank lines also appear as additions, so inspect those too. Your editor may display changes differently.
 
 ## Review a change in five passes
 
