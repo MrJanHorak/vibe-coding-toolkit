@@ -63,6 +63,11 @@ An agent can make useful suggestions without access to every service. Limit each
 
 Jan heard about a fashion and hair-products app that recommended a product that did not exist. He also heard about a trading app whose AI agent reported positive trades when, in reality, no trades had occurred. These are examples reported by friends; we don't know the underlying cause in either case.
 
+| The AI reports | Check against |
+|---|---|
+| “This product is available.” | The actual, current product catalog |
+| “These trades made a profit.” | The authorized record of completed trades |
+
 The practical questions are clearer than the cause: can the product recommendation be checked against an actual, current catalog? Does the trade report agree with the authorized record of completed trades? A fluent explanation or reassuring number isn't evidence by itself. A wrong product recommendation can mislead a customer; an invented financial result can have serious consequences. For consequential applications, define appropriate independent checks and seek qualified review before relying on the output.
 
 ## The note hidden in the park description
