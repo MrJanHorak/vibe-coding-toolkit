@@ -21,6 +21,10 @@ On Windows and Linux, `Ctrl+Shift+I` commonly opens DevTools; on a Mac, `Cmd+Opt
 
 > **See it in a real browser:** [Chrome's Inspect mode walkthrough](https://developer.chrome.com/docs/devtools/inspect-mode) shows an element highlighted on a page. Look for the selected element and the associated styles; the buttons and layout may differ in your browser.
 
+![Chrome DevTools beside a fictional park guide, showing the page structure and CSS styles](../assets/browser-devtools-park-guide.png)
+
+*Example in Chrome: the practice page is on the left. The Elements panel on the upper right shows the page structure, and Styles below it shows CSS for the selected body element. Your browser may arrange these panels differently.*
+
 ## Try a temporary design change
 
 1. Select the practice heading and locate a visible rule for it in Styles or Rules. If there isn't an obvious rule, use the editable `element.style` area in Chrome or Edge (Firefox offers a similar element style area).
