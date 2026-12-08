@@ -52,21 +52,25 @@ These routes build judgment and practical habits; they cannot guarantee security
 
 ## Put it into practice
 
-- [Build and publish a mobile app](guides/mobile-apps-and-publishing.md) — compare a mobile website, PWA and installed app.
-- [Inspect and experiment with a page using browser developer tools](guides/browser-developer-tools.md)
-- [CSS and mobile-first design](guides/css-and-responsive-design.md) — make layouts work across screen sizes.
-- [What is a server?](guides/what-is-a-server.md)
-- [Compare frameworks and libraries](guides/frameworks-and-libraries.md) — understand React, Next.js, Django and simpler options.
+Choose the next question that fits your project. These are side paths you can visit as needed, not a list of prerequisites to complete before building.
+
+### Start building
+
+- [First practical project: a community dog park guide](guides/first-project.md) — plan and check a small page.
 - [What is an IDE, and which editor should I use?](guides/editors-and-ides.md)
+- [Choose and start an AI coding tool](guides/choosing-an-agent-tool.md)
+
+### Understand the pieces
+
+- [What is a server?](guides/what-is-a-server.md)
+- [Compare frameworks and libraries](guides/frameworks-and-libraries.md) — understand React, Next.js, Django and other options.
 - [Understand localhost, previews and deployment](guides/localhost-and-deployment.md)
-- [Choose and start an AI coding tool](guides/choosing-an-agent-tool.md) — compare visual, browser and terminal starting points.
-- [Learn Git and review a diff](guides/git-and-diffs.md) — follow a worked change and practice reviewing it.
-- [First practical project: a community dog park guide](guides/first-project.md)
-- [Set up AGENTS.md and troubleshoot context](guides/agent-context.md) — an optional side path when your agent needs project guidance.
-- [When you and the agent get stuck](guides/when-stuck.md)
-- [After launch: looking after your project](guides/maintenance.md)
-- [Lifecycle checklists](checklists/README.md)
-- [How to use the templates](templates/README.md): choose the right document and check whether your draft is useful.
+- [CSS and mobile-first design](guides/css-and-responsive-design.md)
+- [Build and publish a mobile app](guides/mobile-apps-and-publishing.md) — compare a mobile website, PWA and installed app.
+
+### Plan and work with your agent
+
+- [How to use the templates](templates/README.md) — choose a document and check whether your draft is useful.
 - [Initial prompt](templates/INITIAL_PROMPT.md)
 - [Product requirements](templates/PRD.md)
 - [Agent instructions](templates/AGENTS.md)
@@ -74,8 +78,27 @@ These routes build judgment and practical habits; they cannot guarantee security
 - [Architecture and decisions](templates/ARCHITECTURE.md)
 - [Data model](templates/DATA_MODEL.md)
 - [Design brief](templates/DESIGN.md)
+- [Set up AGENTS.md and troubleshoot context](guides/agent-context.md)
+
+### Review and troubleshoot
+
+- [Learn Git and review a diff](guides/git-and-diffs.md)
+- [Inspect a page with browser developer tools](guides/browser-developer-tools.md)
+- [When you and the agent get stuck](guides/when-stuck.md)
+- [Testing and debugging](guides/06-verification.md)
+
+### Share and maintain
+
+- [Choose a deployment platform](guides/deployment-options.md)
+- [Build and publish a mobile app](guides/mobile-apps-and-publishing.md)
+- [Release, accessibility and recovery](guides/08-release.md)
+- [After launch: looking after your project](guides/maintenance.md)
+- [Lifecycle checklists](checklists/README.md)
+
+### Practice and reference
+
 - [Worked example: invoice tracker](examples/invoice-tracker.md)
-- [Capstone: Would you release this invoice tracker?](examples/invoice-tracker-capstone.md) (no setup required; includes an answer key)
+- [Capstone: Would you release this invoice tracker?](examples/invoice-tracker-capstone.md) — no setup required; includes an answer key.
 - [Glossary and learning resources](resources/README.md)
 - [Research review and limitations](resources/research-review.md)
 
