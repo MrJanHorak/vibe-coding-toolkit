@@ -21,6 +21,14 @@ New to inspecting a page or viewing browser errors? Follow the optional [browser
 
 Building an AI feature inside your app? Try the [fictional park assistant eval](../examples/park-assistant-evals.md) to practice checking supported answers, missing information and actions.
 
+## Is the whole job done?
+
+When Jan asks his kids to help around the house, the main part of a chore can be finished while a small but important part is left behind: the lawn is mowed but the mower is still outside, or the trash is taken out but the empty bin has no new bag. The job looked complete until someone checked what “done” actually meant.
+
+Software can have the same kind of unfinished edges. A sign-in form may appear, while password reset hasn't been checked. An agent may report a completed feature when the main screen works but its error state hasn't been tested. Agree on a few observable checks before the work, including what happens when something fails, then inspect the results. Not every task needs every possible check; write down what matters for this one and what remains unverified.
+
+An agent's “done” is a report to examine. Unlike a child hoping an answer satisfies a parent, an AI model shouldn't be assumed to have that intention. In either case, if the outcome matters, look for evidence of the outcome.
+
 ## Debug from one observation
 
 Suppose an invoice due today shows Overdue. Resist the urge to ask the agent to “fix dates everywhere.” First, record one safe example: the sample due date, the expected status, the status you saw, the environment, and the business time zone. You can usually reason about this without live data.
