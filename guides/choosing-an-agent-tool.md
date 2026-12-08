@@ -31,6 +31,8 @@ New to editors and IDEs? Start with [what an IDE is and which editor to choose](
 
 An agent may still make mistakes or misunderstand instructions. Check actual permissions and review proposed actions. If you don't understand an action that can change files or external services, pause and ask it to explain.
 
+> **See an agent's work:** [VS Code's agents-window guide](https://code.visualstudio.com/docs/agents/run/agents-window) shows a numbered example of the session list, conversation, files and changes. Your chosen tool may arrange these differently. Use it to find the project, proposed edits and review controls before accepting a change.
+
 ## Pick a tool and follow its current setup
 
 The steps below are a map; use each provider's live instructions for installation and sign-in. Don't follow an installation command from a random search result or paste a credential into a chat. Buttons and menus can move.
