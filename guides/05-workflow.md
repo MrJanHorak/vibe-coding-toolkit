@@ -12,6 +12,10 @@ A shared [agent guidance file](../templates/AGENTS.md) can point to those docume
 
 ## When the conversation becomes a poor memory
 
+![A builder offers a blank project note to a friendly robot beside a model website.](../assets/fresh-session-handoff.png)
+
+*“Welcome back! Here's what we're building and where we left off.”*
+
 In early AI-assisted projects, Jan found himself repeating the same correction as a long session continued to make the same mistake. Sometimes important context was buried or inconsistent; sometimes the actual problem needed a better investigation. A long context window is not a guarantee that every detail will receive the right attention, and a fresh session isn't a magic fix.
 
 Think of the film *50 First Dates*: when you start a new conversation, don't assume yesterday's discussion is available. Some tools carry over summaries or project instructions, so ask what the agent actually read. Give it a concise handoff with the current branch, desired behavior, observed result, attempts, relevant files and what it must not change. Check those details against the project itself. See [when you and the agent get stuck](when-stuck.md) for a worked handoff and a troubleshooting example.
