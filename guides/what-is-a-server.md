@@ -4,6 +4,10 @@ A **server** can mean a computer that provides a service, or software that recei
 
 Your browser is often the **client**: it asks for something. A web server receives a request and sends back a response. Think of asking a library desk for a book: the desk receives your request and responds. For private records, the desk also needs to check who is allowed to see them. The analogy has limits: a server is software and equipment, not a person making judgment calls.
 
+![A librarian hands a book to a visitor across a desk, with bookshelves behind them.](../assets/server-library-desk.png)
+
+*Like a library desk, a server receives requests and provides a response. The analogy helps us begin; a real server is software and equipment.*
+
 ## Follow two requests
 
 **A public page:** Your browser asks for the dog park page. A web server or hosting service returns a stored HTML file. The browser displays it. The site may need no custom application backend or database, although hosting infrastructure still serves the files.
