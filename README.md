@@ -37,6 +37,8 @@ These routes build judgment and practical habits; they cannot guarantee security
 
 ## Put it into practice
 
+- [Choose and start an AI coding tool](guides/choosing-an-agent-tool.md) — compare visual, browser and terminal starting points.
+- [Learn Git and review a diff](guides/git-and-diffs.md) — follow a worked change and practice reviewing it.
 - [First practical project: a community dog park guide](guides/first-project.md)
 - [Set up AGENTS.md and troubleshoot context](guides/agent-context.md) — an optional side path when your agent needs project guidance.
 - [When you and the agent get stuck](guides/when-stuck.md)
