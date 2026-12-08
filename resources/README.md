@@ -35,3 +35,18 @@
 9. [AGENTS.md](https://agents.md/) and [MCP](https://modelcontextprotocol.io/) — agent workflows.
 10. [WCAG](https://www.w3.org/WAI/standards-guidelines/wcag/) — accessibility.
 11. [Anthropic: Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) — tasks, trials and graders; use with the [paper exercise](../examples/invoice-tracker-agent-evals.md).
+
+## Choose a resource for the question in front of you
+
+You don't need to finish every course. Choose one that helps with the task you have, then return to your project. Formats and provider requirements can change; check the current page before signing up or spending money.
+
+| If you want to… | Resource and format | Where to use it |
+|---|---|---|
+| Learn how files, a browser and an editor fit together | [MDN Getting started](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started) — beginner reading and exercises | Before or during the [first project](../guides/first-project.md). |
+| Watch an introduction to version control | [GitHub: A brief introduction to Git for beginners](https://www.youtube.com/watch?v=r8jQ9hVA2qs) — video | Before reviewing changes in Chapter 5. Check the video's available captions and current interface. |
+| Practice GitHub's branch and review workflow | [GitHub Hello World](https://docs.github.com/en/get-started/start-your-journey/hello-world) — guided tutorial; GitHub account needed for hands-on steps | While learning to create a branch and pull request. |
+| Practice SQL with small queries | [SQLBolt](https://sqlbolt.com/) — interactive lessons | After the invented records in Chapter 4; start with the first lesson. |
+| Understand and check accessibility | [web.dev Learn Accessibility](https://web.dev/learn/accessibility/welcome) — course and reference | Alongside Chapter 8's keyboard and usability checks. |
+| Understand agent evals beyond the paper exercise | [Anthropic's guide](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) — article | After the [agent evaluation exercise](../examples/invoice-tracker-agent-evals.md); compare the cases, trials and scoring approach. |
+
+A tutorial can use a specific product without making it the only correct choice. Provider documentation is particularly helpful for current setup and limits; compare it with independent sources and your project's needs. Check accessibility and any account, privacy or cost conditions for your own circumstances.
