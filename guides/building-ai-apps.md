@@ -33,11 +33,12 @@ flowchart LR
     Visitor["Visitor asks"] --> App["App checks and prepares request"]
     App --> Model["AI model responds"]
     App --> Sources["Allowed park descriptions"]
+    Sources --> App
     Model --> App
     App --> Visitor
 ```
 
-In this simplified design, the application obtains the permitted descriptions and supplies relevant information to the model. The response comes back through the application to the visitor. The diagram describes responsibilities; an implementation may arrange them differently.
+In this simplified design, the application obtains the permitted descriptions and supplies relevant information to the model. The source descriptions return to the application, which includes relevant permitted information in the request to the model. The response comes back through the application to the visitor. The diagram describes responsibilities; an implementation may arrange them differently.
 
 A **model** generates an answer from the information it receives. The application decides which data to supply, applies access rules and handles errors. An API connects software to a service. See [what is a server?](what-is-a-server.md) if those pieces are new.
 
