@@ -64,6 +64,10 @@ Two optional guides cover common access models, where policies run, and how to m
 
 Added a short lesson on defining workload and capacity, measuring bottlenecks, choosing a bounded response to overload, and checking cost. The queue calculation is a paper model, not benchmark evidence. Links to Google SRE, Microsoft and Cloud Run document the underlying practices and one provider example.
 
+## Solo-builder learning path
+
+The first-project guide now asks learners to make a distinct change, catch a missing listing in a separate practice copy, and verify recovery with the same check. Reviewed the sequence on paper for both a local folder and a browser-based builder. The builder route requires a private copy with version history; otherwise, use the paper walkthrough. A first-time learner walkthrough at narrow and wide widths remains to be done.
+
 ## Before calling a section ready
 
 1. Read it as a beginner: can you explain what could fail, how you'd notice, and what to do next without asking an agent for the answer?
