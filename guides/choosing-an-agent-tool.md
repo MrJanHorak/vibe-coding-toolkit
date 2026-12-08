@@ -31,6 +31,19 @@ New to editors and IDEs? Start with [what an IDE is and which editor to choose](
 
 An agent may still make mistakes or misunderstand instructions. Check actual permissions and review proposed actions. If you don't understand an action that can change files or external services, pause and ask it to explain.
 
+> **See an agent's work:** [VS Code's agents-window guide](https://code.visualstudio.com/docs/agents/run/agents-window) shows a numbered example of the session list, conversation, files and changes. Your chosen tool may arrange these differently. Use it to find the project, proposed edits and review controls before accepting a change.
+
+![A VS Code Copilot session and suggested edits for a fictional park guide. The comparison shows an added paragraph, with Keep and Undo controls in the chat panel.](../assets/agent-review-park-guide.png)
+
+**Follow this Copilot example:**
+
+1. The original file appears on the left side of the comparison.
+2. The working version on the right includes the added paragraph.
+3. The chat panel contains the request and the agent's response.
+4. The session offers **Keep** and **Undo** controls near the bottom of the chat panel.
+
+Read the actual change and check the result before deciding; other tools and modes may apply changes or present review controls differently.
+
 ## Pick a tool and follow its current setup
 
 The steps below are a map; use each provider's live instructions for installation and sign-in. Don't follow an installation command from a random search result or paste a credential into a chat. Buttons and menus can move.

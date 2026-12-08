@@ -43,6 +43,17 @@ This diff supports the agent's claim that the notice text changed. It doesn't es
 
 > **Pause and think:** The notice changed in the diff above. What could you see in the browser to check the change, and what would remain unproven?
 
+> **See a real diff:** [VS Code's source-control overview](https://code.visualstudio.com/docs/sourcecontrol/overview) includes a screenshot of staged files beside a comparison. Find the file list, the before side and the after side, then compare them with the example above. Colors and layouts vary; read the actual additions and removals.
+
+![A VS Code comparison of two versions of the fictional park guide. The earlier wording is shown on the left and the changed wording on the right.](../assets/git-diff-park-guide.png)
+
+**Read the comparison:**
+
+1. The left side shows the earlier sentence.
+2. The right side shows the working version.
+
+The highlighted lines replace “Find a place to play” with “Find a dog-friendly place to play.” Extra blank lines also appear as additions, so inspect those too. Your editor may display changes differently.
+
 ## Review a change in five passes
 
 1. **Remember the request.** What outcome is wanted, and what must remain unchanged?

@@ -19,6 +19,18 @@ Use a practice page you control with fictional information, such as the [first d
 
 On Windows and Linux, `Ctrl+Shift+I` commonly opens DevTools; on a Mac, `Cmd+Option+I` commonly does. Right-clicking and choosing Inspect is a reliable starting point; browser settings and shortcuts can vary. You can close DevTools with its close button when finished.
 
+> **See it in a real browser:** [Chrome's Inspect mode walkthrough](https://developer.chrome.com/docs/devtools/inspect-mode) shows an element highlighted on a page. Look for the selected element and the associated styles; the buttons and layout may differ in your browser.
+
+![Chrome DevTools beside a fictional park guide, showing the page structure and CSS styles](../assets/browser-devtools-park-guide.png)
+
+**Find your bearings:**
+
+1. The practice page as it appears in the browser.
+2. The Elements panel, showing the page structure (the DOM).
+3. The Styles area, showing CSS for the selected body element.
+
+Your browser may arrange these panels differently.
+
 ## Try a temporary design change
 
 1. Select the practice heading and locate a visible rule for it in Styles or Rules. If there isn't an obvious rule, use the editable `element.style` area in Chrome or Edge (Firefox offers a similar element style area).
@@ -37,6 +49,16 @@ Select a park card and look for the **box model** diagram in the Styles, Compute
 Try adjusting a padding value temporarily. Does the space between the card's text and its edge change? Try a margin and compare. If the card is too wide, inspect its width and its parent's layout; changing padding alone might not solve the overflow. Refresh to discard ordinary temporary experiments.
 
 ## Check a narrow screen
+
+![Chrome DevTools device toolbar displaying a narrow preview of the fictional park page](../assets/browser-devtools-responsive.png)
+
+**In this narrow-screen view:**
+
+1. The device toolbar and its dimension controls sit above the preview.
+2. The preview shows the page at the selected narrow width.
+3. The Elements panel still shows the page structure.
+
+This practice page lacks a viewport meta tag, so it appears scaled down: a useful clue to investigate, rather than a finished mobile design.
 
 In Chrome or Edge, look for **Toggle device toolbar** in DevTools; in Firefox, use **Responsive Design Mode**. Set a narrow viewport and then a wider one. Resize between them and look for:
 
