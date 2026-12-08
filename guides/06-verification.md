@@ -23,6 +23,10 @@ Building an AI feature inside your app? Try the [fictional park assistant eval](
 
 ## Is the whole job done?
 
+![A freshly mown lawn with a lawnmower left outside and an empty trash bin near the door.](../assets/unfinished-chores.png)
+
+*The lawn looks great. Is the job finished?*
+
 When Jan asks his kids to help around the house, the main part of a chore can be finished while a small but important part is left behind: the lawn is mowed but the mower is still outside, or the trash is taken out but the empty bin has no new bag. The job looked complete until someone checked what “done” actually meant.
 
 Software can have the same kind of unfinished edges. A sign-in form may appear, while password reset hasn't been checked. An agent may report a completed feature when the main screen works but its error state hasn't been tested. Agree on a few observable checks before the work, including what happens when something fails, then inspect the results. Not every task needs every possible check; write down what matters for this one and what remains unverified.
