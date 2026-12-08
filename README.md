@@ -27,6 +27,8 @@ Follow the chapters in order if you're new to the subject. Each one teaches a de
 
 ## Choose your route
 
+Think of this toolkit as a choose-your-own-adventure learning journey. Start where you are, follow the path that answers your next question, and return whenever your project takes a new turn. As you practice, you'll build your own judgment and learn which tools and templates help you move forward.
+
 - **New and learning solo:** work through Chapters 1 and 2, then try the [first practical project](guides/first-project.md). Return to the chapters as the project raises questions. The chapter exercises work on paper; the practical project needs a computer and editor, while publishing is optional.
 - **Already building:** start with [when you get stuck](guides/when-stuck.md), then use the relevant chapter and checklist to examine one real feature. Use invented data while practicing.
 - **Preparing for real users or a business:** work through the chapters, capstone, [release guidance](guides/08-release.md) and [maintenance guide](guides/maintenance.md). Seek qualified help for risks you cannot assess independently.
@@ -36,6 +38,7 @@ These routes build judgment and practical habits; they cannot guarantee security
 ## Put it into practice
 
 - [First practical project: a community dog park guide](guides/first-project.md)
+- [Set up AGENTS.md and troubleshoot context](guides/agent-context.md) — an optional side path when your agent needs project guidance.
 - [When you and the agent get stuck](guides/when-stuck.md)
 - [After launch: looking after your project](guides/maintenance.md)
 - [Lifecycle checklists](checklists/README.md)
