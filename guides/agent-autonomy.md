@@ -2,7 +2,23 @@
 
 You ask for help with the yard. The grass is cut, but the lawnmower is still sitting outside and the empty trash bin has no new bag. The visible part of the job is done; the whole job isn't. Jan has seen the same thing with coding agents: a task can look finished while important checks or cleanup remain.
 
+![A lawn is mowed, but the lawnmower remains outside beside an empty bin without a liner.](../assets/unfinished-chores.png)
+
+*The lawn looks done. What else did the job include?*
+
 Before giving an agent more responsibility, decide what "done" means, what it may access, and how you will check the result. The following ladder is a teaching aid, not a universal industry standard or a requirement to climb every rung.
+
+This diagram is a map of possible responsibilities, not a required progression:
+
+```mermaid
+flowchart TD
+    S["Suggest"] --> R["Research"]
+    R --> P["Prepare"]
+    P --> C["Act with confirmation"]
+    C --> L["Act within limits"]
+```
+
+Permissions and verification apply at every step; the diagram does not imply that authority automatically increases.
 
 | Step | A fictional park-guide task | What a person or trusted app checks |
 |---|---|---|
