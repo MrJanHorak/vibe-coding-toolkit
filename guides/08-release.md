@@ -2,6 +2,8 @@
 
 Imagine it's the first morning after you invite people to use the invoice tracker. Mara saves an invoice. Her connection drops before she gets a reply, and she now has two choices: try again and risk a duplicate, or walk away and risk losing the record. Your job at release isn't just to make the app available. It's to decide what Mara should see and what you can do when the system stops behaving as expected.
 
+Building an app for an app store? The [mobile publishing side path](mobile-apps-and-publishing.md) covers builds, testing tracks and store review.
+
 ## Make the important states understandable
 
 Start with the form and the invoice list. A list showing “No invoices yet” should mean it loaded and found none. If the app is still loading or couldn't reach its data, say that instead. While a save is in progress, make that visible. Keep the entered values where appropriate so a temporary failure doesn't force the user to type everything again. Don't display “Saved” unless you have confirmation.
