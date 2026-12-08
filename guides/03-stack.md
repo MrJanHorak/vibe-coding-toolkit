@@ -37,6 +37,8 @@ A **managed backend** runs infrastructure for you. It doesn't decide who should 
 
 For a first version with a server, one deployable application with distinct areas for screens, rules and data access is often easier to understand than several separately deployed services. There's no prize for having more boxes. Every new service is another place to configure permissions, investigate errors and understand the bill. Add one when you can name a requirement it meets better than the existing design.
 
+If the app itself will use a model or let an assistant use tools, the optional [AI-powered app side path](building-ai-apps.md) helps you plan its responsibilities and boundaries.
+
 ## Make the exit path part of the choice
 
 A Git export can be useful, but it doesn't necessarily contain the database, user identities, uploaded files, hosting configuration or scheduled jobs. With any builder or backend, ask for a small exit rehearsal: can you export two invented invoices in a documented format and read them somewhere else? If an export includes an owner identifier, would it still identify that owner after moving to a different login service? An export doesn't need to make switching effortless. It should make the cost of switching visible.
