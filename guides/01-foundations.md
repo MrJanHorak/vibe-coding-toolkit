@@ -32,6 +32,8 @@ The boxes are responsibilities, not a shopping list. One service can provide mor
 
 **Hosting** is how people reach the running app. **Git** records versions of source files so you can review or recover the code. If you restore yesterday's source files, yesterday's invoices do not automatically come back. Ask separately how you would recover code, configuration and data.
 
+If local addresses and shared URLs are unfamiliar, the optional [localhost and deployment side path](localhost-and-deployment.md) explains why localhost on your device isn't the same place as localhost on someone else's.
+
 ## Decide how much proof you need
 
 A disposable demo with invented records is a good place to learn. If it forgets an invoice, the cost is a reset. If a business relies on it to know who hasn't paid, missing records can cost real money. Before inviting others in, learn who can see or change data, show that the important workflows work beyond your own account, and decide who responds when something goes wrong. If you can't assess a high-stakes decision involving sensitive records or payments, get qualified help before using real data.
