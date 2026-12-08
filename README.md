@@ -52,6 +52,8 @@ These routes build judgment and practical habits; they cannot guarantee security
 
 ## Put it into practice
 
+- [What is a server?](guides/what-is-a-server.md)
+- [Compare frameworks and libraries](guides/frameworks-and-libraries.md) — understand React, Next.js, Django and simpler options.
 - [What is an IDE, and which editor should I use?](guides/editors-and-ides.md)
 - [Understand localhost, previews and deployment](guides/localhost-and-deployment.md)
 - [Choose and start an AI coding tool](guides/choosing-an-agent-tool.md) — compare visual, browser and terminal starting points.
