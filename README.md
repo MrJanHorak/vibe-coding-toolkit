@@ -37,6 +37,8 @@ These routes build judgment and practical habits; they cannot guarantee security
 
 ## Put it into practice
 
+- [What is an IDE, and which editor should I use?](guides/editors-and-ides.md)
+- [Understand localhost, previews and deployment](guides/localhost-and-deployment.md)
 - [Choose and start an AI coding tool](guides/choosing-an-agent-tool.md) — compare visual, browser and terminal starting points.
 - [Learn Git and review a diff](guides/git-and-diffs.md) — follow a worked change and practice reviewing it.
 - [First practical project: a community dog park guide](guides/first-project.md)
