@@ -4,6 +4,14 @@ From idea to reliable software: a practical guide for people building with AI co
 
 **AI writes code; you own the decisions and outcomes.**
 
+A powerful tool makes work possible, but you still need to choose the right tool and understand the job. A jackhammer might put a picture on a wall, but the wall might not appreciate it. Planning gives your tools a useful job to do.
+
+![A person holds a jackhammer beside a small framed picture; a regular hammer rests nearby.](assets/jackhammer-picture.png)
+
+*Choose the tool for the job—and make a plan before you put a hole in the wall.*
+
+You don't have to become an expert engineer before you can build something useful. Starting small, asking questions, checking results and learning from mistakes can help you become a capable builder. As the impact of a project grows, so does your responsibility to seek the expertise and evidence it needs.
+
 A prototype can be disposable. A product with real users, personal information or payments requires engineering discipline. This toolkit is tool-agnostic: use it with an app builder, AI editor or terminal agent.
 
 ## Start here
@@ -21,8 +29,37 @@ Follow the chapters in order if you're new to the subject. Each one teaches a de
 7. [Security and privacy](guides/07-security.md)
 8. [Release, accessibility and recovery](guides/08-release.md)
 
+## Choose your route
+
+```mermaid
+flowchart TD
+    Start{"Where are you in your journey?"}
+    Start -->|"New idea"| Learn["Start with foundations and planning"]
+    Start -->|"Ready to try"| Build["Build the first practice project"]
+    Start -->|"Already stuck"| Help["Investigate the problem"]
+    Start -->|"Ready to share"| Release["Review release and maintenance"]
+```
+
+The paths below explain where each choice leads. You can move between them as your project changes.
+
+Think of this toolkit as a choose-your-own-adventure learning journey. Start where you are, follow the path that answers your next question, and return whenever your project takes a new turn. As you practice, you'll build your own judgment and learn which tools and templates help you move forward.
+
+- **New and learning solo:** work through Chapters 1 and 2, then try the [first practical project](guides/first-project.md). Return to the chapters as the project raises questions. The chapter exercises work on paper; the practical project needs a computer and editor, while publishing is optional.
+- **Already building:** start with [when you get stuck](guides/when-stuck.md), then use the relevant chapter and checklist to examine one real feature. Use invented data while practicing.
+- **Preparing for real users or a business:** work through the chapters, capstone, [release guidance](guides/08-release.md) and [maintenance guide](guides/maintenance.md). Seek qualified help for risks you cannot assess independently.
+
+These routes build judgment and practical habits; they cannot guarantee security or substitute for every skill needed to operate a production service.
+
 ## Put it into practice
 
+- [What is an IDE, and which editor should I use?](guides/editors-and-ides.md)
+- [Understand localhost, previews and deployment](guides/localhost-and-deployment.md)
+- [Choose and start an AI coding tool](guides/choosing-an-agent-tool.md) — compare visual, browser and terminal starting points.
+- [Learn Git and review a diff](guides/git-and-diffs.md) — follow a worked change and practice reviewing it.
+- [First practical project: a community dog park guide](guides/first-project.md)
+- [Set up AGENTS.md and troubleshoot context](guides/agent-context.md) — an optional side path when your agent needs project guidance.
+- [When you and the agent get stuck](guides/when-stuck.md)
+- [After launch: looking after your project](guides/maintenance.md)
 - [Lifecycle checklists](checklists/README.md)
 - [How to use the templates](templates/README.md): choose the right document and check whether your draft is useful.
 - [Initial prompt](templates/INITIAL_PROMPT.md)
