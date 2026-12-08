@@ -4,6 +4,10 @@ Getting the app onto the internet is a milestone, not the end of the project. A 
 
 Make the rhythm fit the stakes. A private static practice page has fewer moving parts than a shared app storing records. The intervals below are starting suggestions, not guarantees. Put the checks on your calendar only if they fit your project and its risks.
 
+![A builder tends a garden around a browser window and a young sprout, with tools and a notebook nearby.](../assets/maintaining-the-garden.png)
+
+*Launching is a beginning. A little care helps a project keep serving the people who use it.*
+
 ## Make a map while everything is working
 
 Record the provider and account owner for your code repository, hosting, domain, database, email provider and any third-party APIs. Note which environment is production, who can access each service, where costs and alerts appear, and how to contact a responsible person. Don't put passwords, API keys, recovery codes or personal customer data in a public repository.
