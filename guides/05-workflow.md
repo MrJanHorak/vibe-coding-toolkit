@@ -16,6 +16,8 @@ In early AI-assisted projects, Jan found himself repeating the same correction a
 
 Think of the film *50 First Dates*: when you start a new conversation, don't assume yesterday's discussion is available. Some tools carry over summaries or project instructions, so ask what the agent actually read. Give it a concise handoff with the current branch, desired behavior, observed result, attempts, relevant files and what it must not change. Check those details against the project itself. See [when you and the agent get stuck](when-stuck.md) for a worked handoff and a troubleshooting example.
 
+**New to Git or diff reviews?** Follow the optional [Git and diff side path](git-and-diffs.md) for a line-by-line example and a practice review, then return here.
+
 ## Read the change before approving it
 
 Git tracks versions of source files. A **branch** gives a change its own line of work. A **commit** records a snapshot of the tracked project. It includes the changes you staged, not every change sitting on your computer. A **diff** shows what differs between two states, such as the branch and its base. A **pull request** is the place to propose bringing those changes together; opening one doesn't merge anything.
