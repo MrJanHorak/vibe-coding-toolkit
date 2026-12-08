@@ -4,6 +4,19 @@ You've built a page, opened it on your laptop and proudly send a friend `http://
 
 This is a very understandable mistake. The link looks like a web address because it is one. What matters is *where that address points from the device opening it*.
 
+## Picture the difference
+
+```mermaid
+flowchart TD
+    A["Your computer: localhost"] --> B["Your locally running app"]
+    C["Friend's device: localhost"] --> D["Their own device"]
+    E["Both browsers"] --> F["A shared hosted address"]
+```
+
+The first two arrows point to different devices. A shared hosted address can be reached from both devices only when the app is deployed and its network and access settings allow them in.
+
+> **Pause and think:** If you open `localhost:3000` on your phone, which device is “local”? Try answering before continuing.
+
 ## Read the address
 
 In `http://localhost:3000`:
