@@ -17,6 +17,8 @@ Pick the smallest check that can fail for the problem you care about. One test n
 
 **Continuous integration (CI)** is a service that can run checks for commits or pull requests. A green check shows that the configured command reported success in that environment. Ask what ran, whether tests were skipped, and whether the result applies to this commit. A local pass can also differ from CI because test data, runtime versions or configuration differ. Keep these differences explicit rather than changing the code until one run happens to turn green.
 
+New to inspecting a page or viewing browser errors? Follow the optional [browser developer tools guide](browser-developer-tools.md) for a practice walkthrough.
+
 ## Debug from one observation
 
 Suppose an invoice due today shows Overdue. Resist the urge to ask the agent to “fix dates everywhere.” First, record one safe example: the sample due date, the expected status, the status you saw, the environment, and the business time zone. You can usually reason about this without live data.

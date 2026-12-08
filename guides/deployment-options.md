@@ -4,6 +4,8 @@ Start with what needs to keep running, not the name of the host. A portfolio mig
 
 New to the difference between a local app, a preview and a deployed site? Start with [localhost and deployment](localhost-and-deployment.md), then return here to compare hosting choices.
 
+Building an installable phone app? Take the [mobile apps and publishing side path](mobile-apps-and-publishing.md) for builds, store testing, and the difference between distributing the app and hosting its backend.
+
 ## Match the workload
 
 | What you're shipping | What to look for | Examples to investigate |

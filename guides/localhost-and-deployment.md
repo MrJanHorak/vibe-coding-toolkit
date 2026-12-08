@@ -29,6 +29,8 @@ A browser can show a local HTML file directly using a `file://` address, as in t
 
 When the local server stops, that local address usually stops serving the app. A local app might still connect to a remote database or API: **local code does not guarantee local data**. Check your environment settings and credentials before testing actions that write records.
 
+If you're wondering what a server actually does, explore [what is a server?](what-is-a-server.md), then return here.
+
 ## Three places you might see your app
 
 | Place | What it means | Who can see it? |

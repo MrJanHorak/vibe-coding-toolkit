@@ -4,6 +4,8 @@ Suppose the agent recommends a web framework, a database, a hosted identity serv
 
 A **stack** is the set of technologies you use. **Architecture** is how you divide responsibilities among them. Two apps can use the same stack and make different architecture choices: one might enforce invoice ownership in an application server, while the other relies on policies in a managed data service. Both still need to answer the same question: what stops one account from seeing another account's records?
 
+If framework names are new to you, take the optional [frameworks and libraries side path](frameworks-and-libraries.md) for a beginner-friendly comparison of React, Next.js, Django and a static page.
+
 ## Choose for the next real requirement
 
 | Next requirement | A reasonable place to start | What you still have to decide |
