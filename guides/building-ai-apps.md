@@ -33,11 +33,12 @@ flowchart LR
     Visitor["Visitor asks"] --> App["App checks and prepares request"]
     App --> Model["AI model responds"]
     App --> Sources["Allowed park descriptions"]
+    Sources --> App
     Model --> App
     App --> Visitor
 ```
 
-In this simplified design, the application obtains the permitted descriptions and supplies relevant information to the model. The response comes back through the application to the visitor. The diagram describes responsibilities; an implementation may arrange them differently.
+In this simplified design, the application obtains the permitted descriptions and supplies relevant information to the model. The source descriptions return to the application, which includes relevant permitted information in the request to the model. The response comes back through the application to the visitor. The diagram describes responsibilities; an implementation may arrange them differently.
 
 A **model** generates an answer from the information it receives. The application decides which data to supply, applies access rules and handles errors. An API connects software to a service. See [what is a server?](what-is-a-server.md) if those pieces are new.
 
@@ -57,6 +58,12 @@ A helpful way to grow the project is to give the assistant more responsibility o
 For example, “Cancel my booking” should not let a model decide who owns the booking. The app must check the actual user and record at the point of action. A confirmation should identify the intended action and target clearly. In a practice environment, check that a denied action leaves the record unchanged and that an authorized action works. Consider retries and duplicate effects for real actions.
 
 An agent can make useful suggestions without access to every service. Limit each tool's permissions, data, and spending or action capacity to what the job requires. A project instruction or model prompt is guidance, not an enforced security control.
+
+## When a convincing answer isn't a fact
+
+Jan heard about a fashion and hair-products app that recommended a product that did not exist. He also heard about a trading app whose AI agent reported positive trades when, in reality, no trades had occurred. These are examples reported by friends; we don't know the underlying cause in either case.
+
+The practical questions are clearer than the cause: can the product recommendation be checked against an actual, current catalog? Does the trade report agree with the authorized record of completed trades? A fluent explanation or reassuring number isn't evidence by itself. A wrong product recommendation can mislead a customer; an invented financial result can have serious consequences. For consequential applications, define appropriate independent checks and seek qualified review before relying on the output.
 
 ## The note hidden in the park description
 

@@ -22,6 +22,12 @@ Think of the film *50 First Dates*: when you start a new conversation, don't ass
 
 **New to Git or diff reviews?** Follow the optional [Git and diff side path](git-and-diffs.md) for a line-by-line example and a practice review, then return here.
 
+## When the helper adds a whole new room
+
+Jan has seen a coding agent build features he hadn't requested, and sometimes change or miss the original purpose of an app. Imagine asking someone to repair a shelf and coming home to find they've also decided the room needs a new wall. The wall might be impressive, but you still need to know whether the shelf holds your books.
+
+Before a task starts, name the outcome, what's in scope and what must remain unchanged. Afterward, compare the changed files and behavior with that request. If the agent spots a worthwhile extra feature, it can record the idea for a separate decision. Permissions, branches and other tool controls help enforce boundaries that instructions alone cannot.
+
 ## Read the change before approving it
 
 Git tracks versions of source files. A **branch** gives a change its own line of work. A **commit** records a snapshot of the tracked project. It includes the changes you staged, not every change sitting on your computer. A **diff** shows what differs between two states, such as the branch and its base. A **pull request** is the place to propose bringing those changes together; opening one doesn't merge anything.

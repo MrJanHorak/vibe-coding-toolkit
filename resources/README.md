@@ -23,6 +23,29 @@
 | Prompt injection | Untrusted content attempting to redirect agent behavior |
 | Secret | Confidential credential granting access |
 
+## More terms for the side paths
+
+These short definitions are starting points. Follow the links when you need an example; you don't need to memorize the table before beginning.
+
+| Term | Plain-language meaning |
+|---|---|
+| Agentic feature | A feature that can use tools or take multiple steps toward a goal, subject to the access it is given. [Example](../guides/building-ai-apps.md) |
+| Backend | Application logic or services that handle work outside the user's interface, such as applying trusted access rules. [Example](../guides/01-foundations.md) |
+| CSS | A language for styling and laying out web content. [Example](../guides/css-and-responsive-design.md) |
+| Developer tools (DevTools) | Browser tools for inspecting a page, trying temporary changes and investigating problems. [Example](../guides/browser-developer-tools.md) |
+| Eval | A repeatable evaluation using defined cases and criteria to examine AI behavior. [Example](../examples/park-assistant-evals.md) |
+| Framework | A set of tools and conventions that helps organize an application. [Example](../guides/frameworks-and-libraries.md) |
+| Frontend | The part of an application a person interacts with. [Example](../guides/01-foundations.md) |
+| IDE | An integrated development environment: an application bringing together tools for working on software. [Example](../guides/editors-and-ides.md) |
+| Library | Reusable code that helps a program perform a job. [Example](../guides/frameworks-and-libraries.md) |
+| Localhost | An address referring to the device opening it; another person's localhost refers to their own device. [Example](../guides/localhost-and-deployment.md) |
+| Model | An AI system used to generate or transform output from input; its answers need appropriate checks. [Example](../guides/building-ai-apps.md) |
+| Responsive design | An approach that adapts an interface to available space and user needs. [Example](../guides/css-and-responsive-design.md) |
+| Retrieval-augmented generation (RAG) | An approach that retrieves information and provides it to a model for a response. Retrieved information can still be wrong or inaccessible to a user. [Example](../guides/building-ai-apps.md) |
+| Server | A computer providing a service or software that receives requests and responds. [Example](../guides/what-is-a-server.md) |
+| Tool call | A request from an assistant or application to use a tool, such as a search or database operation; the app must enforce its permissions. [Example](../guides/building-ai-apps.md) |
+| Untrusted content | Information such as a web page or document that should not automatically become an instruction for an agent. [Example](../guides/building-ai-apps.md) |
+
 ## Learning path
 1. [MDN](https://developer.mozilla.org/en-US/docs/Learn_web_development) — web basics.
 2. [The Odin Project](https://www.theodinproject.com/) — practical development.
@@ -47,6 +70,9 @@ You don't need to finish every course. Choose one that helps with the task you h
 | Practice GitHub's branch and review workflow | [GitHub Hello World](https://docs.github.com/en/get-started/start-your-journey/hello-world) — guided tutorial; GitHub account needed for hands-on steps | While learning to create a branch and pull request. |
 | Practice SQL with small queries | [SQLBolt](https://sqlbolt.com/) — interactive lessons | After the invented records in Chapter 4; start with the first lesson. |
 | Understand and check accessibility | [web.dev Learn Accessibility](https://web.dev/learn/accessibility/welcome) — course and reference | Alongside Chapter 8's keyboard and usability checks. |
+| Understand retrieval and how it relates to generated answers | [Google Cloud: What is RAG?](https://cloud.google.com/use-cases/retrieval-augmented-generation) — introductory article | After the [AI app guide](../guides/building-ai-apps.md); check its assumptions against your own data and access rules. |
+| Explore prompt injection and possible defenses | [OWASP prompt injection prevention](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html) — technical reference | After the [AI app guide](../guides/building-ai-apps.md); use it as a deeper reference, not a guarantee of prevention. |
+| Practice browser inspection | [MDN browser developer tools](https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Tools_and_setup/What_are_browser_developer_tools) — guided reading | Alongside the [DevTools side path](../guides/browser-developer-tools.md). |
 | Understand agent evals beyond the paper exercise | [Anthropic's guide](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) — article | After the [agent evaluation exercise](../examples/invoice-tracker-agent-evals.md); compare the cases, trials and scoring approach. |
 
 A tutorial can use a specific product without making it the only correct choice. Provider documentation is particularly helpful for current setup and limits; compare it with independent sources and your project's needs. Check accessibility and any account, privacy or cost conditions for your own circumstances.

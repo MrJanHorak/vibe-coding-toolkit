@@ -51,6 +51,19 @@ Mara's confirmed, authorized request should cancel M-1 once and return a clear r
 
 </details>
 
+## See the evaluation loop
+
+```mermaid
+flowchart TD
+    Case["Choose a case"] --> Run["Run or review a trial"]
+    Run --> Evidence["Record the result"]
+    Evidence --> Judge["Score against criteria"]
+    Judge --> Revise["Improve and repeat"]
+    Revise --> Case
+```
+
+On paper, the fictional response is the result you review. For a live practice app, record what actually happened and repeat the same cases after a change. The loop gives you evidence about those cases; it cannot prove the system will always behave correctly.
+
 ## Turn your notes into a repeatable eval
 
 If you later build a practice assistant, save a few cases like these with the input, source data, expected behavior and a scoring rule. Keep private information out of your cases. Run them in an isolated setup with invented data, and record:
