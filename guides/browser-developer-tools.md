@@ -19,6 +19,8 @@ Use a practice page you control with fictional information, such as the [first d
 
 On Windows and Linux, `Ctrl+Shift+I` commonly opens DevTools; on a Mac, `Cmd+Option+I` commonly does. Right-clicking and choosing Inspect is a reliable starting point; browser settings and shortcuts can vary. You can close DevTools with its close button when finished.
 
+> **See it in a real browser:** [Chrome's Inspect mode walkthrough](https://developer.chrome.com/docs/devtools/inspect-mode) shows an element highlighted on a page. Look for the selected element and the associated styles; the buttons and layout may differ in your browser.
+
 ## Try a temporary design change
 
 1. Select the practice heading and locate a visible rule for it in Styles or Rules. If there isn't an obvious rule, use the editable `element.style` area in Chrome or Edge (Firefox offers a similar element style area).
