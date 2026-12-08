@@ -28,6 +28,8 @@ On Windows and Linux, `Ctrl+Shift+I` commonly opens DevTools; on a Mac, `Cmd+Opt
 
 **To keep a change**, update the appropriate source file in your editor, save it and reload the practice page. Review the diff and run your checks. If an agent helps, describe the selected element, the property, the value you tried and the observed result; ask it to find the appropriate source rule instead of assuming DevTools has saved your project.
 
+> **A useful pause:** Before changing your source files, write down the element, CSS property, value and what you observed. That note is also useful if you ask an agent for help.
+
 ## Explore spacing with the box model
 
 Select a park card and look for the **box model** diagram in the Styles, Computed or Layout area. A useful starting picture is: content in the middle, **padding** inside the border, and **margin** outside it. Borders, sizing rules and layout also influence the final result.
