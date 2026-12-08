@@ -19,6 +19,8 @@ Pick the smallest check that can fail for the problem you care about. One test n
 
 New to inspecting a page or viewing browser errors? Follow the optional [browser developer tools guide](browser-developer-tools.md) for a practice walkthrough.
 
+Building an AI feature inside your app? Try the [fictional park assistant eval](../examples/park-assistant-evals.md) to practice checking supported answers, missing information and actions.
+
 ## Debug from one observation
 
 Suppose an invoice due today shows Overdue. Resist the urge to ask the agent to “fix dates everywhere.” First, record one safe example: the sample due date, the expected status, the status you saw, the environment, and the business time zone. You can usually reason about this without live data.
