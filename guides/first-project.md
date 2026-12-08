@@ -4,6 +4,8 @@ Perhaps you have an idea for a local dog park guide where people can leave revie
 
 Our first version is a **static page**: a page served as files, with no account, database, review submission or live information. It lists three invented parks and tells visitors this is a practice example. You can apply the same loop to an event page, a hobby club or an internal work idea using fictional information. A public directory of real places needs a plan for accuracy and updates; user submissions add privacy, security and moderation responsibilities.
 
+Need a place to write and save project files? See [what an editor or IDE is](editors-and-ides.md) for a beginner-friendly setup.
+
 ## Before you begin
 
 You need a computer, a browser, a text editor or AI coding environment, and somewhere to keep a project folder. GitHub is useful for version history and review, but you can practice the page locally without an account. Publishing is optional and requires a hosting account. Interfaces and prices change; check a provider's current instructions and limits before connecting a repository.
@@ -55,6 +57,8 @@ Keep the checked version untouched. If you're working locally, duplicate the pro
 3. Reload the recovered page and run the same check. Look for all three names and descriptions and both notices. If those are back, you have evidence that you recovered the page, not just that you clicked Restore.
 
 Write down what failed, what you restored, and what passed afterward. Note anything you didn't check. This drill restores files for a static page. A saved code version doesn't restore data in an external database.
+
+Wondering why a local file or localhost link won't open on a friend's device? Take the [localhost and deployment side path](localhost-and-deployment.md).
 
 ## 5. Decide whether to share it
 
