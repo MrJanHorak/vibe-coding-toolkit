@@ -23,7 +23,7 @@ Building an AI feature inside your app? Try the [fictional park assistant eval](
 
 ## Is the whole job done?
 
-![A freshly mown lawn with a lawnmower left outside and an empty trash bin near the door.](../assets/unfinished-chores.png)
+![A freshly mown lawn with a lawnmower left outside and an empty trash bin near the door.](../assets/unfinished-chores.webp)
 
 *The lawn looks great. Is the job finished?*
 

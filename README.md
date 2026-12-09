@@ -6,7 +6,7 @@ From idea to reliable software: a practical guide for people building with AI co
 
 A powerful tool makes work possible, but you still need to choose the right tool and understand the job. A jackhammer might put a picture on a wall, but the wall might not appreciate it. Planning gives your tools a useful job to do.
 
-![A person holds a jackhammer beside a small framed picture; a regular hammer rests nearby.](assets/jackhammer-picture.png)
+![A person holds a jackhammer beside a small framed picture; a regular hammer rests nearby.](assets/jackhammer-picture.webp)
 
 *Choose the tool for the job—and make a plan before you put a hole in the wall.*
 

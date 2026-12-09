@@ -66,7 +66,7 @@ A different model can provide an independent perspective, but it can repeat the 
 
 A conversation can become a messy workbench: an old note sits beside the new plan, an incorrect measurement gets copied, and the tool you need is buried under unrelated projects. These names help describe different problems; they aren't a reliable diagnosis on their own.
 
-![A builder and robot stand at a cluttered workbench with copied measurements, old notes, unrelated tools and two different blueprints.](../assets/context-workbench.png)
+![A builder and robot stand at a cluttered workbench with copied measurements, old notes, unrelated tools and two different blueprints.](../assets/context-workbench.webp)
 
 *Copied measurements can represent poisoning; the pile of old notes, distraction; unrelated tools, confusion; and competing blueprints, a clash. The picture is an analogy, not a way to diagnose a specific failure.*
 
