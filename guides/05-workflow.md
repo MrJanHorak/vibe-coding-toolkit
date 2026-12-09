@@ -16,9 +16,9 @@ A shared [agent guidance file](../templates/AGENTS.md) can point to those docume
 
 *“Welcome back! Here's what we're building and where we left off.”*
 
-In early AI-assisted projects, Jan found himself repeating the same correction as a long session continued to make the same mistake. Sometimes important context was buried or inconsistent; sometimes the actual problem needed a better investigation. A long context window is not a guarantee that every detail will receive the right attention, and a fresh session isn't a magic fix.
+In my early AI-assisted projects, I kept repeating the same correction while a long session kept making the same mistake. Sometimes important context was buried or inconsistent; sometimes the actual problem needed a better investigation. A long context window is not a guarantee that every detail will receive the right attention, and a fresh session isn't a magic fix.
 
-Think of the film *50 First Dates*: when you start a new conversation, don't assume yesterday's discussion is available. Some tools carry over summaries or project instructions, so ask what the agent actually read. Give it a concise handoff with the current branch, desired behavior, observed result, attempts, relevant files and what it must not change. Check those details against the project itself. See [when you and the agent get stuck](when-stuck.md) for a worked handoff and a troubleshooting example.
+Think of *50 First Dates*: when you start a new conversation, don't assume yesterday's discussion is available. Some tools carry over project instructions or summaries, so check what this session actually read. Give it a short handoff with the current branch, desired behavior, observed result, what you've tried, relevant files and what it must not change, then check its summary against the project itself. [When you and the agent get stuck](when-stuck.md#give-a-fresh-session-a-useful-handoff) has a worked handoff you can copy.
 
 **New to Git or diff reviews?** Follow the optional [Git and diff side path](git-and-diffs.md) for a line-by-line example and a practice review, then return here.
 
@@ -28,7 +28,7 @@ Think of the film *50 First Dates*: when you start a new conversation, don't ass
 
 *The shelf was the job. The wall is a separate conversation.*
 
-Jan has seen a coding agent build features he hadn't requested, and sometimes change or miss the original purpose of an app. Imagine asking someone to repair a shelf and coming home to find they've also decided the room needs a new wall. The wall might be impressive, but you still need to know whether the shelf holds your books.
+I've seen a coding agent build features I hadn't asked for, and sometimes change or miss the original purpose of an app. Imagine asking someone to repair a shelf and coming home to find they've also decided the room needs a new wall. The wall might be impressive, but you still need to know whether the shelf holds your books.
 
 Before a task starts, name the outcome, what's in scope and what must remain unchanged. Afterward, compare the changed files and behavior with that request. If the agent spots a worthwhile extra feature, it can record the idea for a separate decision. Permissions, branches and other tool controls help enforce boundaries that instructions alone cannot.
 

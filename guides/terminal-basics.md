@@ -27,7 +27,7 @@ These are examples, not paths you must have. To move to your actual project, typ
 
 ## Run a command and read what happened
 
-If a lesson needs Node.js, `node --version` asks the installed program for its version. The AI API example needs Node.js 20 or newer. If the command reports that Node isn't recognized or found, check installation using the [official Node.js download page](https://nodejs.org/en/download) and its instructions for your system, then open a fresh terminal. Similarly, `git --version` checks for Git if a lesson needs it; consult [Git's official downloads](https://git-scm.com/downloads) if missing. Don't install software just because an unknown message says to.
+If a lesson needs Node.js, `node --version` asks the installed program for its version. The AI API example needs a currently supported long-term support (LTS) version of Node.js. If the command reports that Node isn't recognized or found, check installation using the [official Node.js download page](https://nodejs.org/en/download) and its instructions for your system, then open a fresh terminal. Similarly, `git --version` checks for Git if a lesson needs it; consult [Git's official downloads](https://git-scm.com/downloads) if missing. Don't install software just because an unknown message says to.
 
 A command normally finishes when the prompt returns. A server may keep running and show a local address instead; press **Ctrl+C** in that terminal to stop it. A question or sign-in prompt may be waiting for input. Read it before responding. If you see an error, keep the exact message and the command you ran, remove private information, and use [when you get stuck](when-stuck.md). A warning isn't necessarily a failure; check whether the command completed and what it reported.
 

@@ -6,7 +6,7 @@ This is a practice project with **invented data**. It uses browser storage on on
 
 ## What you need
 
-A copy of this repository, a text editor, a desktop browser and Node.js 20 or newer. The tiny included server uses Node's built-in modules; it doesn't need a package install, account or external service. Need help opening a terminal in the folder? See [terminal basics](terminal-basics.md).
+A copy of this repository, a text editor, a desktop browser and a currently supported long-term support (LTS) version of Node.js. The tiny included server uses Node's built-in modules; it doesn't need a package install, account or external service. Need help opening a terminal in the folder? See [terminal basics](terminal-basics.md).
 
 In your file manager, open your local copy of the repository, open `examples`, and copy the `park-shortlist` folder to a separate practice location such as Documents. Open **that copied folder** in your editor. Keep the original unchanged so you have a reference. In the terminal, confirm you are in the copied folder, then run:
 
@@ -19,7 +19,7 @@ Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) on the **same computer**. 
 ## Follow one choice
 
 1. Read the page and confirm the three parks are fictional.
-2. Select **Add Maple Meadow to shortlist**. The button changes to Remove, and the status reports that the shortlist was updated.
+2. Select **Add Maple Meadow to shortlist**. The button changes to **Remove Maple Meadow from shortlist**, and the status line says Maple Meadow was added.
 3. Reload the page. Does Maple Meadow still show as selected?
 4. Remove it, reload and check that it stays removed.
 5. Tab to a button and check that focus is visible; use Enter or Space to operate it. Try a narrow window too.
@@ -42,7 +42,7 @@ Browser storage belongs to a browser profile and origin. A different browser, pr
 
 ## Try a small change
 
-Add a fourth invented park in the HTML. Then inspect the JavaScript: it has a fixed list of button names, so ask how to make the name match your new button safely and update the code. Review what changed, test adding and removing the new park, and recheck an original park. If an agent helps, ask it to explain the code and propose the change before editing.
+Add a fourth invented park in the HTML by copying one of the existing list items and giving its button a new `data-park` value. Before reloading, predict whether the JavaScript will need to change. (Hint: look at how `parkName` finds the name for each button.) Then check your prediction. Review what changed, test adding and removing the new park, and recheck an original park. If an agent helps, ask it to explain the code and propose the change before editing.
 
 > My fictional shortlist currently remembers choices in one browser. Help me add [invented park] and explain which files and checks need to change. Keep storage local, preserve the existing three parks and accessibility behavior, and don't add accounts, packages or external services. Explain your plan before editing.
 
