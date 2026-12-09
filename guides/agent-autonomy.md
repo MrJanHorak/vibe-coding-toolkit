@@ -53,7 +53,7 @@ Compare the requested park and change with the actual diff; ask why River Walk c
 
 > For [task], explain what you can read and change, what you plan to do, where you will pause for confirmation, and how we can verify the actual outcome. Do not perform the action yet. Flag any access or information you don't need.
 
-**Further reading:** [Anthropic: Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) � [OWASP: risks for LLM applications](https://genai.owasp.org/).
+**Further reading:** [Anthropic: Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) · [OWASP: risks for LLM applications](https://genai.owasp.org/).
 
-**Return to:** [AI app guide](building-ai-apps.md) � [Agent workflow](05-workflow.md) � [Park assistant eval](../examples/park-assistant-evals.md).
+**Return to:** [AI app guide](building-ai-apps.md) · [Agent workflow](05-workflow.md) · [Park assistant eval](../examples/park-assistant-evals.md).
 

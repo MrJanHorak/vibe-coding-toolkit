@@ -8,6 +8,10 @@ This side path introduces common mistakes, where the protection belongs and how 
 
 **Starting small?** For a static practice page with no accounts, submissions or private data, focus on what the page includes, its dependencies, and what you publish. Add the relevant checks when you introduce accounts, storage, uploads or AI.
 
+![A builder admires a closed front door while a robot points to an open side gate.](../assets/security-side-gate.png)
+
+*The front door looks ready. Have we checked the other ways in?*
+
 ## First: understand who controls what
 
 Imagine a door marked “Employees only.” The sign can guide a visitor, but someone still has to check whether the person opening the door is allowed inside.

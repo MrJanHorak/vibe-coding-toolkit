@@ -20,7 +20,7 @@ The instructions express the app's intent. The input supplies the particular que
 
 ## Run the search without an account
 
-You need a copy of this repository and Node.js 20 or newer. Open a terminal in the **repository root**, the folder containing its README. If you haven't used a terminal, your editor can open one; check the folder before typing. Run:
+You need a copy of this repository and Node.js 20 or newer. New to finding a folder or running a command? Start with [terminal basics](terminal-basics.md). Open a terminal in the **repository root**, the folder containing its README. If you haven't used a terminal, your editor can open one; check the folder before typing. Run:
 
 ```bash
 node examples/ai-park-demo/park-demo.mjs
@@ -63,25 +63,28 @@ The first query shares the words “shaded” and “benches” with the River W
 
 This example uses the **OpenAI Responses API** as one concrete example, not a recommendation that it is the only provider. Follow the [current OpenAI quickstart](https://developers.openai.com/api/docs/quickstart) to create an API account and key, check your available model and current charges, and review the [API pricing](https://developers.openai.com/api/docs/pricing). A ChatGPT subscription and API billing are separate arrangements. A request sends the fictional question and retrieved descriptions to the provider and may incur charges.
 
-Keep the key private: don't put it in the script, a repository, a browser or mobile bundle, a screenshot, or a chat. Set it in the current terminal session, replacing the placeholder locally. Choose an available model from your provider account; model names and access can change. Do not copy the following placeholders literally.
+Keep the key private: don't put it in the script, a repository, a browser or mobile bundle, a screenshot, or a chat. The commands below prompt you for the key without putting the key itself into the command text. Use a private terminal, and never enter a real key while screen-sharing. Choose a model available to your API account.
 
-**Windows PowerShell:**
+**Windows PowerShell:** Run these one at a time in the terminal at the repository root. When prompted, paste your key privately; the entry is masked. Replace only the model placeholder with a model available to you.
 
 ```powershell
-$env:OPENAI_API_KEY = 'YOUR_API_KEY'
+$secureKey = Read-Host 'API key (input hidden)' -AsSecureString
+$env:OPENAI_API_KEY = [System.Net.NetworkCredential]::new('', $secureKey).Password
 $env:OPENAI_MODEL = 'YOUR_AVAILABLE_MODEL'
 node examples/ai-park-demo/park-demo.mjs --live "Which park has drinking water?"
 ```
 
-**macOS or Linux shell:**
+**macOS Terminal (zsh or bash):** Run these one at a time. When prompted, paste the key privately and press Enter; it will not be echoed. Replace the model placeholder.
 
 ```bash
-export OPENAI_API_KEY='YOUR_API_KEY'
+printf 'API key (input hidden): '
+read -rs OPENAI_API_KEY
+export OPENAI_API_KEY
 export OPENAI_MODEL='YOUR_AVAILABLE_MODEL'
 node examples/ai-park-demo/park-demo.mjs --live "Which park has drinking water?"
 ```
 
-Environment variables set this way normally apply to this terminal and its child processes. Close the terminal when finished; remove or revoke an exposed key through your provider. Avoid saving it in shell history or shared terminal sessions. For an actual web app, make model requests from trusted server-side code with a protected secret manager or environment; apply authentication, rate limits and authorization appropriate to the app.
+The hidden prompt avoids placing the key in the typed command and ordinary shell command history, but the key still exists in the process environment and memory; this is not a secret manager. Avoid shared or recorded terminal sessions. Environment variables apply to this terminal and its child processes. Close the terminal when finished; revoke or rotate a key that was exposed. For a deployed web app, make model requests from trusted server-side code with a protected secret manager or environment; apply authentication, rate limits and authorization appropriate to the app.
 
 In the script, `fetch` sends a JSON request to the provider's API. The authorization header carries the key; `model` selects the model, `instructions` describes the job, and `input` contains the question and search results. The program prints text returned in the response. A timeout, missing key or unsuccessful HTTP status produces an error instead of pretending there was an answer.
 
@@ -93,5 +96,5 @@ If the script reports missing settings, check both variable names in the same te
 
 For "Where can I sit in the shade?", did the search select River Walk? If it didn't, does the model have enough information to answer? Try "Which park has a swimming pool?" Does the answer acknowledge the gap? Keep the retrieved descriptions, actual answer and any limitations in your notes; a single success doesn't prove reliability. Use the [park eval](../examples/park-assistant-evals.md) for more cases.
 
-**Return to:** [How retrieval works](retrieval-and-rag.md) � [Build an AI app](building-ai-apps.md) � [Security and privacy](07-security.md).
+**Return to:** [How retrieval works](retrieval-and-rag.md) · [Build an AI app](building-ai-apps.md) · [Security and privacy](07-security.md).
 

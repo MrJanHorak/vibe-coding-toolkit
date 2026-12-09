@@ -70,7 +70,7 @@ To investigate a particular response, try the [inspect an AI answer and its sour
 
 > Help me compare a filter, keyword search and RAG for [my question]. Start with the smallest useful option. Describe how to keep results current, enforce access, handle missing information and evaluate both retrieval and answers. Use invented data; do not connect services or install anything yet.
 
-**Further reading:** [Microsoft: RAG and indexes](https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation) � [Google Cloud: What is RAG?](https://cloud.google.com/use-cases/retrieval-augmented-generation) � [OWASP prompt injection prevention](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html).
+**Further reading:** [Microsoft: RAG and indexes](https://learn.microsoft.com/en-us/azure/foundry/concepts/retrieval-augmented-generation) · [Google Cloud: What is RAG?](https://cloud.google.com/use-cases/retrieval-augmented-generation) · [OWASP prompt injection prevention](https://cheatsheetseries.owasp.org/cheatsheets/LLM_Prompt_Injection_Prevention_Cheat_Sheet.html).
 
-**Return to:** [AI apps](building-ai-apps.md) � [Park assistant eval](../examples/park-assistant-evals.md) � [Glossary](../resources/README.md).
+**Return to:** [AI apps](building-ai-apps.md) · [Park assistant eval](../examples/park-assistant-evals.md) · [Glossary](../resources/README.md).
 
