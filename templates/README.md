@@ -2,6 +2,8 @@
 
 A template is useful when it helps you make a decision, explain it to someone else, or check whether it worked. If every field is filled in but no one can tell what should happen when a save fails, the document isn't ready. If a short note answers the questions your next change raises, it may be enough.
 
+Each template explains its purpose and includes a clearly marked section to copy. Follow its links to existing worked examples; you don't need to copy the explanatory text into your project. Mark an item N/A when it doesn't apply and leave unresolved decisions visible.
+
 Start with one user and one action. For a small project, the problem, first change and checks can live in the same file. Split them up when the documents start answering different questions or changing at different speeds. Copy only what helps; the [filled-out invoice tracker documents](../examples/invoice-tracker-worked-documents.md) show how the pieces connect when the project needs several.
 
 ## Pick the document that answers your question
