@@ -30,6 +30,8 @@ Permissions and verification apply at every step; the diagram does not imply tha
 
 The steps can overlap. An agent may make many decisions about how to investigate while having no permission to publish anything. Conversely, a simple workflow can still have dangerous permissions. **Decision-making freedom and access are different questions.**
 
+Not sure what your agent can access? Try the [understand an agent's access prompt](../resources/quick-prompts.md#understand-an-agents-access), then check the actual settings.
+
 ## Set the boundary in the actual tools
 
 "Don't publish" is a helpful instruction, but it does not remove a publishing credential. Use an isolated practice environment, narrow permissions and explicit approval controls where appropriate. For a real action, trusted code should verify the user's identity and authorization for the target record, validate inputs, handle retries, and check the actual outcome. Confirming a request does not replace those checks.

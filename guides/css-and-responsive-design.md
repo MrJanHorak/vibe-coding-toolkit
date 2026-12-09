@@ -57,6 +57,8 @@ Try your important task at a narrow width, a wider desktop width, and at browser
 
 A browser's device emulator is useful for layout checks but doesn't fully replace testing on actual devices, browsers and assistive technologies.
 
+For a broader review of your own page, try the [check a design prompt](../resources/quick-prompts.md#check-a-design).
+
 ## Try it: a crowded park card
 
 Your three dog park cards look good on a laptop. On a narrow phone, the card extends beyond the screen and the button text is clipped. What should you ask the agent to inspect? How would you know it improved?

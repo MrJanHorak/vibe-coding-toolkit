@@ -27,6 +27,8 @@ flowchart TD
 
 If the outcome isn't observable yet, write a check. Then resolve important uncertainties or learn with a safe experiment. Small reversible decisions can be recorded as defaults. Only then ask for the smallest slice and its checks.
 
+**Have an idea but aren't sure how to check it?** Use the [define and check a feature prompt](../resources/quick-prompts.md#define-and-check-a-feature).
+
 ## Write the checks before the code
 
 An **acceptance criterion** is an observable result that tells you whether a requirement was met. “Handle bad amounts gracefully” is a wish, not a check. “Given a signed-in test user, when they submit an invoice with a negative amount, then no invoice is created and the form explains that the amount must be positive” gives you two things to verify. You can use Given/When/Then in plain English; you don't need a test framework to start.
