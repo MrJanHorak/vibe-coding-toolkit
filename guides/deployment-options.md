@@ -26,6 +26,8 @@ Before release, verify a preview cannot write to production, check the important
 
 If you expect a traffic spike, see [Design for growth without guessing](scalability.md) for what to measure and how to choose between a queue, more capacity, or accepting less work.
 
+**Want help comparing these options for your project?** Use the [choose where to publish prompt](../resources/quick-prompts.md#choose-where-to-publish). Check current provider terms before deciding.
+
 ## Try it: Same website, two jobs
 
 A web page accepts an invented clip and requests a render that can take several minutes. What would you compare before deciding where to deploy it? What would you measure before choosing GPU hosting?

@@ -28,6 +28,8 @@ The boxes are responsibilities, not a shopping list. One service can provide mor
 
 Want to understand what receives a request? Take the optional [what is a server?](what-is-a-server.md) side path, then return here.
 
+**Want an explanation of your own project?** Try the [explain a concept or feature prompt](../resources/quick-prompts.md#explain-a-concept-or-feature).
+
 ## Know which copy you're looking at
 
 **Local** usually means the copy running on your own computer. A **preview** is a separately reachable copy, often for review. **Production** is the one people rely on. These copies may look identical while having different settings, data, and consequences. Before an agent runs a command that changes records, have it identify the environment and make sure it's using test data and isolated credentials. A preview label does not guarantee isolation.

@@ -37,6 +37,8 @@ A **restore** brings back data from a backup or other recovery point. Restoring 
 
 Once the app has users, decide who watches for failures, reviews dependencies, responds when somebody loses access, and handles requests to export or delete data. Write those responsibilities down even if every answer is “me.” In a small project, that one page can be more useful than an elaborate operations dashboard nobody checks.
 
+Before inviting real users, the [readiness review prompt](../resources/quick-prompts.md#review-readiness-for-real-users) can help you organize evidence and outstanding checks.
+
 ## Try it: Decide what you would tell Mara
 
 On paper, consider three cases: a save is known to have failed; the invoice was written but its confirmation was lost; and a new release saved the wrong due date for several invoices. For each, write the user-facing message or next step, the evidence you'd look for, and one action you would avoid.

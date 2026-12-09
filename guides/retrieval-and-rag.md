@@ -56,6 +56,8 @@ River Walk is the strongest match: its description mentions shaded benches. If o
 
 The runnable [park search and model request](ai-api-example.md) deliberately uses exact word matching. Try "shaded benches" and then "sit in the shade." The second question illustrates how a simple search can miss a related passage; it does not demonstrate an embedding or vector search.
 
+To investigate a particular response, try the [inspect an AI answer and its sources prompt](../resources/quick-prompts.md#inspect-an-ai-answer-and-its-sources).
+
 ## Before using real documents
 
 - **Keep the index fresh.** Record sources and versions, update or remove changed documents, and decide how to handle stale results.
