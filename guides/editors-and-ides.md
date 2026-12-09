@@ -35,6 +35,8 @@ If you already use **Cursor** or **Google Antigravity**, either can be a sensibl
 
 You don't need to install multiple editors or every agent to follow this handbook. Pick a tool you can open, use to inspect and save files, and understand well enough to review changes. See [choose an AI coding tool](choosing-an-agent-tool.md) for specific agent options.
 
+Need to find your project folder or understand a command? See [terminal basics](terminal-basics.md).
+
 ## Try it: find your workshop
 
 1. Create a new, empty practice folder somewhere you can find again, such as a folder under Documents. Don't use a work repository or a folder containing unrelated private files.

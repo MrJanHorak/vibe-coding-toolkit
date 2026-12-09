@@ -1,6 +1,12 @@
 # Self-paced handbook: editorial plan
 
-The handbook teaches readers to make and verify software decisions with help from agents. It should work for someone studying alone, with no paid tools and no live personal data. Terms should be introduced when they explain something the reader can see or decide. Separate the ability to read the public repository from permission to redistribute the text: do not claim a reuse license without confirming it with the maintainer.
+## Current editorial priorities
+
+The main chapters now have optional guides for beginner tools, AI applications, retrieval and common security failures. The learning journey adds a static starter, a local-storage shortlist and terminal basics. Keep examples aligned, prompts linked from their lessons, and references current. Practice projects use fictional data; passing their checks does not establish production readiness.
+
+The review notes below record earlier work and may refer to a past review stage. Before the next release, review the new practice projects with a beginner, check rendering and accessibility, and confirm license scope and attribution in [LICENSES.md](LICENSES.md).
+
+The handbook teaches readers to make and verify software decisions with help from agents. It should work for someone studying alone, with no paid tools and no live personal data. Terms should be introduced when they explain something the reader can see or decide.
 
 ## Review status
 

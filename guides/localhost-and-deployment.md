@@ -4,6 +4,18 @@ You've built a page, opened it on your laptop and proudly send a friend `http://
 
 This is a very understandable mistake. The link looks like a web address because it is one. What matters is *where that address points from the device opening it*.
 
+
+## What stays where?
+
+```mermaid
+flowchart TD
+    Local["Local project files"] --> Browser["Browser on your device"]
+    Published["Published site files"] --> Visitors["Visitors' browsers"]
+    Published --> Data["Separate stored data, if used"]
+```
+
+The browser on your device can show your local files. Publishing puts a chosen version somewhere visitors can reach; changing your local files doesn't automatically update it unless your deployment process does so. A separate data store may hold user records and is not necessarily included in either set of files. This is a simplified map; some sites have no database, and a published application may have several services.
+
 ## Picture the difference
 
 ```mermaid

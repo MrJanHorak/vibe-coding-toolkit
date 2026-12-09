@@ -1,0 +1,7 @@
+body { margin: 0; font-family: system-ui, sans-serif; color: #173c36; background: #edf5ef; line-height: 1.5; }
+main { max-width: 46rem; margin: auto; padding: 1rem; }
+.parks { list-style: none; padding: 0; display: grid; gap: 1rem; }
+.parks li { background: white; border: 2px solid #347466; border-radius: .6rem; padding: 1rem; }
+h2 { margin-top: 0; }
+button { font: inherit; padding: .6rem; background: #173c36; color: white; border: 2px solid #173c36; border-radius: .3rem; cursor: pointer; }
+button:focus-visible { outline: 3px solid #a34a00; outline-offset: 3px; }

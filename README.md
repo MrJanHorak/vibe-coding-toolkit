@@ -18,6 +18,15 @@ A prototype can be disposable. A product with real users, personal information o
 
 ## Start here
 
+**Choose your next step:**
+
+- **New to this:** Read Chapters 1 and 2, then [build or inspect a static page](guides/first-project.md). You'll have a small page and a record of what you checked.
+- **Already building:** Start with [when you get stuck](guides/when-stuck.md) or [quick help](resources/quick-help.md). You'll identify a focused next check.
+- **Preparing for real users:** Work through [security](guides/07-security.md), [release](guides/08-release.md) and [maintenance](guides/maintenance.md). You'll make a release decision supported by evidence and open questions.
+
+Use the [learning journey map](resources/learning-journey.md) to track your own progress; the longer directory below is there when you need it.
+
+
 If you're learning on your own, begin with Chapters 1 and 2. You'll trace one click through a web app and turn an idea into a plan you can check. Both exercises work on paper; you don't need an agent, an account, or a paid service. Try each exercise before opening its suggested answer. If you already have a project, do the exercise once with the fake invoice tracker, then repeat it with a small feature from your own project.
 
 Follow the chapters in order if you're new to the subject. Each one teaches a decision you'll make again in the capstone. The main path is paper-first; the templates and further reading are there when you need them, not homework to finish first.
@@ -59,6 +68,8 @@ Choose the next question that fits your project. These are side paths you can vi
 ### Start building
 
 - [First practical project: a community dog park guide](guides/first-project.md) — plan and check a small page.
+- [Next project: remember a park on one device](guides/park-shortlist.md) — practice a small interactive feature.
+- [Your first few minutes in a terminal](guides/terminal-basics.md)
 - [What is an IDE, and which editor should I use?](guides/editors-and-ides.md)
 - [Choose and start an AI coding tool](guides/choosing-an-agent-tool.md)
 
@@ -110,6 +121,8 @@ Choose the next question that fits your project. These are side paths you can vi
 
 - [Worked example: invoice tracker](examples/invoice-tracker.md)
 - [Capstone: Would you release this invoice tracker?](examples/invoice-tracker-capstone.md) — no setup required; includes an answer key.
+- [What does this check actually show?](resources/evidence-quick-reference.md)
+- [Learning journey and self-check](resources/learning-journey.md)
 - [Glossary and learning resources](resources/README.md)
 - [Research review and limitations](resources/research-review.md)
 
@@ -136,3 +149,7 @@ Use the capstone as a paper review in class or as a take-home exercise. Ask lear
 
 Adapted from a Gemini Deep Research report supplied by Jan Horak, with editorial corrections and selected primary-source checks. This is educational guidance, not a guarantee of application security. See the research review for scope.
 
+
+## License and reuse
+
+Learning material and original illustrations are offered under CC BY 4.0; the materials in the `templates/` folder are offered under MIT. See [LICENSES.md](LICENSES.md) for precise scope, attribution and exclusions, including screenshots and third-party material.

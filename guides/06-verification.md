@@ -41,6 +41,8 @@ Look for the smallest observation that distinguishes two explanations. Is the du
 
 If the date is correct, test the comparison with a known business date. For a rule that says *strictly before today*, the due-today case should fail if the code checks “on or before.” When practical, see the new test fail for the expected reason before applying the fix, then see it pass. A failing test that never got past setup does not prove it caught the bug. If you have tried several changes without learning anything, stop and inspect the diff before making another. Preserve uncommitted work; don't use a destructive reset as a shortcut.
 
+Keep the [evidence quick reference](../resources/evidence-quick-reference.md) nearby when interpreting a check.
+
 ## Try it: Write a check that could fail for the right reason
 
 Use the fake records in [Chapter 4](04-data.md). Imagine the app reports INV-19 as overdue on June 15, 2026. You don't need an app: on paper, write one reproduction, a second case that would show a bad fix, and what you would ask an agent to report after checking both.

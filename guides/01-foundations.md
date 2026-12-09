@@ -38,6 +38,8 @@ Want to understand what receives a request? Take the optional [what is a server?
 
 If local addresses and shared URLs are unfamiliar, the optional [localhost and deployment side path](localhost-and-deployment.md) explains why localhost on your device isn't the same place as localhost on someone else's.
 
+For a quick comparison of observations and what they do—and don't—establish, see [what a check shows](../resources/evidence-quick-reference.md).
+
 ## Decide how much proof you need
 
 A disposable demo with invented records is a good place to learn. If it forgets an invoice, the cost is a reset. If a business relies on it to know who hasn't paid, missing records can cost real money. Before inviting others in, learn who can see or change data, show that the important workflows work beyond your own account, and decide who responds when something goes wrong. If you can't assess a high-stakes decision involving sensitive records or payments, get qualified help before using real data.

@@ -40,6 +40,12 @@ Need help making a page fit a phone? Explore [CSS and mobile-first design](css-a
 
 To inspect your page and experiment with its appearance, try the optional [browser developer tools guide](browser-developer-tools.md).
 
+### Prefer to begin without an agent?
+
+Open the [fictional starter HTML](../examples/park-page-starter/index.html). To use it, download or clone the repository, then use your file manager to copy `examples/park-page-starter` into a separate practice folder. Open the copy's `index.html` in a browser and in your editor. The `<h1>` marks the main heading; each `<article>` contains one park. Change the heading text, save, reload and observe the result. Add a fourth invented park by following one of the existing articles.
+
+This is one possible implementation, not an answer you must copy over work you've already made. Keep your own files intact and compare the differences when useful.
+
 ## 3. See what actually changed
 
 For a local page, locate `index.html` in the folder and open it in your browser. If the agent made a separate CSS file, it should be alongside it or in the location it describes. If the page opens without styling, check whether the stylesheet path points to an existing file; ask the agent to investigate instead of adding a framework.
@@ -85,4 +91,4 @@ A public URL makes the example reachable, not verified or ready to collect data.
 
 </details>
 
-**Next:** [When you get stuck](when-stuck.md) or return to [planning](02-planning.md).
+**Next:** Try the optional [park shortlist](park-shortlist.md) to remember one choice in your browser, visit [when you get stuck](when-stuck.md), or return to [planning](02-planning.md).

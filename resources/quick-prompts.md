@@ -6,9 +6,9 @@ Check the selected project, tool permissions and proposed actions. Don't paste c
 
 ## Find the prompt you need
 
-- **I'm starting:** [Explain a concept or feature](#explain-a-concept-or-feature) · [Define and check a feature](#define-and-check-a-feature)
-- **I'm building:** [Plan a small change](#plan-a-small-change) · [Check a design](#check-a-design) · [Review a diff](#review-a-diff)
-- **I'm stuck:** [Investigate a problem](#investigate-a-problem) · [Start a fresh session](#start-a-fresh-session)
+- **I'm starting:** [Explain a concept or feature](#explain-a-concept-or-feature) · [Learn from code](#learn-from-a-small-part-of-the-code) · [Define and check a feature](#define-and-check-a-feature)
+- **I'm building:** [Add a local feature](#add-a-feature-to-a-static-project) · [Plan a small change](#plan-a-small-change) · [Check a design](#check-a-design) · [Review a diff](#review-a-diff)
+- **I'm stuck:** [Get help with setup](#get-help-with-setup) · [Investigate a problem](#investigate-a-problem) · [Start a fresh session](#start-a-fresh-session)
 - **I'm checking security:** [Map security boundaries](../guides/common-app-security.md#ask-an-agent-for-a-security-conversation) — use fictional data and inspect actual controls.
 - **I'm preparing to share:** [Choose where to publish](#choose-where-to-publish) · [Review readiness for real users](#review-readiness-for-real-users)
 - **I'm adding AI:** [Inspect an AI answer and its sources](#inspect-an-ai-answer-and-its-sources) · [Understand an agent's access](#understand-an-agents-access) · [Evaluate an AI feature](#evaluate-an-ai-feature)
@@ -27,6 +27,12 @@ For a concept rather than an existing project, replace the user action with the 
 
 The example is intentionally small. If the agent can't access your files, tell it that and provide a safe excerpt or ask it to describe the idea rather than pretending it inspected them.
 
+### Learn from a small part of the code
+
+> Explain the smallest part of this project involved when I [action]. Point to the relevant files and walk through what happens in plain language. Define unfamiliar terms, distinguish what you verified from assumptions, and give me one safe change I can try myself. Don't edit anything yet.
+
+Compare the explanation with the actual files. [First project](../guides/first-project.md)
+
 ### Define and check a feature
 
 > Help me turn [idea] into one small outcome for [user]. Describe the trigger, action and expected result; identify what is in scope and what should wait. Suggest observable checks for success and relevant failure or missing-data cases. Label assumptions and questions for me. Don't edit files, install anything or connect services yet.
@@ -34,6 +40,13 @@ The example is intentionally small. If the agent can't access your files, tell i
 Review the checks yourself. A specific result is easier to verify than “make it work.” [Planning](../guides/02-planning.md) · [PRD template](../templates/PRD.md)
 
 ## I'm building
+
+### Add a feature to a static project
+
+> My current project is [what it actually does]. I want to add [one feature]. Explain the smallest version I could try locally, what information it would remember, and what would be lost or unavailable on another device. Identify which security and storage decisions become necessary if I later share it with other users. Don't add accounts, install packages or connect services yet.
+
+[Park shortlist](../guides/park-shortlist.md) · [Data modeling](../guides/04-data.md)
+
 
 ### Plan a small change
 
@@ -54,6 +67,13 @@ A screenshot or narrow preview alone doesn't establish keyboard or assistive-tec
 Open the diff and untracked files yourself; the explanation is not proof. [Review a diff](../guides/git-and-diffs.md)
 
 ## I'm stuck
+
+### Get help with setup
+
+> I'm following [lesson and step] on [operating system]. I expected [result] but saw [sanitized error]. Explain the error in beginner-friendly language and give me one safe check at a time. Tell me what each check will show. Don't delete files, install software or access accounts without discussing it first.
+
+[Terminal basics](../guides/terminal-basics.md) · [When you get stuck](../guides/when-stuck.md)
+
 
 ### Investigate a problem
 

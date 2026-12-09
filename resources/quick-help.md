@@ -10,6 +10,8 @@ Think of this page as a trail map, not another chapter to finish. Pick the quest
 | “A new session needs to pick up my project.” | Provide the current goal, verified facts, branch, relevant files and what remains unknown. | [Context and handoffs](../guides/agent-context.md) · [Handoff prompt](quick-prompts.md#start-a-fresh-session) |
 | “The agent says it changed one thing.” | Compare the files and diff with the request; open untracked files too. | [Git and diffs](../guides/git-and-diffs.md) |
 | “My page looks different than I expected.” | Inspect the element and try a temporary style change; record what you observed. | [Browser DevTools](../guides/browser-developer-tools.md) · [CSS](../guides/css-and-responsive-design.md) |
+| “What folder is my terminal using?” | Show your current folder and list the files before running a project command. | [Terminal basics](../guides/terminal-basics.md) |
+| “What does this test actually prove?” | Separate the observation from claims that still need evidence. | [Evidence quick reference](evidence-quick-reference.md) |
 | “Can I share this localhost link?” | Localhost refers to the device opening it. Check how to publish a safe version. | [Localhost and deployment](../guides/localhost-and-deployment.md) |
 | “Should this feature use AI?” | Compare it with a filter, search or ordinary form before adding a model. | [Build an AI app](../guides/building-ai-apps.md) |
 | “Where did the chatbot get that answer?” | Compare the answer with the actual retrieved source and check what was missing. | [RAG](../guides/retrieval-and-rag.md) · [Park eval](../examples/park-assistant-evals.md) |
