@@ -29,7 +29,7 @@ A learner changes the dog park page. The agent reports, “Fixed the mobile layo
 
 The learner reviews the proposed change. The card now fits, but the heading is clipped. They don't mark the issue solved just because the original symptom improved: they ask the agent to check both conditions. After the next change, they reload and check a narrow and a wider viewport. They record which browser and widths they used, and that they haven't tested a physical phone.
 
-This is an illustrative exchange, not a result from a real test. Another root cause could produce the same symptom. The point is to connect a hypothesis to an observation and a check that could disprove it.
+Another root cause could produce the same symptom. The point is to connect a hypothesis to an observation and a check that could disprove it.
 
 ## Choose a useful next step
 
@@ -70,7 +70,7 @@ Ask the new session to identify the project and documents it read. Compare its a
 
 ## Look beyond the immediate fix
 
-Jan found in early AI-assisted projects that an attractive frontend could hide repeated functions or overloaded components. Those are review signals, not proof that every long component needs a rewrite. Ask the agent to map responsibilities and identify concrete duplication, its impact, and a small candidate for improvement. In React, shared hooks may be appropriate for reusable stateful behavior; ordinary shared functions may suit other cases. Review the trade-off and test behavior before and after a targeted change.
+In my early AI-assisted projects, I found that an attractive frontend could hide repeated functions and overloaded components. Those are review signals, not proof that every long component needs a rewrite. Ask the agent to map responsibilities and identify concrete duplication, its impact, and a small candidate for improvement. In React, shared hooks may be appropriate for reusable stateful behavior; ordinary shared functions may suit other cases. Review the trade-off and test behavior before and after a targeted change.
 
 **Try it:** An agent has “fixed” a bug twice and a third attempt proposes changing sign-in permissions. Write an expected result, one observation, one question about the current version and a boundary for the next investigation.
 

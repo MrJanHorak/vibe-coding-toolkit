@@ -5,12 +5,19 @@ const status = document.querySelector('#status');
 const validIds = new Set(buttons.map((button) => button.dataset.park));
 let selected = new Set();
 
+// Each button's label says what it will do next ("Add..." or "Remove...").
+// Because the label changes, the button doesn't also use aria-pressed;
+// a screen reader would otherwise announce both the new label and a pressed state.
+function parkName(button) {
+  return button.closest('li').querySelector('h2').textContent;
+}
+
 function updateButtons() {
   for (const button of buttons) {
-    const active = selected.has(button.dataset.park);
-    const name = button.dataset.park === 'maple' ? 'Maple Meadow' : button.dataset.park === 'river' ? 'River Walk' : 'Oak Grove';
-    button.setAttribute('aria-pressed', String(active));
-    button.textContent = `${active ? 'Remove' : 'Add'} ${name} ${active ? 'from' : 'to'} shortlist`;
+    const name = parkName(button);
+    button.textContent = selected.has(button.dataset.park)
+      ? `Remove ${name} from shortlist`
+      : `Add ${name} to shortlist`;
   }
 }
 
@@ -26,13 +33,16 @@ updateButtons();
 for (const button of buttons) {
   button.addEventListener('click', () => {
     const id = button.dataset.park;
-    selected.has(id) ? selected.delete(id) : selected.add(id);
+    const name = parkName(button);
+    const added = !selected.has(id);
+    if (added) selected.add(id);
+    else selected.delete(id);
     updateButtons();
     try {
       localStorage.setItem(storageKey, JSON.stringify([...selected]));
-      status.textContent = 'Shortlist updated in this browser.';
+      status.textContent = `${name} ${added ? 'added to' : 'removed from'} your shortlist in this browser.`;
     } catch {
-      status.textContent = 'Choice updated for this visit, but could not be saved in this browser.';
+      status.textContent = `${name} ${added ? 'added to' : 'removed from'} your shortlist for this visit, but it could not be saved in this browser.`;
     }
   });
 }

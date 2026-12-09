@@ -1,14 +1,8 @@
 # Side path: How much responsibility should an agent have?
 
-You ask for help with the yard. The grass is cut, but the lawnmower is still sitting outside and the empty trash bin has no new bag. The visible part of the job is done; the whole job isn't. Jan has seen the same thing with coding agents: a task can look finished while important checks or cleanup remain.
+Handing someone your house keys is different from asking them to water one plant. The more an agent can do on its own (edit files, run commands, send messages, spend money), the more its mistakes can cost and the less likely you are to notice them in time. And as the [unfinished-chores story in Chapter 6](06-verification.md#is-the-whole-job-done) shows, a task can look finished while important checks or cleanup remain.
 
-![A lawn is mowed, but the lawnmower remains outside beside an empty bin without a liner.](../assets/unfinished-chores.png)
-
-*The lawn looks done. What else did the job include?*
-
-Before giving an agent more responsibility, decide what "done" means, what it may access, and how you will check the result. The following ladder is a teaching aid, not a universal industry standard or a requirement to climb every rung.
-
-This diagram is a map of possible responsibilities, not a required progression:
+Before giving an agent more responsibility, decide what "done" means, what it may access, and how you will check the result. The ladder below is a teaching aid, not an industry standard. You don't have to climb every rung.
 
 ```mermaid
 flowchart TD

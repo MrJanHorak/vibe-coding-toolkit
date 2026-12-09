@@ -6,12 +6,14 @@ A **model** generates responses. A **coding agent** combines a model with an int
 
 ## Choose a starting point
 
+**Not sure? Pick the starting experience that feels comfortable:** a browser app builder can get you to a preview with little setup; an editor lets you work with files on your own computer. If you would rather explore without choosing an agent or creating an account, try the [starter page](first-project.md#prefer-to-begin-without-an-agent). You can change paths later.
+
 | Your situation | A reasonable place to begin | Consider |
 |---|---|---|
 | You prefer a visual editor with files and changes visible | Cursor, Google Antigravity, or VS Code with a supported coding extension such as GitHub Copilot or Claude Code | You'll choose a project folder and should learn where the change review and terminal are. |
 | You prefer a dedicated app or browser experience | Explore Codex, Claude Code or GitHub Copilot's available app or web options | Check whether work happens locally or remotely, what repository access is requested and how to review the resulting changes. |
 | You already like a terminal | Try the CLI for Codex, Claude Code, Cursor or GitHub Copilot | Learn the working directory and permission prompts; terminal use is optional for the main handbook. |
-| You are using a browser app builder | Start with its preview, version history and export options | Confirm what you can inspect, retrieve and deploy before relying on it. |
+| You've never coded and want to see an app quickly | A browser app builder such as Lovable, Bolt, v0 or Replit Agent | Find its preview, version history and export or code view first. Confirm what you can inspect, download and deploy before relying on it. |
 
 These are starting points, not rankings. Tool availability, platform support, subscriptions, free allowances, model choices, privacy terms and limits change. A product subscription and API billing are not automatically the same thing. Before signing in or enabling an integration, check the provider's current documentation, your organization's rules, what data is sent, and any usage or billing limits.
 
@@ -68,9 +70,15 @@ Cursor also offers a terminal agent. Use the CLI instructions and supported-plat
 
 ### Google Antigravity
 
-Google Antigravity is an agent-oriented development platform with editor and other interfaces. Use Google's [getting-started guide](https://antigravity.google/docs/ide-getting-started/) to select an available interface, install it from the official source and open your practice project. Start with one agent and the common inspection prompt above. Check the current permissions and review view before allowing file changes or commands.
+Google Antigravity is an agent-oriented development platform with editor and other interfaces. Use Google's [getting-started guide](https://antigravity.google/docs/getting-started/) to select an available interface, install it from the official source and open your practice project. Start with one agent and the common inspection prompt above. Check the current permissions and review view before allowing file changes or commands.
 
 If you prefer a guided lesson, Google also provides a [getting-started codelab](https://codelabs.developers.google.com/getting-started-agy-ide). Availability, account eligibility, limits and pricing can vary; check current terms.
+
+### Browser app builders: Lovable, Bolt and v0
+
+You can use these through a browser to describe an app, view a preview and ask for changes. The service may run code or store project data remotely, and account requirements, free allowances and export options vary. Start from the official sites ([Lovable](https://lovable.dev/), [Bolt](https://bolt.new/), [v0](https://v0.app/)) and use the same first prompt and practice task as everyone else.
+
+Before you rely on one, find three things: the **version history** (so you can go back), the **code view or export** (so you can see what was built and take it with you), and the **sharing settings** (so you know whether your preview is public). Check the free allowance and what happens when you run out. If you add a database or sign-in, everything in [Chapter 7](07-security.md) still applies.
 
 ### Replit Agent
 

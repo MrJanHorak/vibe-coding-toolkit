@@ -2,7 +2,7 @@
 
 You've seen a chatbot answer a question. What does the application actually send? Let's open the hood of a tiny fictional park assistant. You don't need an API account to read or run the first part.
 
-**What you'll learn:** where the question, instructions, retrieved descriptions, model response and API key fit. The example uses JavaScript in a local terminal and Node.js 20 or newer. It is a teaching script, not a public web server.
+**What you'll learn:** where the question, instructions, retrieved descriptions, model response and API key fit. The example uses JavaScript in a local terminal and a currently supported long-term support (LTS) version of Node.js. It is a teaching script, not a public web server.
 
 ## First, read the request
 

@@ -8,7 +8,9 @@ const files = {
   '/app.js': ['app.js', 'text/javascript; charset=utf-8'],
 };
 const server = createServer(async (req, res) => {
-  const file = files[req.url];
+  // Match the path only, so links such as /?ref=newsletter still load the page.
+  const { pathname } = new URL(req.url, 'http://127.0.0.1');
+  const file = files[pathname];
   if (req.method !== 'GET' || !file) { res.writeHead(404).end('Not found'); return; }
   try {
     const data = await readFile(new URL(file[0], import.meta.url));

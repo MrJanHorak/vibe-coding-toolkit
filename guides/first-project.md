@@ -60,11 +60,18 @@ If you're using Git, create a repository in the practice folder or create one on
 
 Keep the notice that the listings are fictional. Ask for one new line under the main heading: “This practice page does not show real park hours.” Reload and check that both notices and all three park names and descriptions are still visible. If something else changed, review the difference before saving.
 
-Keep the checked version untouched. If you're working locally, duplicate the project folder and name the duplicate `park-guide-recovery-drill`. The original folder is your saved version; you can also commit it if you're using Git. If you're using a browser-based builder, duplicate the project privately and save a named version inside that duplicate before making changes. Write down where your saved version is. If your builder doesn't support a private duplicate with version history, walk through the expected results below without changing the original and record that you didn't run the drill.
+Now practice going back. Keep this exercise in a **separate practice project**, with no unrelated files or real data. First save the checked version:
 
-1. In the practice copy, remove one park and reload. Your original check should now fail: there are only two parks. If the check still passes, make it more specific: look for all three names and descriptions, not just a list.
-2. Recover from the saved version. Locally, make a fresh copy of the untouched project folder and open `index.html` from that fresh copy. In a builder, restore the named version inside the practice project. Keep the original intact.
-3. Reload the recovered page and run the same check. Look for all three names and descriptions and both notices. If those are back, you have evidence that you recovered the page, not just that you clicked Restore.
+- **Using files on your computer:** copy the entire practice project folder and name the copy `park-guide-saved`. Keep it untouched as your backup.
+- **Using an app builder:** name or save a version in its history and check that you can find it again.
+
+Then try the drill:
+
+1. **Break the practice version.** Remove one park and reload. Your check should find only two parks. If it does not, improve the check.
+2. **Restore it.** For local files, make a *new copy* of `park-guide-saved` named `park-guide-recovered`, then open its `index.html`. In a builder, restore your named version in the practice project. Keep the saved copy or version available until you've checked the result.
+3. **Check again.** Reload the recovered page and look for all three names and descriptions and both notices. Compare the result with your plan.
+
+If you already use Git, a reviewed commit can be another recovery point. Check `git status` and review files before committing; use the [Git guide](git-and-diffs.md) to understand how to restore a specific file. Avoid commands that discard all changes unless you know exactly what they will affect.
 
 Write down what failed, what you restored, and what passed afterward. Note anything you didn't check. This drill restores files for a static page. A saved code version doesn't restore data in an external database.
 

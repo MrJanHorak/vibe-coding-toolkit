@@ -10,146 +10,126 @@ A powerful tool makes work possible, but you still need to choose the right tool
 
 *Choose the tool for the job—and make a plan before you put a hole in the wall.*
 
-You don't have to become an expert engineer before you can build something useful. Starting small, asking questions, checking results and learning from mistakes can help you become a capable builder. As the impact of a project grows, so does your responsibility to seek the expertise and evidence it needs.
+I made this toolkit for people who have an idea they care about and want to learn how to bring it to life with AI tools. Getting an agent to build *something* is now the easy part. The hard part is knowing whether what it built actually works, keeps people's data safe, and won't fall over the first time someone else uses it.
 
-A prototype can be disposable. A product with real users, personal information or payments requires engineering discipline. This toolkit is tool-agnostic: use it with an app builder, AI editor or terminal agent.
+You don't have to become an expert engineer before you can build something useful. Starting small, asking questions, checking results and learning from mistakes can help you become a capable builder. As a project's impact grows, so does your responsibility to bring in the expertise it needs.
 
-**Need a quick answer?** Jump to [quick help](resources/quick-help.md), [reusable prompts](resources/quick-prompts.md), or the [checklists](checklists/README.md).
+## Ground rules
+
+Keep these in mind as you choose a path. Individual guides add specific precautions where they matter:
+
+- **Practice with made-up data.** No real names, client records, passwords or payment details until you've worked through the security and release chapters.
+- **Give agents only the access they need.** A practice folder, not your whole computer; no production passwords. Telling an agent "don't deploy" doesn't stop a tool that has deploy access.
+- **Check the result, not the report.** "Done! All tests pass" is a claim. Look at what actually changed and try it yourself.
+- **Tools change.** Product names, prices, free tiers and menus move often. When a guide names a tool, follow that tool's current official instructions.
+- **This is a learning guide, not a guarantee.** If real people's data or money is involved and you can't judge the risk yourself, get experienced help.
 
 ## Start here
 
-**Choose your next step:**
+- **New and ready to try something?** Begin with the [first project](guides/first-project.md): plan and check a small, fictional dog park page. The project links to [tool choices](guides/choosing-an-agent-tool.md) when you need them; you can also start with the included files without an agent.
+- **Prefer to understand the ideas first?** Read [foundations](guides/01-foundations.md) and [planning](guides/02-planning.md), then try the first project when you're ready.
+- **Already building and stuck?** Start with [when you and the agent get stuck](guides/when-stuck.md) or [quick help](resources/quick-help.md).
+- **Getting ready for real users?** Work through [security](guides/07-security.md), [release](guides/08-release.md) and [maintenance](guides/maintenance.md), then the [checklists](checklists/README.md).
 
-- **New to this:** Read Chapters 1 and 2, then [build or inspect a static page](guides/first-project.md). You'll have a small page and a record of what you checked.
-- **Already building:** Start with [when you get stuck](guides/when-stuck.md) or [quick help](resources/quick-help.md). You'll identify a focused next check.
-- **Preparing for real users:** Work through [security](guides/07-security.md), [release](guides/08-release.md) and [maintenance](guides/maintenance.md). You'll make a release decision supported by evidence and open questions.
+**Want the checklists?** [Here they are](checklists/README.md): one for learning and prototyping, one for before real users or real data, and one for AI features. Each item links to the page that explains it. For quick answers, see [quick help](resources/quick-help.md) and [reusable prompts](resources/quick-prompts.md).
 
-Use the [learning journey map](resources/learning-journey.md) to track your own progress; the longer directory below is there when you need it.
+Use the [learning journey map](resources/learning-journey.md) to keep track of where you are. You can move between routes as your project changes.
 
-
-If you're learning on your own, begin with Chapters 1 and 2. You'll trace one click through a web app and turn an idea into a plan you can check. Both exercises work on paper; you don't need an agent, an account, or a paid service. Try each exercise before opening its suggested answer. If you already have a project, do the exercise once with the fake invoice tracker, then repeat it with a small feature from your own project.
-
-Follow the chapters in order if you're new to the subject. Each one teaches a decision you'll make again in the capstone. The main path is paper-first; the templates and further reading are there when you need them, not homework to finish first.
+## The chapters
 
 1. [Foundations and mental models](guides/01-foundations.md)
-2. [Planning and effective prompting](guides/02-planning.md)
-3. [Choosing tools and architecture](guides/03-stack.md)
+2. [Planning and prompting](guides/02-planning.md)
+3. [Choose tools and architecture](guides/03-stack.md)
 4. [Data modeling and databases](guides/04-data.md)
 5. [Agent context and development workflow](guides/05-workflow.md)
 6. [Testing, debugging and Git](guides/06-verification.md)
 7. [Security and privacy](guides/07-security.md)
 8. [Release, accessibility and recovery](guides/08-release.md)
 
-## Choose your route
+**Why two example apps?** The hands-on projects use a **dog park guide** because it is small enough to practice without accounts or a database. The chapters use an **invoice tracker** because it has accounts, money and stored records, which raise questions a static page never will. Most chapter exercises work on paper, so you can learn the ideas before your own project needs them. Try each exercise before opening its suggested answer.
 
-```mermaid
-flowchart TD
-    Start{"Where are you in your journey?"}
-    Start -->|"New idea"| Learn["Start with foundations and planning"]
-    Start -->|"Ready to try"| Build["Build the first practice project"]
-    Start -->|"Already stuck"| Help["Investigate the problem"]
-    Start -->|"Ready to share"| Release["Review release and maintenance"]
-```
+## Everything in the toolkit
 
-The paths below explain where each choice leads. You can move between them as your project changes.
-
-Think of this toolkit as a choose-your-own-adventure learning journey. Start where you are, follow the path that answers your next question, and return whenever your project takes a new turn. As you practice, you'll build your own judgment and learn which tools and templates help you move forward.
-
-- **New and learning solo:** work through Chapters 1 and 2, then try the [first practical project](guides/first-project.md). Return to the chapters as the project raises questions. The chapter exercises work on paper; the practical project needs a computer and editor, while publishing is optional.
-- **Already building:** start with [when you get stuck](guides/when-stuck.md), then use the relevant chapter and checklist to examine one real feature. Use invented data while practicing.
-- **Preparing for real users or a business:** work through the chapters, capstone, [release guidance](guides/08-release.md) and [maintenance guide](guides/maintenance.md). Seek qualified help for risks you cannot assess independently.
-
-These routes build judgment and practical habits; they cannot guarantee security or substitute for every skill needed to operate a production service.
-
-## Put it into practice
-
-Choose the next question that fits your project. These are side paths you can visit as needed, not a list of prerequisites to complete before building.
+<details>
+<summary>Show the full directory</summary>
 
 ### Start building
 
-- [First practical project: a community dog park guide](guides/first-project.md) — plan and check a small page.
-- [Next project: remember a park on one device](guides/park-shortlist.md) — practice a small interactive feature.
+- [First practical project: a community dog park guide](guides/first-project.md): plan and check a small page.
+- [Next project: remember a park on one device](guides/park-shortlist.md): practice a small interactive feature.
+- [Choose and start an AI coding tool](guides/choosing-an-agent-tool.md)
 - [Your first few minutes in a terminal](guides/terminal-basics.md)
 - [What is an IDE, and which editor should I use?](guides/editors-and-ides.md)
-- [Choose and start an AI coding tool](guides/choosing-an-agent-tool.md)
 
 ### Understand the pieces
 
 - [What is a server?](guides/what-is-a-server.md)
-- [Compare frameworks and libraries](guides/frameworks-and-libraries.md) — understand React, Next.js, Django and other options.
+- [Compare frameworks and libraries](guides/frameworks-and-libraries.md): understand React, Next.js, Django and other options.
 - [Understand localhost, previews and deployment](guides/localhost-and-deployment.md)
 - [CSS and mobile-first design](guides/css-and-responsive-design.md)
-- [Build and publish a mobile app](guides/mobile-apps-and-publishing.md) — compare a mobile website, PWA and installed app.
 
 ### Build with AI in your app
 
-- [Build an AI-powered or agentic app](guides/building-ai-apps.md) — plan a useful feature, its boundaries and checks.
-- [How retrieval and RAG work](guides/retrieval-and-rag.md) — follow a question from search to answer.
-- [Try a small AI API request](guides/ai-api-example.md) — explore offline first, then optionally call a model.
-- [Decide how much responsibility an agent gets](guides/agent-autonomy.md) — define its boundaries and checks.
-- [Evaluate a fictional park assistant](examples/park-assistant-evals.md) — practice scoring answers and actions with invented data.
+- [Build an AI-powered or agentic app](guides/building-ai-apps.md): plan a useful feature, its boundaries and checks.
+- [How retrieval and RAG work](guides/retrieval-and-rag.md): follow a question from search to answer.
+- [Try a small AI API request](guides/ai-api-example.md): explore offline first, then optionally call a model.
+- [Decide how much responsibility an agent gets](guides/agent-autonomy.md): define its boundaries and checks.
+- [Evaluate a fictional park assistant](examples/park-assistant-evals.md): practice scoring answers and actions with invented data.
 
 ### Plan and work with your agent
 
-- [How to use the templates](templates/README.md) — choose a document and check whether your draft is useful.
-- [Initial prompt](templates/INITIAL_PROMPT.md)
-- [Product requirements](templates/PRD.md)
-- [Agent instructions](templates/AGENTS.md)
-- [Implementation plan](templates/PLAN.md)
-- [Architecture and decisions](templates/ARCHITECTURE.md)
-- [Data model](templates/DATA_MODEL.md)
-- [Design brief](templates/DESIGN.md)
+- [How to use the templates](templates/README.md): choose a document and check whether your draft is useful.
+- Templates: [initial prompt](templates/INITIAL_PROMPT.md), [product requirements](templates/PRD.md), [agent instructions](templates/AGENTS.md), [implementation plan](templates/PLAN.md), [architecture and decisions](templates/ARCHITECTURE.md), [data model](templates/DATA_MODEL.md), [design brief](templates/DESIGN.md)
 - [Set up AGENTS.md and troubleshoot context](guides/agent-context.md)
 
 ### Review and troubleshoot
 
-- [Understand common app security failures](guides/common-app-security.md) — learn where checks belong and practice with fictional examples.
+- [When you and the agent get stuck](guides/when-stuck.md)
 - [Learn Git and review a diff](guides/git-and-diffs.md)
 - [Inspect a page with browser developer tools](guides/browser-developer-tools.md)
-- [When you and the agent get stuck](guides/when-stuck.md)
+- [Understand common app security failures](guides/common-app-security.md): learn where checks belong and practice with fictional examples.
 - [Testing and debugging](guides/06-verification.md)
 
 ### Share and maintain
 
-- [Choose a deployment platform](guides/deployment-options.md)
-- [Build and publish a mobile app](guides/mobile-apps-and-publishing.md)
+- [Choose a deployment platform](guides/deployment-options.md): compare static hosting, functions, services and workers.
+- [Build and publish a mobile app](guides/mobile-apps-and-publishing.md): compare a mobile website, PWA and installed app.
 - [Release, accessibility and recovery](guides/08-release.md)
 - [After launch: looking after your project](guides/maintenance.md)
-- [Lifecycle checklists](checklists/README.md)
+- [Checklists](checklists/README.md)
+
+### Go deeper (intermediate)
+
+- [Choose an authorization approach](guides/authorization-options.md): work out who can do what and where to enforce it.
+- [Design for growth without guessing](guides/scalability.md): find the first bottleneck and decide what the app should do when it gets busy.
+- [Worked invoice tracker documents](examples/invoice-tracker-worked-documents.md): a filled-out PRD, architecture decision, data model, and verification and release checklist.
+- [Evaluate an agent's review](examples/invoice-tracker-agent-evals.md): score how well an agent judges the evidence, or work the cases by hand.
 
 ### Practice and reference
 
 - [Worked example: invoice tracker](examples/invoice-tracker.md)
-- [Capstone: Would you release this invoice tracker?](examples/invoice-tracker-capstone.md) — no setup required; includes an answer key.
+- [Capstone: Would you release this invoice tracker?](examples/invoice-tracker-capstone.md): no setup required; includes an answer key.
 - [What does this check actually show?](resources/evidence-quick-reference.md)
 - [Learning journey and self-check](resources/learning-journey.md)
 - [Glossary and learning resources](resources/README.md)
 - [Research review and limitations](resources/research-review.md)
 
-## Optional: go deeper
-
-- [Choose an authorization approach](guides/authorization-options.md): work out who can do what and where to enforce it.
-- [Choose a deployment platform](guides/deployment-options.md): compare static hosting, functions, services and workers based on what you’re shipping.
-- [Design for growth without guessing](guides/scalability.md): find the first bottleneck and decide what the app should do when it gets busy.
-
-- [Worked invoice tracker documents](examples/invoice-tracker-worked-documents.md): a filled-out PRD, architecture decision, data model, and verification and release checklist.
-- [Evaluate an agent's review](examples/invoice-tracker-agent-evals.md): score how well an agent judges the evidence, or work the cases by hand. No setup required.
+</details>
 
 ## The loop
 
 Discover → Define → Design → Plan → Build → Verify → Release → Iterate.
 
-Build one end-to-end feature at a time. Review the diff, run checks, and commit before moving on. If a check cannot run, record that limitation rather than claiming success.
-
-See the [handbook development plan](PLAN.md) for what has been expanded and what still needs work.
+Build one feature at a time, all the way through. Look at what changed, check that it works, and save a version before moving on. If you couldn't check something, write that down instead of assuming it's fine.
 
 ## For educators
 
-Use the capstone as a paper review in class or as a take-home exercise. Ask learners to defend their release decision before showing the answer key. If the class also builds an isolated test app, learners can demonstrate the two-account check there. Assess understanding and evidence, not just visual polish.
+Use the first project as a hands-on lab and the capstone as a paper review in class or as a take-home exercise. Ask learners to defend their release decision before showing the answer key. If the class also builds an isolated test app, learners can demonstrate the two-account check there. Assess understanding and evidence, not just visual polish.
 
-Adapted from a Gemini Deep Research report supplied by Jan Horak, with editorial corrections and selected primary-source checks. This is educational guidance, not a guarantee of application security. See the research review for scope.
+## About this toolkit
 
+Written and maintained by Jan Horak. I started from a Gemini Deep Research report, then rewrote, corrected and expanded it, checking claims against primary sources where I could. See the [research review](resources/research-review.md) for scope and limitations, [CONTRIBUTING](CONTRIBUTING.md) to suggest changes, and the [development plan](PLAN.md) for what's in progress.
 
 ## License and reuse
 
-Learning material and original illustrations are offered under CC BY 4.0; the materials in the `templates/` folder are offered under MIT. See [LICENSES.md](LICENSES.md) for precise scope, attribution and exclusions, including screenshots and third-party material.
+Learning material and original illustrations are offered under CC BY 4.0. The `templates/` folder and the runnable code in `examples/` are offered under MIT. See [LICENSES.md](LICENSES.md) for the exact scope, attribution and exclusions, including screenshots and third-party material.
