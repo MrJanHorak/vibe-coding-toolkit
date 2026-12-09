@@ -14,6 +14,7 @@ Think of this page as a trail map, not another chapter to finish. Pick the quest
 | “Should this feature use AI?” | Compare it with a filter, search or ordinary form before adding a model. | [Build an AI app](../guides/building-ai-apps.md) |
 | “Where did the chatbot get that answer?” | Compare the answer with the actual retrieved source and check what was missing. | [RAG](../guides/retrieval-and-rag.md) · [Park eval](../examples/park-assistant-evals.md) |
 | “Can I let my agent act?” | Define the scope, permissions, confirmation and evidence of the outcome. | [Autonomy](../guides/agent-autonomy.md) |
+| “Could someone misuse my app?” | Identify the data and actions to protect, then check where access and input rules are enforced. | [Common app security failures](../guides/common-app-security.md) · [Security checklist](../checklists/README.md#security) |
 | “Am I ready to share with real users?” | Check the relevant safety, accessibility, recovery and maintenance evidence. | [Lifecycle checklist](../checklists/README.md) · [AI checklist](../checklists/ai-feature.md) |
 
 Keep [the glossary](README.md) nearby when a term is unfamiliar. These reminders point toward checks; they don't replace them.

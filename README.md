@@ -92,6 +92,7 @@ Choose the next question that fits your project. These are side paths you can vi
 
 ### Review and troubleshoot
 
+- [Understand common app security failures](guides/common-app-security.md) — learn where checks belong and practice with fictional examples.
 - [Learn Git and review a diff](guides/git-and-diffs.md)
 - [Inspect a page with browser developer tools](guides/browser-developer-tools.md)
 - [When you and the agent get stuck](guides/when-stuck.md)

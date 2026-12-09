@@ -9,6 +9,7 @@ Check the selected project, tool permissions and proposed actions. Don't paste c
 - **I'm starting:** [Explain a concept or feature](#explain-a-concept-or-feature) · [Define and check a feature](#define-and-check-a-feature)
 - **I'm building:** [Plan a small change](#plan-a-small-change) · [Check a design](#check-a-design) · [Review a diff](#review-a-diff)
 - **I'm stuck:** [Investigate a problem](#investigate-a-problem) · [Start a fresh session](#start-a-fresh-session)
+- **I'm checking security:** [Map security boundaries](../guides/common-app-security.md#ask-an-agent-for-a-security-conversation) — use fictional data and inspect actual controls.
 - **I'm preparing to share:** [Choose where to publish](#choose-where-to-publish) · [Review readiness for real users](#review-readiness-for-real-users)
 - **I'm adding AI:** [Inspect an AI answer and its sources](#inspect-an-ai-answer-and-its-sources) · [Understand an agent's access](#understand-an-agents-access) · [Evaluate an AI feature](#evaluate-an-ai-feature)
 

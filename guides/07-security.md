@@ -20,6 +20,8 @@ This table covers only two operations. Creating an invoice has a separate rule: 
 
 For an implementation in your own isolated practice app, turn the matrix into ordinary test cases with fake records. Check the allowed path as well as the denied ones. A blanket denial may protect a record but still break the app for its owner. On a denied write, a useful assertion is that the original record remains unchanged.
 
+**Want to see how common mistakes happen?** Explore [common app security failures](common-app-security.md) for a beginner-friendly tour of unsafe access, input, uploads and configuration. Then return to this chapter.
+
 ## Keep the app's reach small
 
 Validation and authorization answer different questions. “Is this a positive amount in a supported currency?” is about the input. “May this account change this invoice?” is about permission. You need both. Check input on the trusted side even when the form provides feedback, and keep data values separate from database commands by using parameterized queries or a library interface that binds values. Neither technique substitutes for checking ownership.

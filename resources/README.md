@@ -30,6 +30,10 @@ These short definitions are starting points. Follow the links when you need an e
 | Term | Plain-language meaning |
 |---|---|
 | Autonomy | How much decision-making or action a system can perform within given boundaries. [Example](../guides/agent-autonomy.md) |
+| Cross-site request forgery (CSRF) | An unwanted action prompted by another site when a browser sends authentication information automatically. [Example](../guides/common-app-security.md#4-the-login-provider-handles-security) |
+| Cross-site scripting (XSS) | Untrusted content being treated as executable code in a user's browser. [Example](../guides/common-app-security.md#3-its-just-a-review) |
+| SQL injection | Untrusted input being interpreted as part of a database command. [Example](../guides/common-app-security.md#2-the-form-wont-let-someone-enter-that) |
+| Session | A way an application recognizes a user across requests after sign-in. [Example](../guides/common-app-security.md#4-the-login-provider-handles-security) |
 | Chunk | A piece of a longer document used for retrieval; it should retain useful source details. [Example](../guides/retrieval-and-rag.md) |
 | Context poisoning, distraction, confusion and clash | Patterns where incorrect, excessive, irrelevant or conflicting context can mislead an agent. [Example](../guides/agent-context.md) |
 | Context window | The information a model can consider in a particular request, subject to the tool and model's limits. [Example](../guides/agent-context.md) |
