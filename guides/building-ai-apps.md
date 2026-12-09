@@ -65,7 +65,7 @@ For a closer look at choosing and enforcing these boundaries, explore the [auton
 
 ## When a convincing answer isn't a fact
 
-Jan heard about a fashion and hair-products app that recommended a product that did not exist. He also heard about a trading app whose AI agent reported positive trades when, in reality, no trades had occurred. These are examples reported by friends; we don't know the underlying cause in either case.
+A friend told me about a fashion and hair-products app that recommended a product that did not exist. Another friend told me about a trading app whose AI agent reported positive trades when, in reality, no trades had occurred. These are examples reported by friends; I don't know the underlying cause in either case.
 
 | The AI reports | Check against |
 |---|---|

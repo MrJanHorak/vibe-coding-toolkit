@@ -4,7 +4,7 @@ Getting the app onto the internet is a milestone, not the end of the project. A 
 
 Make the rhythm fit the stakes. A private static practice page has fewer moving parts than a shared app storing records. The intervals below are starting suggestions, not guarantees. Put the checks on your calendar only if they fit your project and its risks.
 
-![A builder tends a garden around a browser window and a young sprout, with tools and a notebook nearby.](../assets/maintaining-the-garden.png)
+![A builder tends a garden around a browser window and a young sprout, with tools and a notebook nearby.](../assets/maintaining-the-garden.webp)
 
 *Launching is a beginning. A little care helps a project keep serving the people who use it.*
 

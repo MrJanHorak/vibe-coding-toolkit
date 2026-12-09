@@ -6,7 +6,7 @@ Imagine asking a librarian. The librarian finds promising books or passages; you
 
 You can work through the first exercise on paper. The [optional runnable example](ai-api-example.md) uses invented data and needs no account in offline mode.
 
-![A robot librarian offers a visitor illustrated park information cards from a shelf.](../assets/rag-librarian.png)
+![A robot librarian offers a visitor illustrated park information cards from a shelf.](../assets/rag-librarian.webp)
 
 *The librarian can find a promising card. Someone still needs to check whether it answers the question.*
 

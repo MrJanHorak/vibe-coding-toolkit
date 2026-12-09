@@ -12,7 +12,7 @@ A shared [agent guidance file](../templates/AGENTS.md) can point to those docume
 
 ## When the conversation becomes a poor memory
 
-![A builder offers a blank project note to a friendly robot beside a model website.](../assets/fresh-session-handoff.png)
+![A builder offers a blank project note to a friendly robot beside a model website.](../assets/fresh-session-handoff.webp)
 
 *“Welcome back! Here's what we're building and where we left off.”*
 
@@ -24,7 +24,7 @@ Think of *50 First Dates*: when you start a new conversation, don't assume yeste
 
 ## When the helper adds a whole new room
 
-![A builder gestures toward a crooked shelf while an enthusiastic robot builds a freestanding wall.](../assets/extra-wall.png)
+![A builder gestures toward a crooked shelf while an enthusiastic robot builds a freestanding wall.](../assets/extra-wall.webp)
 
 *The shelf was the job. The wall is a separate conversation.*
 
