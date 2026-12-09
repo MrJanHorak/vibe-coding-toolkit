@@ -30,6 +30,9 @@ A small local practice project may not have a staging environment or CI. Record 
 - [ ] Confirm backup, recovery and migration compatibility.
 
 ## Security
+
+For plain-language examples of the failures these checks address, see [common app security failures](../guides/common-app-security.md). Apply checks to an isolated environment with invented data and record what you actually verified.
+
 - [ ] No private secrets in code, browser bundles, logs or prompts.
 - [ ] Test access as owner, other account and anonymous user.
 - [ ] Validate server inputs, parameterize queries, secure sessions and limit abuse.
