@@ -42,7 +42,7 @@ To inspect your page and experiment with its appearance, try the optional [brows
 
 ### Prefer to begin without an agent?
 
-Open the [fictional starter HTML](../examples/park-page-starter/index.html). To use it, download or clone the repository, then use your file manager to copy `examples/park-page-starter` into a separate practice folder. Open the copy's `index.html` in a browser and in your editor. The `<h1>` marks the main heading; each `<article>` contains one park. Change the heading text, save, reload and observe the result. Add a fourth invented park by following one of the existing articles.
+Open the [fictional starter HTML](../examples/park-page-starter/index.html). To use it, download or clone the repository, then use your file manager to copy `examples/park-page-starter` into a separate practice folder. Open the copy's `index.html` in a browser and in your editor. The `<h1>` marks the main heading; each `<article>` contains one park. Change the heading text, save, reload and observe the result. Keep all three parks for the recovery drill in Step 4.
 
 This is one possible implementation, not an answer you must copy over work you've already made. Keep your own files intact and compare the differences when useful.
 
@@ -58,7 +58,12 @@ If you're using Git, create a repository in the practice folder or create one on
 
 ## 4. Make a change and practice recovery
 
-Keep the notice that the listings are fictional. Ask for one new line under the main heading: “This practice page does not show real park hours.” Reload and check that both notices and all three park names and descriptions are still visible. If something else changed, review the difference before saving.
+Keep the notice that the listings are fictional. Put the hours warning in its own paragraph under the main heading: “This practice page does not show real park hours.”
+
+- **If you used an agent:** ask it to add that paragraph, or separate the warning if it already appears as part of the fictional notice.
+- **If you copied the starter:** the first paragraph already mentions hours. Replace it with two paragraphs: `<p>This is a practice page. These parks are invented.</p>` and `<p>This practice page does not show real park hours.</p>`.
+
+Save and reload. Confirm you can see the two notices and the same three park names and descriptions. If something else changed, review the difference before making your backup.
 
 Now practice going back. Keep this exercise in a **separate practice project**, with no unrelated files or real data. First save the checked version:
 
@@ -74,6 +79,8 @@ Then try the drill:
 If you already use Git, a reviewed commit can be another recovery point. Check `git status` and review files before committing; use the [Git guide](git-and-diffs.md) to understand how to restore a specific file. Avoid commands that discard all changes unless you know exactly what they will affect.
 
 Write down what failed, what you restored, and what passed afterward. Note anything you didn't check. This drill restores files for a static page. A saved code version doesn't restore data in an external database.
+
+Once you've verified the recovery, try adding a fourth invented park as a separate change. Update your expected park count so your check reflects what the page should now do.
 
 Wondering why a local file or localhost link won't open on a friend's device? Take the [localhost and deployment side path](localhost-and-deployment.md).
 
