@@ -81,3 +81,9 @@ The first-project guide now asks learners to make a distinct change, catch a mis
 3. Try the exercise as written. Include a suggested answer and a way to assess a different valid answer. Use synthetic data, not production credentials or services.
 4. Check relative links and the GitHub-rendered diagrams. Keep examples consistent across chapters, the glossary and the capstone. For runnable examples, report what actually ran and any limitations.
 5. Keep changes reviewable on a handbook feature branch. Update this plan with what was learned, the next coherent unit and any unresolved decision. Do not merge or publish on the default branch without maintainer review.
+
+## Independent learning review
+
+The starter, recovery drill and fourth-park extension now share one sequence. Learners can request hints, trace an unfamiliar workflow, review agent access, compare models and demonstrate a project of their own.
+
+Each quarter, check official instruction-file and permissions documentation, skills and MCP guidance, provider retirements and the example scripts. Record changes that affect a learner's next action in the research review. Ask a first-time reader where they paused, what they could explain unaided and whether they recovered their own work.

@@ -22,3 +22,9 @@ In words: plan a small outcome, build or inspect the first page, review a change
 | Make a sharing decision | [Security](../guides/07-security.md), [release](../guides/08-release.md) and the [capstone](../examples/invoice-tracker-capstone.md) | Your decision, evidence and unanswered questions. |
 
 You can stop locally, return to a lesson or adapt the pattern to your own idea. If you need a handoff, the [fresh-session prompt](quick-prompts.md#start-a-fresh-session) helps you separate verified results from unknowns.
+
+## Put the tools down for a minute
+
+Follow the example, work through the recovery drill with help, then try the fourth park yourself. Ask for a review after your attempt. Finally, teach someone what happens when you reload the shortlist.
+
+Ready to choose your own problem? [Build something that matters to you](../guides/your-own-project.md). The [invoice tracker](../examples/invoice-tracker-capstone.md) is available if you'd prefer to practice the release decision on paper first.

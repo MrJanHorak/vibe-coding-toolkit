@@ -78,6 +78,8 @@ Use the [learning journey map](resources/learning-journey.md) to keep track of w
 
 ### Plan and work with your agent
 
+- [Skills, tools and MCP](guides/skills-and-tools.md) · [Working with parallel agents](guides/parallel-agents.md)
+
 - [How to use the templates](templates/README.md): choose a document and check whether your draft is useful.
 - Templates: [initial prompt](templates/INITIAL_PROMPT.md), [product requirements](templates/PRD.md), [agent instructions](templates/AGENTS.md), [implementation plan](templates/PLAN.md), [architecture and decisions](templates/ARCHITECTURE.md), [data model](templates/DATA_MODEL.md), [design brief](templates/DESIGN.md)
 - [Set up AGENTS.md and troubleshoot context](guides/agent-context.md)
@@ -124,7 +126,11 @@ Discover → Define → Design → Plan → Build → Verify → Release → Ite
 
 Build one feature at a time, all the way through. Look at what changed, check that it works, and save a version before moving on. If you couldn't check something, write that down instead of assuming it's fine.
 
+**Ready to try your own idea?** [Build something that matters to you](guides/your-own-project.md) and give a two-minute demonstration without the chat open.
+
 ## For educators
+
+Give progressively less help. Model one change, practice one together, then ask learners to predict, try and explain the next change themselves.
 
 Use the first project as a hands-on lab and the capstone as a paper review in class or as a take-home exercise. Ask learners to defend their release decision before showing the answer key. If the class also builds an isolated test app, learners can demonstrate the two-account check there. Assess understanding and evidence, not just visual polish.
 
