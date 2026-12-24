@@ -7,6 +7,7 @@ import json
 import re
 import shutil
 import markdown
+from book import build_book
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '_site'
@@ -109,6 +110,7 @@ def build():
     index = json.dumps(entries, ensure_ascii=False).replace('<', '\\u003c')
     (OUT / 'lessons.js').write_text('window.lessons = ' + index + ';', encoding='utf8')
     page(Path('index.html'), 'Start here', (WEB / 'home.html').read_text(encoding='utf8'))
+    build_book(OUT / 'park-workshop.epub')
     validate()
 
 

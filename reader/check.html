@@ -1,4 +1,4 @@
-<!doctypehtml><meta charset="utf-8"><title>Reader smoke checks</title><pre id="log"></pre><iframe style="border:0;height:830px"></iframe>
+<!doctype html><meta charset="utf-8"><title>Reader smoke checks</title><pre id="log"></pre><iframe style="border:0;height:830px"></iframe>
 <script>
 const out=document.querySelector('pre'),frame=document.querySelector('iframe'),sleep=ms=>new Promise(r=>setTimeout(r,ms));
 function assert(v,label){if(!v)throw Error(label)}
@@ -16,6 +16,7 @@ q('#job').value=j;q('#job').dispatchEvent(new Event('change'));
 for(let fix of [false,true]){
 if(fix){q('#edit').value=v;q('#edit').dispatchEvent(new Event('change'))}
 if(!j)q('#add').click();if(j===4){q('#savePark').click();q('#reload').click()}
+if(j===1 && fix) await q('#demo img').decode();
 await sleep(100);q('#test').click();assert(q('#result').textContent.startsWith('That worked')===fix,'job '+j+' fixed '+fix);
 }
 }assert(q('#progress').textContent.includes('5 of 5'),'score')
