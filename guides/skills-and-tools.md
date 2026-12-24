@@ -2,6 +2,8 @@
 
 I've called a plumber about a dripping faucet. How did the keys to my car end up on the ring I just handed over?
 
+![A homeowner offers the plumber a huge ring of keys, including the car key, to fix one dripping tap.](../assets/plumber-keys.webp)
+
 Imagine asking an agent to check a spelling mistake in the park guide. What would it actually need?
 
 | Piece | What it does for this job |

@@ -12,6 +12,8 @@ I also saw a couple of students keep building with AI and gradually understand m
 
 Suppose I hired a personal trainer, took a seat on the bench and watched him lift all the weights. At the end of six weeks, which one of us do you think would be stronger?
 
+![A robot trainer lifts the weights while the learner enjoys a shake on the bench.](../assets/trainer.webp)
+
 There's no prize for spending two hours looking for a missing comma, either. When you hit a snag, try one small investigation before handing it over.
 
 1. Say what you expected and what you actually saw.

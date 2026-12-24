@@ -10,6 +10,10 @@ As the files grew, the agent added new endpoints and skipped older ones. An **en
 
 The project works today. I still have dead code to sort through and responsibilities to untangle. I suspect the long sessions contributed, but I can't establish that from the code. I do know I let the tool guide me for too long.
 
+![A beautiful video plays on one side of the screen. Behind it, a cheerful robot adds another cord to a tangle of machinery.](../assets/video-tangle.webp)
+
+*Good news! It works! Please don't ask me how.*
+
 That time I spent tracing my own application is one way you pay **technical debt**. A shortcut today can make tomorrow's change harder. Sometimes it's worth taking. Write down what you borrowed and when you'll revisit it.
 
 ## Follow one video
