@@ -8,7 +8,19 @@ frame.width=w;
 for(let p of ['index.html','guides/reading-code.html','guides/project-costs.html','guides/first-project.html','examples/debug-lab/index.html']){
 let d=await go(p),q=s=>d.querySelector(s);
 assert(d.documentElement.scrollWidth<=w,p+' exceeds '+w);
-if(p==='index.html'){assert(q('.hero img').naturalWidth>0,'hero');q('input').value='JSON';q('input').dispatchEvent(new Event('input'));assert(q('#results').innerText.includes('Reading code'),'search')}
+if(p==='index.html'){
+  assert(q('.hero img').naturalWidth>0,'hero');
+  assert(d.querySelectorAll('.chapters li a').length===8,'contents');
+  q('input').focus();q('input').value='JSON';q('input').dispatchEvent(new Event('input'));
+  assert(q('#results').innerText.includes('Reading code') && q('#results').offsetWidth,'search');
+  q('input').dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));
+  assert(q('#results').hidden,'dismiss search');
+}
+if(p.includes('first-project')){
+  assert(q('.outline').open===(w>=1140),'section list');
+  for(const a of d.querySelectorAll('.outline a'))assert(d.getElementById(a.hash.slice(1)),'jump target');
+  assert(q('a[href="../park-guide.zip"]'),'starter');
+}
 if(p.includes('reading-code'))assert(q('details p'),'answers');
 if(p.includes('debug-lab')){
 for(let [j,v] of ['add','park.svg','100%','*','park'].entries()){

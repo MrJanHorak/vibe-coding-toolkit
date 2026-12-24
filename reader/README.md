@@ -15,3 +15,6 @@ The build reads the handbook Markdown, copies its examples and illustrations, cr
 For GitHub Pages, choose GitHub Actions as the Pages source under Settings → Pages. After merging, run the Reader workflow on main with the publish option checked. Review a build first by downloading its reader artifact. No paid account, analytics or backend is needed by a reader.
 
 The build also creates `park-workshop.epub` from selected lessons and the original workbook exercise. To generate only the sample, run `python reader/book.py` from the repository root. The EPUB can be read offline. Link and XML checks run during generation.
+
+
+For a visual review, open the Reader workflow run and download `reader-proofs` within seven days. Compare the home page, first chapter and first project at 390 and 1360 pixels wide. These Chrome captures stay separate from the published site. Use the `reader` download to try navigation and search.

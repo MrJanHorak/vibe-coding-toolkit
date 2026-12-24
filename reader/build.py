@@ -102,13 +102,17 @@ def build():
         for name in re.findall(r'assets/([\w.-]+\.(?:webp|png))', source):
             shutil.copyfile(ROOT / 'assets' / name, OUT / 'assets' / name)
         title = source.splitlines()[0].lstrip('# ')
-        body = render(source)
         if file.name == 'first-project.md':
-            anchor = '<h3 id="prefer-to-begin-without-an-agent">'
-            body = body.replace(anchor + 'Prefer to begin without an agent?</h3>',
-                                anchor + 'Prefer to begin without an agent?</h3>'
-                                '<p><a download href="../park-guide.zip">Download the starter ZIP</a>. '
-                                'Extract it, then begin at step 3 of the file instructions.</p>')
+            # The reader offers a smaller archive than the repository download.
+            start = source.index('The [starter HTML]')
+            end = source.index('4. In your editor', start)
+            source = source[:start] + """[Preview the park page](../examples/park-page-starter/index.html) to see what you're aiming for. Here's how to get a copy you can change.
+
+1. [Download the starter ZIP](../park-guide.zip).
+2. In Downloads, right-click the ZIP and choose **Extract All** on Windows or double-click it on a Mac.
+3. Find the extracted `park-page-starter` folder containing `index.html`. Copy the whole folder to Documents and name the copy `park-guide-practice`. Keep the original for comparison.
+""" + source[end:]
+        body = render(source)
         chapter = re.match(r'guides/(0\d)-', path.as_posix())
         label = 'Chapter ' + chapter[1] if chapter else {
             'guides': 'Field guide', 'examples': 'Worked example', 'templates': 'Template',
