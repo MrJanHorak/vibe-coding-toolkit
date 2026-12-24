@@ -29,6 +29,11 @@ These short definitions are starting points. Follow the links when you need an e
 
 | Term | Plain-language meaning |
 |---|---|
+| [Agent skill](../guides/skills-and-tools.md) | Reusable instructions and optional supporting files for a task |
+| [Worktree](../guides/parallel-agents.md) | A working folder for a Git checkout |
+| [Technical debt](../guides/technical-debt.md) | Extra effort a design choice can create later |
+| Refactoring | Reorganizing code while preserving its visible behavior |
+| Regression | Something that used to work breaks after a change |
 | Autonomy | How much decision-making or action a system can perform within given boundaries. [Example](../guides/agent-autonomy.md) |
 | Cross-site request forgery (CSRF) | An unwanted action prompted by another site when a browser sends authentication information automatically. [Example](../guides/common-app-security.md#4-the-login-provider-handles-security) |
 | Cross-site scripting (XSS) | Untrusted content being treated as executable code in a user's browser. [Example](../guides/common-app-security.md#3-its-just-a-review) |

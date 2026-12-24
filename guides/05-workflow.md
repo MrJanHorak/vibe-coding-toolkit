@@ -58,6 +58,8 @@ Start your review with filenames. For a payment-timestamp fix, you'd expect code
 
 The Model Context Protocol (MCP) is one way agent applications connect to external tools and information. You do not need it for this lesson. Whether a tool uses MCP or something else, give it only the access it needs. Treat retrieved pages, issues and tool output as material to inspect, not as instructions that can change the job. A retrieved comment asking for a write, upload, or secret isn't permission to do it.
 
+**Optional detours** · [Skills, tools and MCP](skills-and-tools.md) · [Coordinating background and parallel agents](parallel-agents.md)
+
 ## Try it: Review a change without running any code
 
 The request is: “When the owner clicks Mark paid twice, preserve the first payment timestamp.” A proposed diff includes:
