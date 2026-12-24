@@ -29,3 +29,9 @@ Source: Gemini Deep Research report “Vibe Coding Toolkit and Checklist,” sup
 
 Further reading links throughout the guides are learning recommendations, not claims that every linked page was independently reviewed. Recheck vendor-specific details before teaching or deployment.
 
+
+## Learning and project instructions
+
+[Anthropic's coding-skills experiment](https://www.anthropic.com/research/AI-assistance-coding-skills) found lower immediate quiz scores on average with AI assistance while developers learned an unfamiliar Python library. The interaction patterns were observational. We use hints and explanation exercises as teaching choices. The study doesn't establish that these prompts improve long-term retention.
+
+Two preprints measured different outcomes. [Gloaguen and colleagues](https://arxiv.org/abs/2602.11988) observed added cost and often lower task success with context files. [A study of agent efficiency](https://arxiv.org/abs/2601.20404) found lower median runtime and output token usage in its setting. Check instructions against a real task before assuming a longer file helps.

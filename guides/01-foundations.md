@@ -4,6 +4,23 @@ Imagine you ask an agent to build an invoice tracker. A minute later there's a f
 
 You don't need to know how to implement all of that yet. You do need to know that these are different questions, and that a polished screen answers none of them on its own. This is the difference between accepting plausible output and using an agent to help you build something reliable. The agent can propose changes and help check them. You decide what counts as good evidence.
 
+## Who's getting the exercise?
+
+When AI assistants started showing up in our bootcamps, I'd see a student get stuck, ask for a fix and be up and running again in no time. Sometimes I'd ask what had been wrong. They couldn't tell me. As the tools improved, I saw that happen more often.
+
+I also saw a couple of students keep building with AI and gradually understand more of what they were doing. That's what I'd like for you.
+
+Suppose I hired a personal trainer, took a seat on the bench and watched him lift all the weights. At the end of six weeks, which one of us do you think would be stronger?
+
+There's no prize for spending two hours looking for a missing comma, either. When you hit a snag, try one small investigation before handing it over.
+
+1. Say what you expected and what you actually saw.
+2. Make a guess. What could you check without risking your work?
+3. Try it. If you're still stuck, ask for [one hint at a time](../resources/quick-prompts.md#give-me-a-hint).
+4. Once it works, close the chat. Can you explain what changed and how you'd recognize the problem next time?
+
+**Choose the help you want.** Ask for a walkthrough when it's new, a hint when you're practicing, or a review after you've tried it yourself. You can switch halfway through.
+
 ## Follow one click through the system
 
 In a typical web app, the **frontend** is the part the user interacts with. It collects the form values and displays a result. The **backend** handles the request and applies rules: does this person have permission, and are these values acceptable? A **database** gives the app somewhere to keep records beyond the life of a page. An **API** is an interface with agreed inputs and outputs; here the browser uses it to ask the app to create an invoice.
