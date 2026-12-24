@@ -33,6 +33,8 @@ Software can have the same kind of unfinished edges. A sign-in form may appear, 
 
 An agent's “done” is a report to examine, not the end of the job. If the outcome matters, go and look at the outcome.
 
+[Try five repairs with hints](debugging-playground.md) if you'd like something you can break without worrying about your own project.
+
 ## Debug from one observation
 
 Suppose an invoice due today shows Overdue. Resist the urge to ask the agent to “fix dates everywhere.” First, record one safe example: the sample due date, the expected status, the status you saw, the environment, and the business time zone. You can usually reason about this without live data.

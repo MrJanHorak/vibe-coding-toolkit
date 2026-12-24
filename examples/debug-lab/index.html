@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Park repairs · The Vibe Coding Toolkit</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:1.3rem;max-width:46rem;background:#faf6eb;color:#193833;font:1.1rem/1.55 system-ui}h1,h2{font-family:Georgia,serif;line-height:1.15}a{color:#09594b}button,select{max-width:100%;font:inherit;padding:.6rem;border-radius:.45rem;background:white;color:inherit;border:1px solid}button,summary{cursor:pointer}button{background:#135648;color:white;margin:.3rem 0}details{padding:.7rem 0;border-top:1px solid #aea991}summary{font-weight:bold}pre{background:#182f30;color:#fff;padding:1rem;overflow:auto;border-radius:.6rem}#demo{background:white;padding:1rem;overflow:auto;border:1px dashed #857859}#demo img{width:120px}#result{font-weight:bold}label{display:block;margin:.8rem 0 .25rem}#phone{width:230px;max-width:100%;overflow:auto;border:2px solid #293}.name{background:#efe4c9;padding:10px}
+</style>
+<main><a href="../../guides/debugging-playground.md">Back to the lesson</a>
+<h1>The park repair shop</h1><p>Five things broke before opening day. Pick one. Try the broken version, change one value and check what actually happens.</p>
+<label for="job">Repair to try</label><select id="job"></select>
+<h2 id="title"></h2><p id="task"></p><div id="demo"></div>
+<pre id="line"></pre><label for="edit">Replace the value in brackets</label><select id="edit"></select>
+<div><button id="test">Check my repair</button> <button id="reset">Start this one over</button></div>
+<p role="status" id="result"></p><section id="hints"></section>
+<p id="progress"></p><button id="next">Next repair</button>
+</main><script src="lab.js"></script></html>
