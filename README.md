@@ -1,16 +1,22 @@
 # The Vibe Coding Toolkit
 
-From idea to reliable software: a practical guide for people building with AI coding agents, including those with little programming experience.
+Chances are you didn't get up this morning thinking, “You know what I'd really like to learn today? Database normalization.”
 
-**AI writes code; you own the decisions and outcomes.**
+Perhaps you're the person who spends every Friday copying information from one spreadsheet to another. Or there's something you've wanted to build for your community for years, and for the first time you're thinking, “I might actually be able to do this.”
+
+That's who I had in mind when I put this toolkit together. I'd love for you to build something useful, break it a time or two along the way, and have some idea how to put it back together when I'm nowhere around to help.
+
+Welcome. I'm glad you're here.
+
+— Jan Horak
+
+**[Choose a starting point](#start-here)** · [See the journey](resources/learning-journey.md) · [Find a prompt](resources/quick-prompts.md)
 
 A powerful tool makes work possible, but you still need to choose the right tool and understand the job. A jackhammer might put a picture on a wall, but the wall might not appreciate it. Planning gives your tools a useful job to do.
 
 ![A person holds a jackhammer beside a small framed picture; a regular hammer rests nearby.](assets/jackhammer-picture.webp)
 
 *Choose the tool for the job—and make a plan before you put a hole in the wall.*
-
-I made this toolkit for people who have an idea they care about and want to learn how to bring it to life with AI tools. Getting an agent to build *something* is now the easy part. The hard part is knowing whether what it built actually works, keeps people's data safe, and won't fall over the first time someone else uses it.
 
 You don't have to become an expert engineer before you can build something useful. Starting small, asking questions, checking results and learning from mistakes can help you become a capable builder. As a project's impact grows, so does your responsibility to bring in the expertise it needs.
 
@@ -127,6 +133,10 @@ Discover → Define → Design → Plan → Build → Verify → Release → Ite
 Build one feature at a time, all the way through. Look at what changed, check that it works, and save a version before moving on. If you couldn't check something, write that down instead of assuming it's fine.
 
 **Ready to try your own idea?** [Build something that matters to you](guides/your-own-project.md) and give a two-minute demonstration without the chat open.
+
+## Did I lose you somewhere?
+
+If you've read the same paragraph three times and you're still wondering what on earth I'm talking about, I'd like to know. [Tell me where you got stuck](https://github.com/MrJanHorak/vibe-coding-toolkit/issues/new/choose). A page title, what you expected and what happened will do nicely. GitHub issues are public and require an account. Leave out personal details and private project files.
 
 ## For educators
 

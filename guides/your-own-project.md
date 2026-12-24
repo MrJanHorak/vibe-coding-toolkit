@@ -37,4 +37,12 @@ Keep a short note for your future self. “I checked ___. I still don't know ___
 
 If your AI assistant disappeared tomorrow, how much of your project could you explain, maintain or troubleshoot? That answer gives you a place to start your next lesson.
 
+## A word before you go
+
+Think back to learning to drive. Mirrors, indicator, speed, the car in front of you, and all the while somebody in the passenger seat is reminding you to relax. Very helpful.
+
+Eventually you check the mirror without having to talk yourself through it. That's what I hope happens with these checklists. One day you'll find yourself asking, “Hang on, where is that information being saved, and who else can see it?” before you even think to look it up here.
+
+If you find yourself reaching for this toolkit a little less often because you've developed those habits, I'll consider that a success.
+
 [Return to the journey](../resources/learning-journey.md) · [Toolkit home](../README.md)

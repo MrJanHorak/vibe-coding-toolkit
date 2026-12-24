@@ -4,11 +4,22 @@ You don't need to finish every side path to become a capable builder. Pick the n
 
 ```mermaid
 flowchart TD
-    A["Plan one outcome"] --> B["Build a static page"]
-    B --> C["Change and review it"]
-    C --> D["Try remembering a choice"]
-    D --> E["Decide whether to share"]
+    A["What brought you here?"] --> B["I have an idea"]
+    A --> C["I want to try building"]
+    A --> D["Something broke"]
+    A --> E["I want to share"]
+    B --> F["Plan one outcome"]
+    F --> G["Try the park page"]
+    C --> G
+    D --> H["Read the error and test a guess"]
+    H --> I["Review and recover a change"]
+    G --> I
+    I --> J["Try your own project"]
+    J --> K["Decide what is safe to share"]
+    E --> K
 ```
+
+[I have an idea](../guides/02-planning.md) · [I want to build](../guides/first-project.md) · [Something broke](../guides/when-stuck.md) · [I want to share](../guides/08-release.md)
 
 In words: plan a small outcome, build or inspect the first page, review a change, optionally try the local shortlist, and decide whether sharing is appropriate. You can revisit earlier stops whenever you need them.
 
