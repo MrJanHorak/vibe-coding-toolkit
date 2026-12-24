@@ -69,6 +69,10 @@ Use the [learning journey map](resources/learning-journey.md) to keep track of w
 
 ### Understand the pieces
 
+- [Read code and JSON](guides/reading-code.md) · [Make sense of an error](guides/reading-errors.md)
+- [Follow a domain name through DNS and HTTPS](guides/internet.md)
+- [Test an idea and estimate a monthly bill](guides/project-costs.md) · [Understand dependencies and try an export](guides/before-you-commit.md)
+
 - [What is a server?](guides/what-is-a-server.md)
 - [Compare frameworks and libraries](guides/frameworks-and-libraries.md): understand React, Next.js, Django and other options.
 - [Understand localhost, previews and deployment](guides/localhost-and-deployment.md)
@@ -91,6 +95,8 @@ Use the [learning journey map](resources/learning-journey.md) to keep track of w
 - [Set up AGENTS.md and troubleshoot context](guides/agent-context.md)
 
 ### Review and troubleshoot
+
+- [The park repair shop](guides/debugging-playground.md) gives you five broken features, hints and a way to check each repair.
 
 - [It works. So why would I change it?](guides/technical-debt.md) Trace a video upload and decide what is safe to clean up.
 

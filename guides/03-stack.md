@@ -41,6 +41,8 @@ If the app itself will use a model or let an assistant use tools, the optional [
 
 ## Make the exit path part of the choice
 
+[Try a small export and inspect the project's dependencies](before-you-commit.md) before settling on a provider.
+
 A Git export can be useful, but it doesn't necessarily contain the database, user identities, uploaded files, hosting configuration or scheduled jobs. With any builder or backend, ask for a small exit rehearsal: can you export two invented invoices in a documented format and read them somewhere else? If an export includes an owner identifier, would it still identify that owner after moving to a different login service? An export doesn't need to make switching effortless. It should make the cost of switching visible.
 
 Keep a short [architecture decision record](../templates/ARCHITECTURE.md). Write the deciding requirement, the alternative you considered, the drawback you accepted, and what would make you revisit it. For tools with paid plans, check current terms, quotas and whether advertised spending controls are alerts or enforced limits before connecting a billing account.

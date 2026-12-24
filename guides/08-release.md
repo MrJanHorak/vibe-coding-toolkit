@@ -6,6 +6,12 @@ Building an app for an app store? The [mobile publishing side path](mobile-apps-
 
 ## Make the important states understandable
 
+**Put the mouse out of reach for a moment.** Open the [park shortlist](park-shortlist.md) and use Tab until you find Maple Meadow. Can you see which button has focus? Press Space once. Does the label now explain how to remove it? Try Shift+Tab to go back.
+
+Zoom to 200% and repeat. Look for clipped labels and check text contrast with the browser's accessibility tools. If you have a screen reader, listen for the button's name and the status after adding a park. Could you tell what happened with your eyes closed? Record which checks you tried. Keyboard success alone doesn't answer the screen reader question.
+
+[W3C's first accessibility checks](https://www.w3.org/WAI/test-evaluate/easy-checks/) walk you through more examples.
+
 Start with the form and the invoice list. A list showing “No invoices yet” should mean it loaded and found none. If the app is still loading or couldn't reach its data, say that instead. While a save is in progress, make that visible. Keep the entered values where appropriate so a temporary failure doesn't force the user to type everything again. Don't display “Saved” unless you have confirmation.
 
 Try the whole task with only a keyboard. Can you reach the fields and Save button in a sensible order? Can you see which control is focused? If the amount is invalid, does a clear message tell you what to fix without relying on a red border alone? Try a narrow viewport and zoom in; check whether information disappears or controls become unusable. If you have a screen reader available, check that field labels and status messages are understandable when spoken. A scanner can flag some problems, but a scan and these first checks together still don't establish WCAG conformance.
