@@ -42,4 +42,4 @@ Name an owner who checks usage and cost limits in the database and hosting dashb
 
 </details>
 
-**Next:** [Release and recovery](08-release.md) · [Design for growth](scalability.md) · [When you get stuck](when-stuck.md).
+**Next:** [Technical debt and refactoring](technical-debt.md) · [Release and recovery](08-release.md) · [Design for growth](scalability.md) · [When you get stuck](when-stuck.md).

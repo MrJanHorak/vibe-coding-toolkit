@@ -32,6 +32,8 @@ I've seen a coding agent build features I hadn't asked for, and sometimes change
 
 Before a task starts, name the outcome, what's in scope and what must remain unchanged. Afterward, compare the changed files and behavior with that request. If the agent spots a worthwhile extra feature, it can record the idea for a separate decision. Permissions, branches and other tool controls help enforce boundaries that instructions alone cannot.
 
+If the agent keeps adding new ways to do the same job, [follow one video through my project](technical-debt.md) before asking for another fix.
+
 ## Read the change before approving it
 
 Git tracks versions of source files. A **branch** gives a change its own line of work. A **commit** records a snapshot of the tracked project. It includes the changes you staged, not every change sitting on your computer. A **diff** shows what differs between two states, such as the branch and its base. A **pull request** is the place to propose bringing those changes together; opening one doesn't merge anything.

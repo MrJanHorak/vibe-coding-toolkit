@@ -84,6 +84,8 @@ Use the [learning journey map](resources/learning-journey.md) to keep track of w
 
 ### Review and troubleshoot
 
+- [It works. So why would I change it?](guides/technical-debt.md) Trace a video upload and decide what is safe to clean up.
+
 - [When you and the agent get stuck](guides/when-stuck.md)
 - [Learn Git and review a diff](guides/git-and-diffs.md)
 - [Inspect a page with browser developer tools](guides/browser-developer-tools.md)

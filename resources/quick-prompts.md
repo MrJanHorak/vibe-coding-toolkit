@@ -8,6 +8,7 @@ Check the selected project, tool permissions and proposed actions. Don't paste c
 
 - **I'm starting:** [Get a hint](#give-me-a-hint) · [Try a challenge](#challenge-me) · [Explain a concept or feature](#explain-a-concept-or-feature) · [Learn from code](#learn-from-a-small-part-of-the-code) · [Define and check a feature](#define-and-check-a-feature)
 - **I'm building:** [Add a local feature](#add-a-feature-to-a-static-project) · [Plan a small change](#plan-a-small-change) · [Check a design](#check-a-design) · [Review a diff](#review-a-diff)
+- **I'm cleaning up:** [Trace a workflow](#trace-a-workflow) · [Investigate unused code](#investigate-unused-code) · [Review responsibilities](#review-responsibilities) · [Refactor safely](#refactor-safely)
 - **I'm stuck:** [Get help with setup](#get-help-with-setup) · [Investigate a problem](#investigate-a-problem) · [Start a fresh session](#start-a-fresh-session)
 - **I'm checking security:** [Map security boundaries](../guides/common-app-security.md#ask-an-agent-for-a-security-conversation) — use fictional data and inspect actual controls.
 - **I'm preparing to share:** [Choose where to publish](#choose-where-to-publish) · [Review readiness for real users](#review-readiness-for-real-users)
@@ -75,6 +76,24 @@ A screenshot or narrow preview alone doesn't establish keyboard or assistive-tec
 > Review the current diff against [request]. List changed and untracked files, explain why each belongs, flag unrelated dependencies or permission changes, and describe evidence for the requested behavior. Report unknowns. Do not edit or deploy.
 
 Open the diff and untracked files yourself; the explanation is not proof. [Review a diff](../guides/git-and-diffs.md)
+
+### Trace a workflow
+
+> Trace [action] from the interface to its final result. Cite actual files, endpoints, functions and storage. Draw a Mermaid diagram. Distinguish what the code suggests from what you've seen run. List checks I could do safely. Don't edit or run anything.
+
+### Investigate unused code
+
+> Look for potentially unused [functions, routes or packages]. For each candidate, show evidence, uncertainty and possible indirect callers including scheduled jobs, dynamic imports and external clients. What would rule out removal? Don't delete or modify anything.
+
+### Review responsibilities
+
+> Which parts of [feature] mix unrelated jobs or repeat the same logic? Show one concrete maintenance problem that causes. Suggest the smallest independently testable improvement and its tradeoffs. Leave files unchanged.
+
+### Refactor safely
+
+> For [component], document current behavior and gaps in the tests. Propose one small reorganization that preserves behavior, with before-and-after checks and a way back. Wait for my review before editing.
+
+[Work through the video example](../guides/technical-debt.md)
 
 ## I'm stuck
 
