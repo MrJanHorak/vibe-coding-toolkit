@@ -1,0 +1,26 @@
+<!doctypehtml><meta charset="utf-8"><title>Reader smoke checks</title><pre id="log"></pre><iframe style="border:0;height:830px"></iframe>
+<script>
+const out=document.querySelector('pre'),frame=document.querySelector('iframe'),sleep=ms=>new Promise(r=>setTimeout(r,ms));
+function assert(v,label){if(!v)throw Error(label)}
+function go(p){return new Promise(r=>{frame.onload=()=>r(frame.contentDocument);frame.src=p})}
+(async()=>{for(let w of [375,1240]){
+frame.width=w;
+for(let p of ['index.html','guides/reading-code.html','guides/project-costs.html','guides/first-project.html','examples/debug-lab/index.html']){
+let d=await go(p),q=s=>d.querySelector(s);
+assert(d.documentElement.scrollWidth<=w,p+' exceeds '+w);
+if(p==='index.html'){assert(q('.hero img').naturalWidth>0,'hero');q('input').value='JSON';q('input').dispatchEvent(new Event('input'));assert(q('#results').innerText.includes('Reading code'),'search')}
+if(p.includes('reading-code'))assert(q('details p'),'answers');
+if(p.includes('debug-lab')){
+for(let [j,v] of ['add','park.svg','100%','*','park'].entries()){
+q('#job').value=j;q('#job').dispatchEvent(new Event('change'));
+for(let fix of [false,true]){
+if(fix){q('#edit').value=v;q('#edit').dispatchEvent(new Event('change'))}
+if(!j)q('#add').click();if(j===4){q('#savePark').click();q('#reload').click()}
+await sleep(100);q('#test').click();assert(q('#result').textContent.startsWith('That worked')===fix,'job '+j+' fixed '+fix);
+}
+}assert(q('#progress').textContent.includes('5 of 5'),'score')
+}
+out.textContent+=w+' '+p+' passed\n'
+}}
+out.textContent+='Complete';frame.width=375;await go('index.html')})().catch(e=>out.textContent+=e.message)
+</script>
