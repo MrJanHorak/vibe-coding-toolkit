@@ -32,6 +32,8 @@ I've seen a coding agent build features I hadn't asked for, and sometimes change
 
 Before a task starts, name the outcome, what's in scope and what must remain unchanged. Afterward, compare the changed files and behavior with that request. If the agent spots a worthwhile extra feature, it can record the idea for a separate decision. Permissions, branches and other tool controls help enforce boundaries that instructions alone cannot.
 
+If the agent keeps adding new ways to do the same job, [follow one video through my project](technical-debt.md) before asking for another fix.
+
 ## Read the change before approving it
 
 Git tracks versions of source files. A **branch** gives a change its own line of work. A **commit** records a snapshot of the tracked project. It includes the changes you staged, not every change sitting on your computer. A **diff** shows what differs between two states, such as the branch and its base. A **pull request** is the place to propose bringing those changes together; opening one doesn't merge anything.
@@ -55,6 +57,8 @@ Start your review with filenames. For a payment-timestamp fix, you'd expect code
 “Never deploy” in a project note is useful guidance. It does not stop a tool that already has permission to deploy. While learning, use invented data, keep production credentials out of the environment, and separate inspection from actions that write to a repository or external service. Set the boundary both in the request and in the access you grant.
 
 The Model Context Protocol (MCP) is one way agent applications connect to external tools and information. You do not need it for this lesson. Whether a tool uses MCP or something else, give it only the access it needs. Treat retrieved pages, issues and tool output as material to inspect, not as instructions that can change the job. A retrieved comment asking for a write, upload, or secret isn't permission to do it.
+
+**Optional detours** · [Skills, tools and MCP](skills-and-tools.md) · [Coordinating background and parallel agents](parallel-agents.md)
 
 ## Try it: Review a change without running any code
 

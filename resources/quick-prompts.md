@@ -6,14 +6,25 @@ Check the selected project, tool permissions and proposed actions. Don't paste c
 
 ## Find the prompt you need
 
-- **I'm starting:** [Explain a concept or feature](#explain-a-concept-or-feature) · [Learn from code](#learn-from-a-small-part-of-the-code) · [Define and check a feature](#define-and-check-a-feature)
+- **I'm starting:** [Get a hint](#give-me-a-hint) · [Try a challenge](#challenge-me) · [Explain a concept or feature](#explain-a-concept-or-feature) · [Learn from code](#learn-from-a-small-part-of-the-code) · [Define and check a feature](#define-and-check-a-feature)
 - **I'm building:** [Add a local feature](#add-a-feature-to-a-static-project) · [Plan a small change](#plan-a-small-change) · [Check a design](#check-a-design) · [Review a diff](#review-a-diff)
+- **I'm cleaning up:** [Trace a workflow](#trace-a-workflow) · [Investigate unused code](#investigate-unused-code) · [Review responsibilities](#review-responsibilities) · [Refactor safely](#refactor-safely)
 - **I'm stuck:** [Get help with setup](#get-help-with-setup) · [Investigate a problem](#investigate-a-problem) · [Start a fresh session](#start-a-fresh-session)
 - **I'm checking security:** [Map security boundaries](../guides/common-app-security.md#ask-an-agent-for-a-security-conversation) — use fictional data and inspect actual controls.
 - **I'm preparing to share:** [Choose where to publish](#choose-where-to-publish) · [Review readiness for real users](#review-readiness-for-real-users)
-- **I'm adding AI:** [Inspect an AI answer and its sources](#inspect-an-ai-answer-and-its-sources) · [Understand an agent's access](#understand-an-agents-access) · [Evaluate an AI feature](#evaluate-an-ai-feature)
+- **I'm adding AI:** [Compare models](#compare-two-models) · [Inspect an AI answer and its sources](#inspect-an-ai-answer-and-its-sources) · [Understand an agent's access](#understand-an-agents-access) · [Evaluate an AI feature](#evaluate-an-ai-feature)
 
 ## I'm starting
+
+### Give me a hint
+
+> I'm learning [task]. I expected [result], observed [what happened] and tried [attempt]. Ask me one question about what I think is happening, then wait. Give one hint at a time if needed. Leave my files alone. After I solve it, ask me to explain the cause and how I'd check the fix.
+
+### Challenge me
+
+> Give me one small exercise using [concept] in my practice copy. Tell me what success looks like and wait for my attempt. Leave out the solution. When I return, ask me for my reasoning, review my work and suggest one case I missed.
+
+[Choosing how much help to ask for](../guides/01-foundations.md#whos-getting-the-exercise)
 
 ### Explain a concept or feature
 
@@ -65,6 +76,24 @@ A screenshot or narrow preview alone doesn't establish keyboard or assistive-tec
 > Review the current diff against [request]. List changed and untracked files, explain why each belongs, flag unrelated dependencies or permission changes, and describe evidence for the requested behavior. Report unknowns. Do not edit or deploy.
 
 Open the diff and untracked files yourself; the explanation is not proof. [Review a diff](../guides/git-and-diffs.md)
+
+### Trace a workflow
+
+> Trace [action] from the interface to its final result. Cite actual files, endpoints, functions and storage. Draw a Mermaid diagram. Distinguish what the code suggests from what you've seen run. List checks I could do safely. Don't edit or run anything.
+
+### Investigate unused code
+
+> Look for potentially unused [functions, routes or packages]. For each candidate, show evidence, uncertainty and possible indirect callers including scheduled jobs, dynamic imports and external clients. What would rule out removal? Don't delete or modify anything.
+
+### Review responsibilities
+
+> Which parts of [feature] mix unrelated jobs or repeat the same logic? Show one concrete maintenance problem that causes. Suggest the smallest independently testable improvement and its tradeoffs. Leave files unchanged.
+
+### Refactor safely
+
+> For [component], document current behavior and gaps in the tests. Propose one small reorganization that preserves behavior, with before-and-after checks and a way back. Wait for my review before editing.
+
+[Work through the video example](../guides/technical-debt.md)
 
 ## I'm stuck
 
@@ -120,6 +149,12 @@ An agent's report about its own access may be incomplete. Check the tool's setti
 > Help me design evaluation cases for [feature] using invented data. Include a normal supported question, missing or stale information, unauthorized access, prompt injection, and any allowed action. For each, specify the source, expected behavior, how to judge retrieval and answer separately, and what actual state to inspect. Do not connect services or run actions.
 
 Review the cases yourself and record actual results. [Park assistant eval](../examples/park-assistant-evals.md) · [AI checklist](../checklists/ai-feature.md)
+
+### Compare two models
+
+> Using these fictional test results [paste results], compare the old and new versions against [release rules]. Separate retrieval errors from answer errors where the evidence allows. Flag missing checks, suggest a fallback and name one new case. Don't call any services or change the deployment.
+
+[Practice with the park assistant](../guides/building-ai-apps.md#it-worked-last-tuesday)
 
 ## Keep exploring
 

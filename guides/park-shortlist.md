@@ -18,6 +18,8 @@ Open [http://127.0.0.1:8000/](http://127.0.0.1:8000/) on the **same computer**. 
 
 ## Follow one choice
 
+**Before you click**, predict what will happen on reload, after restarting the server and on a different device. Come back to your guesses after step 6.
+
 1. Read the page and confirm the three parks are fictional.
 2. Select **Add Maple Meadow to shortlist**. The button changes to **Remove Maple Meadow from shortlist**, and the status line says Maple Meadow was added.
 3. Reload the page. Does Maple Meadow still show as selected?
@@ -47,6 +49,8 @@ Add a fourth invented park in the HTML by copying one of the existing list items
 > My fictional shortlist currently remembers choices in one browser. Help me add [invented park] and explain which files and checks need to change. Keep storage local, preserve the existing three parks and accessibility behavior, and don't add accounts, packages or external services. Explain your plan before editing.
 
 **Record your result:** What did you change? Which checks did you actually run? What happens on another browser profile? If you didn't test it, say so.
+
+**Explain it to a friend.** Why can restarting the server leave your choice intact? Point to the lines in `app.js` that save and read it. Then explain why sending a friend the page wouldn't send them your list.
 
 ## What would change for sharing?
 

@@ -41,6 +41,18 @@ If you're unsure how to write the file, ask the agent to inspect the project fir
 
 Review the proposal and correct it before saving. For the next task, tell the agent which folder you're in and ask it to identify the instructions it used, summarize the relevant boundaries, and name how it would check the change. Verify its answer against the file. A confident summary is useful evidence of what it reports reading, not proof it will follow every instruction.
 
+## Did the instructions actually load?
+
+Put a real, checkable rule in your practice project, such as “Keep the three original park names.” Start a fresh session in that folder and ask for a plan to update the descriptions. Compare the plan with the file, inspect the tool's instruction view where available, then review the actual change.
+
+| Tool | Where I'd look first |
+|---|---|
+| [Codex](https://developers.openai.com/codex/guides/agents-md/) | Check the working directory and instructions from the repository root down to that folder. Look for a more specific override. |
+| [Claude Code](https://code.claude.com/docs/en/memory) | Check `/memory`. Versions supporting direct `AGENTS.md` loading can prefer project `CLAUDE.md` or `CLAUDE.local.md` files higher up. Check the active files before copying rules. |
+| [GitHub Copilot](https://docs.github.com/en/copilot/customizing-copilot/adding-repository-custom-instructions-for-github-copilot) | Look for `.github/copilot-instructions.md`. Check which file types your particular editor or agent supports. |
+
+**Try a comparison.** In two separate practice copies, try the same planning request with a short rule and with your full project notes. Use fresh sessions and the same model. Which plan preserves the names? What did the extra notes help it do? One run is a clue. [Studies measuring cost, time and success have found different results](../resources/research-review.md#learning-and-project-instructions).
+
 ## Keep the right information in the right place
 
 | Information | Useful home | Example |

@@ -12,6 +12,8 @@ You need a computer, a browser, a text editor or AI coding environment, and some
 
 The example uses plain HTML and CSS so opening the page needs no build tool or database. If you use an agent that can change files, choose a **new, empty practice folder**, not a work project. Do not give it production credentials, real customer data or deployment access. Tool permissions matter more than a sentence in a prompt.
 
+**Following along without an agent?** [Get the starter files](#prefer-to-begin-without-an-agent) first. Put your plan in the copied folder, then skip the agent prompt in step 2.
+
 ## 1. Describe a small outcome
 
 Write this in a note called `PLAN.md` in your practice folder, or adapt it to your project:
@@ -42,7 +44,16 @@ To inspect your page and experiment with its appearance, try the optional [brows
 
 ### Prefer to begin without an agent?
 
-Open the [fictional starter HTML](../examples/park-page-starter/index.html). To use it, download or clone the repository, then use your file manager to copy `examples/park-page-starter` into a separate practice folder. Open the copy's `index.html` in a browser and in your editor. The `<h1>` marks the main heading; each `<article>` contains one park. Change the heading text, save, reload and observe the result. Add a fourth invented park by following one of the existing articles.
+The [starter HTML](../examples/park-page-starter/index.html) link shows you the code on GitHub. To see the actual page on your computer, follow these steps.
+
+1. On the [toolkit home page](https://github.com/MrJanHorak/vibe-coding-toolkit), choose **Code** and then **Download ZIP**. Already have the repository? Skip to step 3.
+2. In Downloads, right-click the ZIP and choose **Extract All** on Windows or double-click it on a Mac. Open the extracted folder.
+3. Open `examples`. Copy the entire `park-page-starter` folder to Documents and name the copy `park-guide-practice`. Keep the original for comparison.
+4. In your editor, choose **Open Folder** and select `park-guide-practice`. In your file manager, open that same folder's `index.html` with your browser.
+
+You should see Maple Meadow, River Walk and Oak Grove. In the editor, change the text between `<h1>` and `</h1>`, save, then reload the browser. If the heading stays the same, check whether you opened two different copies. I've just given you two files with exactly the same name, after all.
+
+Each `<article>` holds one park. Keep all three for the recovery exercise.
 
 This is one possible implementation, not an answer you must copy over work you've already made. Keep your own files intact and compare the differences when useful.
 
@@ -58,7 +69,7 @@ If you're using Git, create a repository in the practice folder or create one on
 
 ## 4. Make a change and practice recovery
 
-Keep the notice that the listings are fictional. Ask for one new line under the main heading: “This practice page does not show real park hours.” Reload and check that both notices and all three park names and descriptions are still visible. If something else changed, review the difference before saving.
+Keep the notice that the listings are fictional. Add a separate paragraph below the heading yourself or ask your agent to add it. If the page already mentions hours, move that information into the new paragraph to avoid repeating it. Use the wording “This practice page does not show real park hours.” Reload and check that both notices and all three park names and descriptions are still visible. If something else changed, review the difference before saving.
 
 Now practice going back. Keep this exercise in a **separate practice project**, with no unrelated files or real data. First save the checked version:
 
@@ -71,11 +82,13 @@ Then try the drill:
 2. **Restore it.** For local files, make a *new copy* of `park-guide-saved` named `park-guide-recovered`, then open its `index.html`. In a builder, restore your named version in the practice project. Keep the saved copy or version available until you've checked the result.
 3. **Check again.** Reload the recovered page and look for all three names and descriptions and both notices. Compare the result with your plan.
 
-If you already use Git, a reviewed commit can be another recovery point. Check `git status` and review files before committing; use the [Git guide](git-and-diffs.md) to understand how to restore a specific file. Avoid commands that discard all changes unless you know exactly what they will affect.
+If you already use Git, a reviewed commit can be another recovery point. Check `git status` and review files before committing; use the [Git guide](git-and-diffs.md) to review exactly what changed. Avoid commands that discard all changes unless you know exactly what they will affect.
 
 Write down what failed, what you restored, and what passed afterward. Note anything you didn't check. This drill restores files for a static page. A saved code version doesn't restore data in an external database.
 
 Wondering why a local file or localhost link won't open on a friend's device? Take the [localhost and deployment side path](localhost-and-deployment.md).
+
+**Optional challenge after recovery.** In the recovered version, copy one whole `<article>` through its closing `</article>` and give it a new name and description. If your builder uses cards, duplicate one card. Can you show four different parks without changing your backup? Keep track of which version you intend to share.
 
 ## 5. Decide whether to share it
 

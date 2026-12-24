@@ -1,4 +1,4 @@
-# Design for growth without guessing
+# Side path: Design for growth without guessing
 
 Your photo tool works when you try it once. Then someone posts it in a busy group chat. The homepage still loads, but a render that took seconds now takes minutes, and people hit Submit again because they don't know what happened. Before buying a bigger server, find out which part is falling behind. More people visiting and more jobs finishing are not the same thing.
 
@@ -43,4 +43,4 @@ An architecture decision can be that small: write the workload, the acceptable w
 
 **Sources:** [Google SRE on monitoring](https://sre.google/sre-book/monitoring-distributed-systems/) and [handling overload](https://sre.google/sre-book/handling-overload/); [Microsoft's queue-based load leveling pattern](https://learn.microsoft.com/en-us/azure/architecture/patterns/queue-based-load-leveling).
 
-**Back to:** [Choose a deployment platform](deployment-options.md) · [Architecture and tools](03-stack.md) · [Release and recovery](08-release.md)
+**Return to:** [Choose a deployment platform](deployment-options.md) · [Architecture and tools](03-stack.md) · [Release and recovery](08-release.md)

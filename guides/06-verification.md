@@ -43,6 +43,15 @@ If the date is correct, test the comparison with a known business date. For a ru
 
 Keep the [evidence quick reference](../resources/evidence-quick-reference.md) nearby when interpreting a check.
 
+**Your turn.** A heading change appears in your editor but the browser still shows the old one. Name two possible causes before opening the hint.
+
+<details>
+<summary>One hint</summary>
+
+Compare the folder paths in the editor and the browser. If they match, check whether the edit was saved, then reload. Change one thing at a time so you know which one helped.
+
+</details>
+
 ## Try it: Write a check that could fail for the right reason
 
 Use the fake records in [Chapter 4](04-data.md). Imagine the app reports INV-19 as overdue on June 15, 2026. You don't need an app: on paper, write one reproduction, a second case that would show a bad fix, and what you would ask an agent to report after checking both.

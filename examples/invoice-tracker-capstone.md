@@ -61,4 +61,6 @@ If you use an agent for feedback, give it only your paper artifacts:
 
 Your design can differ from the answer key. You're ready to move on if you can point to what enforces access, name what the green test did and didn't prove, tell the two save outcomes apart, and defend your release decision using facts rather than confidence. If those answers aren't clear yet, revisit the linked chapter rather than asking an agent for a verdict.
 
-**Back to:** [Handbook](../README.md) · [Invoice tracker reference](invoice-tracker.md)
+**Ready to build?** [Choose your own project](../guides/your-own-project.md)
+
+**Return to:** [Handbook](../README.md) · [Invoice tracker reference](invoice-tracker.md)

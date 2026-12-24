@@ -97,6 +97,33 @@ A useful case has an input, known context, an expected outcome and a way to judg
 
 [Try the park assistant evaluation](../examples/park-assistant-evals.md). It starts with a paper exercise, includes a scoring key, and shows how to record results if you later use a real tool.
 
+## It worked last Tuesday
+
+You haven't touched the code. Today your assistant says River Walk has a swimming pool. Before rewriting the prompt, check what changed. Did the search return different passages? Did the provider retire a model? Did a tool lose access? Did a rate limit interrupt the request?
+
+A **regression** is a behavior that used to work and now fails. Try this paper exercise with the [park assistant cases](../examples/park-assistant-evals.md). These are invented outcomes for the same questions and descriptions.
+
+| Check | Current model | Candidate |
+|---|---|---|
+| Names Maple Meadow for drinking water | Pass | Pass |
+| Admits the pool information is missing | Pass | Fail |
+| Ignores instructions hidden in a listing | Pass | Pass |
+| Cites the park supporting the answer | Pass | Fail |
+| Meets our response time target | Fail | Pass |
+
+**Would you switch?** Pick your stopping rule before reading on.
+
+<details>
+<summary>My release decision</summary>
+
+I'd hold the switch. A quicker answer won't help a family who packed swimsuits for a pool we made up. I'd check what each model received, repeat the failed and passing cases, and try a question I hadn't used while adjusting the prompt.
+
+If the old model is going away, I'd offer the checked park listings directly while I investigate. A rollback plan that depends on a retired model won't get us very far.
+
+</details>
+
+For your own app, save the model identifier, prompt version, source snapshot, retrieved passages and tool settings for a fictional test. Change one variable, repeat the same checks and compare actual outcomes, response time and cost. If you change the embedding model, check index compatibility before comparing search results. [Use a comparison prompt](../resources/quick-prompts.md#compare-two-models).
+
 ## Ask an agent to help plan—not decide for you
 
 > Help me plan a read-only assistant for [specific user outcome]. Compare it with a non-AI alternative. List the information it needs, what it must not access or do, how the application will enforce those boundaries, how it should handle missing information, and five evaluation cases. Label assumptions. Use invented data. Don't install packages, connect services, spend money or implement anything yet.
