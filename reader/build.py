@@ -1,0 +1,116 @@
+"""Build the static handbook with Python 3.11+ and Markdown 3.8."""
+from pathlib import Path
+from html import escape, unescape
+from html.parser import HTMLParser
+from zipfile import ZipFile, ZIP_DEFLATED
+import json
+import re
+import shutil
+import markdown
+
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / '_site'
+WEB = ROOT / 'reader'
+DOCS = [ROOT / p for p in ('README.md', 'LICENSES.md', 'CONTRIBUTING.md', 'PLAN.md')]
+for folder in ('guides', 'examples', 'templates', 'checklists', 'resources'):
+    DOCS.extend(sorted((ROOT / folder).glob('*.md')))
+
+
+def slug(text, separator):
+    return re.sub(r'[^\w -]', '', text.lower()).replace(' ', '-')
+
+
+def render(source):
+    source = source.replace('<details>', '<details markdown="1">')
+    source = re.sub(r'(?m)^(#{1,6} .+)\n(?=[-*] )', r'\1\n\n', source)
+    body = markdown.markdown(source, extensions=['extra', 'sane_lists', 'toc'],
+                             extension_configs={'toc': {'slugify': slug}})
+    body = re.sub(r'href="(?!https?:)([^"#]+)\.md(?=["#])', r'href="\1.html', body)
+    body = re.sub(r'<pre><code class="language-mermaid">(.*?)</code></pre>',
+                  r'<pre class="mermaid">\1</pre>', body, flags=re.S)
+    body = re.sub(r'<table>.*?</table>', r'<div class="scroll" tabindex="0">\g<0></div>', body, flags=re.S)
+    return body.replace('<img ', '<img loading="lazy" ')
+
+
+def plain(body):
+    return ' '.join(unescape(re.sub('<[^>]*>', ' ', body)).split())
+
+
+def page(path, title, body):
+    prefix = '../' * len(path.parent.parts)
+    target = OUT / path
+    target.parent.mkdir(parents=True, exist_ok=True)
+    frame = (WEB / 'layout.html').read_text(encoding='utf8')
+    frame = frame.replace('@@title', escape(title)).replace('@@root', prefix)
+    target.write_text(frame.replace('@@content', body), encoding='utf8')
+
+
+class Links(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.ids = set()
+        self.targets = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if 'id' in attrs:
+            self.ids.add(attrs['id'])
+        for key in ('src', 'href'):
+            if key in attrs and not re.match(r'^(https?:|mailto:)', attrs[key]):
+                self.targets.append(attrs[key])
+
+
+def validate():
+    pages = {}
+    for path in OUT.rglob('*.html'):
+        parser = Links()
+        parser.feed(path.read_text(encoding='utf8'))
+        pages[path] = parser
+    errors = []
+    for path, links in pages.items():
+        for ref in links.targets:
+            name, _, fragment = ref.partition('#')
+            dest = (path.parent / name).resolve() if name else path
+            if not dest.is_relative_to(OUT) or not dest.is_file() or (
+                    fragment and dest in pages and fragment not in pages[dest].ids):
+                errors.append(f'{path.name} -> {ref}')
+    if errors:
+        raise ValueError('\n'.join(errors))
+    print(f'Checked {len(pages)} pages and {sum(len(p.targets) for p in pages.values())} links and assets')
+
+
+def build():
+    OUT.mkdir(exist_ok=True)
+    for name in ('reader.css', 'reader.js'):
+        shutil.copyfile(WEB / name, OUT / name)
+    for folder in ('park-page-starter', 'debug-lab', 'park-shortlist', 'ai-park-demo'):
+        shutil.copytree(ROOT / 'examples' / folder, OUT / 'examples' / folder, dirs_exist_ok=True)
+    lab = OUT / 'examples/debug-lab/index.html'
+    lab.write_text(lab.read_text(encoding='utf8').replace('debugging-playground.md', 'debugging-playground.html'), encoding='utf8')
+    for name in ('LICENSE', 'templates/LICENSE', 'examples/LICENSE'):
+        (OUT / name).parent.mkdir(exist_ok=True)
+        shutil.copyfile(ROOT / name, OUT / name)
+    with ZipFile(OUT / 'park-guide.zip', 'w', ZIP_DEFLATED) as archive:
+        archive.write(ROOT / 'examples/park-page-starter/index.html', 'park-page-starter/index.html')
+        archive.write(ROOT / 'examples/LICENSE', 'park-page-starter/LICENSE')
+    (OUT / 'assets').mkdir(exist_ok=True)
+    entries = []
+    for file in DOCS:
+        path = file.relative_to(ROOT).with_suffix('.html')
+        source = file.read_text(encoding='utf8')
+        for name in re.findall(r'assets/([\w.-]+\.(?:webp|png))', source):
+            shutil.copyfile(ROOT / 'assets' / name, OUT / 'assets' / name)
+        title = source.splitlines()[0].lstrip('# ')
+        body = render(source)
+        if file.name == 'first-project.md':
+            body = body.replace('<h1', '<p><a download href="../park-guide.zip">Download just the starter ZIP</a> · Extract it, then begin at step 3 of the file instructions.</p><h1', 1)
+        page(path, title, '<article>' + body + '</article>')
+        entries.append([path.as_posix(), title, plain(body)])
+    index = json.dumps(entries, ensure_ascii=False).replace('<', '\\u003c')
+    (OUT / 'lessons.js').write_text('window.lessons = ' + index + ';', encoding='utf8')
+    page(Path('index.html'), 'Start here', (WEB / 'home.html').read_text(encoding='utf8'))
+    validate()
+
+
+if __name__ == '__main__':
+    build()
