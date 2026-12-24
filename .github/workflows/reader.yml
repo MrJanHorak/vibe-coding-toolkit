@@ -26,6 +26,11 @@ jobs:
         with:
           name: reader
           path: _site
+      - uses: actions/upload-artifact@v4
+        with:
+          name: reader-proofs
+          path: reader-proofs
+          retention-days: 7
       - uses: actions/upload-pages-artifact@v4
         if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main'
         with:

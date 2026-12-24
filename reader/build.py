@@ -102,14 +102,37 @@ def build():
         for name in re.findall(r'assets/([\w.-]+\.(?:webp|png))', source):
             shutil.copyfile(ROOT / 'assets' / name, OUT / 'assets' / name)
         title = source.splitlines()[0].lstrip('# ')
-        body = render(source)
         if file.name == 'first-project.md':
-            body = body.replace('<h1', '<p><a download href="../park-guide.zip">Download just the starter ZIP</a> · Extract it, then begin at step 3 of the file instructions.</p><h1', 1)
-        page(path, title, '<article>' + body + '</article>')
+            # The reader offers a smaller archive than the repository download.
+            start = source.index('The [starter HTML]')
+            end = source.index('4. In your editor', start)
+            source = source[:start] + """[Preview the park page](../examples/park-page-starter/index.html) to see what you're aiming for. Here's how to get a copy you can change.
+
+1. [Download the starter ZIP](../park-guide.zip).
+2. In Downloads, right-click the ZIP and choose **Extract All** on Windows or double-click it on a Mac.
+3. Find the extracted `park-page-starter` folder containing `index.html`. Copy the whole folder to Documents and name the copy `park-guide-practice`. Keep the original for comparison.
+""" + source[end:]
+        body = render(source)
+        chapter = re.match(r'guides/(0\d)-', path.as_posix())
+        label = 'Chapter ' + chapter[1] if chapter else {
+            'guides': 'Field guide', 'examples': 'Worked example', 'templates': 'Template',
+            'resources': 'Resources', 'checklists': 'Checklist'
+        }.get(path.parent.name, 'The handbook')
+        if chapter:
+            body = re.sub(r'(<h1[^>]*>)\d+\. ', r'\1', body, count=1)
+        if title.startswith('Side path: '):
+            label = 'Side path'
+            body = re.sub(r'(<h1[^>]*>)Side path: ', r'\1', body, count=1)
+        page(path, title, f'<article><div class="rubric">{label}</div>{body}</article>')
         entries.append([path.as_posix(), title, plain(body)])
     index = json.dumps(entries, ensure_ascii=False).replace('<', '\\u003c')
     (OUT / 'lessons.js').write_text('window.lessons = ' + index + ';', encoding='utf8')
-    page(Path('index.html'), 'Start here', (WEB / 'home.html').read_text(encoding='utf8'))
+    chapters = ''.join(
+        f'<li><a href="{path}"><span class="num">{Path(path).name[:2]}</span>'
+        f'<span>{escape(title.partition(". ")[2])}</span></a></li>'
+        for path, title, _ in entries if re.match(r'guides/(0\d)-', path))
+    home = (WEB / 'home.html').read_text(encoding='utf8')
+    page(Path('index.html'), 'Start here', home.replace('@@chapters', chapters))
     build_book(OUT / 'park-workshop.epub')
     validate()
 
