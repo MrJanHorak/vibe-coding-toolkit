@@ -22,24 +22,42 @@ function search() {
   results.append(...matches.map(lessonLink));
 }
 input.addEventListener('input', search);
-input.addEventListener('keydown', event => {
-  if (event.key === 'Escape') {input.value = ''; search();}
-  if (event.key === 'Enter') results.firstChild?.focus();
+input.closest('.search').addEventListener('keydown', event => {
+  if (event.key === 'Escape') {input.value = ''; search(); input.focus();}
+  if (event.target === input && event.key === 'Enter') results.firstChild?.focus();
 });
 const directory = document.querySelector('#directory');
 if (directory) {
   for (const [name, filter] of [
-    ['The eight chapters', /^guides\/0/], ['Side paths and projects', /^guides\/[^0]/],
+    ['Side paths and projects', /^guides\/[^0]/],
     ['Examples', /^examples\//], ['Templates and checklists', /^(templates|checklists)\//],
     ['Resources', /^resources\//]
   ]) {
     const section = document.createElement('details');
     const label = document.createElement('summary');
     label.textContent = name;
-    section.open = name === 'The eight chapters';
     section.append(label, ...window.lessons.filter(([path]) => filter.test(path)).map(lessonLink));
     directory.append(section);
   }
+}
+const article = document.querySelector('article');
+const headings = article?.querySelectorAll(':scope > h2[id]');
+if (headings?.length >= 3) {
+  const outline = document.createElement('details');
+  outline.className = 'outline';
+  const summary = document.createElement('summary');
+  summary.textContent = 'On this page';
+  outline.append(summary);
+  for (const heading of headings) {
+    const link = document.createElement('a');
+    link.href = '#' + heading.id;
+    link.textContent = heading.textContent;
+    outline.append(link);
+  }
+  article.querySelector('h1').after(outline);
+  const wide = matchMedia('(min-width: 1140px)');
+  outline.open = wide.matches;
+  wide.addEventListener('change', () => outline.open = wide.matches);
 }
 function reveal() {
   const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
