@@ -50,4 +50,6 @@ A fictional dog park directory starts as static HTML. Later it adds reviews that
 
 **Further reading:** [MDN: What is a web server?](https://developer.mozilla.org/en-US/docs/Learn_web_development/Howto/Web_mechanics/What_is_a_web_server) and [MDN: Introduction to server-side programming](https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Server-side/First_steps/Introduction).
 
+[Follow a domain name through DNS and HTTPS](internet.md)
+
 **Return to:** [Foundations](01-foundations.md) · [Frameworks and libraries](frameworks-and-libraries.md) · [Deployment options](deployment-options.md).
