@@ -87,3 +87,5 @@ Four cases are a starting point for finding problems, not a measure of a system'
 **Further reading:** [Anthropic: Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents).
 
 **Return to:** [Building an app with AI inside it](../guides/building-ai-apps.md) · [Evaluate a coding agent's review](invoice-tracker-agent-evals.md) · [Testing and debugging](../guides/06-verification.md).
+
+**Next challenge** · [Would you ship a faster replacement model?](../guides/building-ai-apps.md#it-worked-last-tuesday)

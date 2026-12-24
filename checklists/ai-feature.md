@@ -24,6 +24,7 @@ Use this optional checklist when your product uses a model, retrieval or an agen
 - [ ] Set appropriate limits, timeouts and budgets; verify whether a spending control is a hard limit or an alert.
 
 ## Evaluate and maintain
+- [ ] Have I repeated the same cases before and after a change, identified failures that block release and tried a fallback if the old model disappears? [Practice the decision](../guides/building-ai-apps.md#it-worked-last-tuesday)
 
 - [ ] Record representative cases with inputs, allowed source data, expected outcomes and scoring criteria.
 - [ ] Check actual answers against sources and action claims against resulting state; include legitimate requests and missing-data cases.

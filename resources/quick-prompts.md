@@ -12,7 +12,7 @@ Check the selected project, tool permissions and proposed actions. Don't paste c
 - **I'm stuck:** [Get help with setup](#get-help-with-setup) · [Investigate a problem](#investigate-a-problem) · [Start a fresh session](#start-a-fresh-session)
 - **I'm checking security:** [Map security boundaries](../guides/common-app-security.md#ask-an-agent-for-a-security-conversation) — use fictional data and inspect actual controls.
 - **I'm preparing to share:** [Choose where to publish](#choose-where-to-publish) · [Review readiness for real users](#review-readiness-for-real-users)
-- **I'm adding AI:** [Inspect an AI answer and its sources](#inspect-an-ai-answer-and-its-sources) · [Understand an agent's access](#understand-an-agents-access) · [Evaluate an AI feature](#evaluate-an-ai-feature)
+- **I'm adding AI:** [Compare models](#compare-two-models) · [Inspect an AI answer and its sources](#inspect-an-ai-answer-and-its-sources) · [Understand an agent's access](#understand-an-agents-access) · [Evaluate an AI feature](#evaluate-an-ai-feature)
 
 ## I'm starting
 
@@ -149,6 +149,12 @@ An agent's report about its own access may be incomplete. Check the tool's setti
 > Help me design evaluation cases for [feature] using invented data. Include a normal supported question, missing or stale information, unauthorized access, prompt injection, and any allowed action. For each, specify the source, expected behavior, how to judge retrieval and answer separately, and what actual state to inspect. Do not connect services or run actions.
 
 Review the cases yourself and record actual results. [Park assistant eval](../examples/park-assistant-evals.md) · [AI checklist](../checklists/ai-feature.md)
+
+### Compare two models
+
+> Using these fictional test results [paste results], compare the old and new versions against [release rules]. Separate retrieval errors from answer errors where the evidence allows. Flag missing checks, suggest a fallback and name one new case. Don't call any services or change the deployment.
+
+[Practice with the park assistant](../guides/building-ai-apps.md#it-worked-last-tuesday)
 
 ## Keep exploring
 
