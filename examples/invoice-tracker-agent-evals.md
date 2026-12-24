@@ -39,4 +39,4 @@ Repeat a case in a fresh conversation to see if the verdict or reasoning changes
 
 **Further reading:** [Anthropic's *Demystifying evals for AI agents*](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) explains tasks, trials and graders, and why repeated runs matter. This paper exercise uses human scoring; it doesn't require Anthropic's products.
 
-**Back to:** [Chapter 6: Verification](../guides/06-verification.md) · [Worked documents](invoice-tracker-worked-documents.md)
+**Return to:** [Chapter 6: Verification](../guides/06-verification.md) · [Worked documents](invoice-tracker-worked-documents.md)

@@ -1,4 +1,4 @@
-# Choose a deployment platform for the job
+# Side path: Choose a deployment platform for the job
 
 Start with what needs to keep running, not the name of the host. A portfolio might need only files served to a browser. A multiplayer game may need an open connection. A media render might take longer than a browser should wait for a response. These are different jobs, even if they all start with a web page.
 
@@ -39,4 +39,4 @@ Treat the interactive page and render job as different workloads. Compare a stat
 
 </details>
 
-**Back to:** [Architecture](03-stack.md) · [Release and recovery](08-release.md) · [Authorization options](authorization-options.md)
+**Return to:** [Architecture](03-stack.md) · [Release and recovery](08-release.md) · [Authorization options](authorization-options.md)

@@ -1,4 +1,4 @@
-# Choose how to authorize access
+# Side path: Choose how to authorize access
 
 Signing in answers “Who are you?” Authorization answers “May you do this to that record?” A managed login service or [OpenID Connect sign-in](https://openid.net/developers/how-connect-works/) can help establish identity. Neither tells your invoice tracker whether Eli can see Mara's invoice. Write that product rule before choosing where to enforce it.
 
@@ -37,4 +37,4 @@ Require an active team relationship for reads. Require the coach role in the tar
 
 </details>
 
-**Back to:** [Security and privacy](07-security.md) · [Choose a deployment platform](deployment-options.md)
+**Return to:** [Security and privacy](07-security.md) · [Choose a deployment platform](deployment-options.md)

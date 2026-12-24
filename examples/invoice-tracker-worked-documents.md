@@ -57,4 +57,4 @@ Based on the [implementation plan](../templates/PLAN.md) and [release checklist]
 
 If someone adds a dashboard or a reminder service, ask which acceptance criterion it supports. If someone says the work is finished, pick a criterion and look for a concrete result. That's the point of keeping these documents connected. Next, try the [agent eval exercise](invoice-tracker-agent-evals.md) to see whether an AI reviewer makes the same distinction.
 
-**Back to:** [Handbook](../README.md) · [Capstone](invoice-tracker-capstone.md)
+**Return to:** [Handbook](../README.md) · [Capstone](invoice-tracker-capstone.md)
