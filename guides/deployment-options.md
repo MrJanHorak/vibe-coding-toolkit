@@ -39,4 +39,6 @@ Treat the interactive page and render job as different workloads. Compare a stat
 
 </details>
 
+[Estimate your monthly bill](project-costs.md) · [Connect a domain](internet.md)
+
 **Return to:** [Architecture](03-stack.md) · [Release and recovery](08-release.md) · [Authorization options](authorization-options.md)

@@ -9,9 +9,9 @@ Check the selected project, tool permissions and proposed actions. Don't paste c
 - **I'm starting:** [Get a hint](#give-me-a-hint) · [Try a challenge](#challenge-me) · [Explain a concept or feature](#explain-a-concept-or-feature) · [Learn from code](#learn-from-a-small-part-of-the-code) · [Define and check a feature](#define-and-check-a-feature)
 - **I'm building:** [Add a local feature](#add-a-feature-to-a-static-project) · [Plan a small change](#plan-a-small-change) · [Check a design](#check-a-design) · [Review a diff](#review-a-diff)
 - **I'm cleaning up:** [Trace a workflow](#trace-a-workflow) · [Investigate unused code](#investigate-unused-code) · [Review responsibilities](#review-responsibilities) · [Refactor safely](#refactor-safely)
-- **I'm stuck:** [Get help with setup](#get-help-with-setup) · [Investigate a problem](#investigate-a-problem) · [Start a fresh session](#start-a-fresh-session)
+- **I'm stuck:** [Read a stack trace](../guides/reading-errors.md) · [Get help with setup](#get-help-with-setup) · [Investigate a problem](#investigate-a-problem) · [Start a fresh session](#start-a-fresh-session)
 - **I'm checking security:** [Map security boundaries](../guides/common-app-security.md#ask-an-agent-for-a-security-conversation) — use fictional data and inspect actual controls.
-- **I'm preparing to share:** [Choose where to publish](#choose-where-to-publish) · [Review readiness for real users](#review-readiness-for-real-users)
+- **I'm preparing to share:** [Estimate costs](#estimate-a-busy-month) · [Choose where to publish](#choose-where-to-publish) · [Review readiness for real users](#review-readiness-for-real-users)
 - **I'm adding AI:** [Compare models](#compare-two-models) · [Inspect an AI answer and its sources](#inspect-an-ai-answer-and-its-sources) · [Understand an agent's access](#understand-an-agents-access) · [Evaluate an AI feature](#evaluate-an-ai-feature)
 
 ## I'm starting
@@ -117,6 +117,12 @@ Remove secrets and private information from error text. [When stuck](../guides/w
 Check the handoff against the project; a summary can carry old mistakes forward. [Agent context](../guides/agent-context.md)
 
 ## I'm preparing to share
+
+### Estimate a busy month
+
+> For [project], help me count usage per visit, expected monthly visitors, peak traffic, retries and stored data. Use [my pricing notes] and label unknown costs. Show the arithmetic for an ordinary month and a busy one. Which controls actually stop spending? Don't activate any services.
+
+[Practice with fictional prices](../guides/project-costs.md)
 
 ### Choose where to publish
 

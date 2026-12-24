@@ -4,6 +4,8 @@ You've seen a chatbot answer a question. What does the application actually send
 
 **What you'll learn:** where the question, instructions, retrieved descriptions, model response and API key fit. The example uses JavaScript in a local terminal and a currently supported long-term support (LTS) version of Node.js. It is a teaching script, not a public web server.
 
+[New to JSON? Follow a park listing first.](reading-code.md#what-the-two-computers-send-each-other)
+
 ## First, read the request
 
 Imagine the visitor asks, "Which park has drinking water?" The application first finds a matching fictional description, then prepares two pieces:

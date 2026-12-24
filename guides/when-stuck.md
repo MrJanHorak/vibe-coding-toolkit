@@ -6,6 +6,8 @@ Before changing anything else, preserve the current state if it is useful and id
 
 Need to inspect a layout or find a browser error? The [browser developer tools guide](browser-developer-tools.md) shows where to look and what to avoid sharing.
 
+[Start with the first useful line of an error](reading-errors.md) if the message itself is the blocker.
+
 ## Start with one observation
 
 Write a short report:

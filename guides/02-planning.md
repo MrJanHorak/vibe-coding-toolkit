@@ -4,6 +4,8 @@
 
 Start with a person and one useful outcome: *A freelance designer wants to see which invoices still need follow-up without opening a spreadsheet and checking every row.* That's enough to discuss a first version. Sending reminders and accepting payments can stay out of scope. Non-goals give you a reason to reject additions that might be useful someday but make this version harder to finish and verify.
 
+[Try validating the idea and estimating a busy month](project-costs.md) before committing to a paid service.
+
 ## Build one thing all the way through
 
 A **vertical slice** is a narrow action that works through all the parts it needs. In the [invoice tracker](../examples/invoice-tracker.md), a signed-in test user can create one invoice and find it again after reloading. The slice needs a form, a trusted place to apply the rules, a way to save data, and a way to view the result. It does not need a dashboard with charts, a settings area, or a payment integration.

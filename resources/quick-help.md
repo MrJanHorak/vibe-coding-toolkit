@@ -4,6 +4,9 @@ Think of this page as a trail map, not another chapter to finish. Pick the quest
 
 | I am thinking... | Try this first | Go deeper |
 |---|---|---|
+| “The console is bright red.” | [Read the first useful line](../guides/reading-errors.md) | [Practice five repairs](../guides/debugging-playground.md) |
+| “What do these braces mean?” | [Follow a JSON response](../guides/reading-code.md) | [See an API request](../guides/ai-api-example.md) |
+| “Can I afford to run it?” | [Price a busy month](../guides/project-costs.md) | [Try a move](../guides/before-you-commit.md) |
 | “I have an idea, but don't know where to start.” | Name one user, one problem and one small outcome. | [Planning](../guides/02-planning.md) · [First project](../guides/first-project.md) |
 | “I need to ask the agent for a change.” | State the outcome, boundaries and how you will check it. | [Reusable prompts](quick-prompts.md) · [Templates](../templates/README.md) |
 | “The agent keeps making the same mistake.” | Check the actual error, active folder and recent changes before guessing why. | [When stuck](../guides/when-stuck.md) · [Context](../guides/agent-context.md) |
