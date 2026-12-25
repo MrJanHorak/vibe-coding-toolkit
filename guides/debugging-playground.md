@@ -11,3 +11,5 @@ You have two hints and a walkthrough for each repair. Use them as you need them.
 **Try it without the menu.** In a practice copy of [the real shortlist](park-shortlist.md), find the key used to read and write choices. Explain why the last repair worked before opening the code beside a friend.
 
 [Reading errors](reading-errors.md) · [Developer tools](browser-developer-tools.md) · [Return to verification](06-verification.md)
+
+**Next:** [Make a page remember a choice](park-shortlist.md).

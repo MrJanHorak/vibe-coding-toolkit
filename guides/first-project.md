@@ -65,6 +65,37 @@ Read the page against the plan. Resize the browser to a narrow window. Use Tab t
 
 Look at the files. You don't need to understand every line, but you should be able to ask why a file exists. A surprise login package or remote tracking script isn't part of the task. Ask about it before accepting it.
 
+### Read one park, line by line
+
+You're allowed to look under the hood. Here's one listing from the starter page, spread over four lines so it's easier to read. If an agent built yours, the tags may differ, but look for the same pattern.
+
+```html
+<article>
+  <h2>Maple Meadow</h2>
+  <p>A fenced play area and drinking water.</p>
+</article>
+```
+
+| What you see | What it tells the browser |
+|---|---|
+| `<article>` | A self-contained item starts here. |
+| `<h2>` … `</h2>` | This text is a heading, one level below the page title in `<h1>`. |
+| `<p>` … `</p>` | This text is a paragraph. |
+| `</article>` | The item ends here. The slash means “close.” |
+
+Most tags come in pairs like this, one to open and one to close, with the content in between. The indentation is there for people; the browser doesn't need it. Near the top of the file, the line that starts with `article {` is **CSS**. It draws the border around every park, which is why one line can change all three cards.
+
+**Predict first.** What would happen if you deleted `</h2>` after Maple Meadow? Write down your guess, try it, save and reload. Then undo the edit, save and reload again.
+
+<details>
+<summary>What you should see</summary>
+
+The description becomes large and bold like the heading. Without the closing tag, the browser treats the paragraph as part of the heading. It doesn't show an error; it does its best and carries on. That's one reason to look at the page as well as the code.
+
+</details>
+
+Curious about the code that makes a page *do* something? [Read a little JavaScript and JSON](reading-code.md) after you finish this project.
+
 If you're using Git, create a repository in the practice folder or create one on GitHub and follow its instructions to work on a branch. Check `git status`, then use your editor's source-control view or `git diff` and `git diff --staged` to review tracked changes. **New untracked files do not appear in ordinary `git diff`**: open them directly and check status. Commit only the files you have reviewed. A commit records a snapshot; it doesn't demonstrate that the page works. GitHub's [Hello World exercise](https://docs.github.com/en/get-started/start-your-journey/hello-world) walks through a browser-based branch and pull request if Git is new to you.
 
 ## 4. Make a change and practice recovery
@@ -82,7 +113,7 @@ Then try the drill:
 2. **Restore it.** For local files, make a *new copy* of `park-guide-saved` named `park-guide-recovered`, then open its `index.html`. In a builder, restore your named version in the practice project. Keep the saved copy or version available until you've checked the result.
 3. **Check again.** Reload the recovered page and look for all three names and descriptions and both notices. Compare the result with your plan.
 
-If you already use Git, a reviewed commit can be another recovery point. Check `git status` and review files before committing; use the [Git guide](git-and-diffs.md) to review exactly what changed. Avoid commands that discard all changes unless you know exactly what they will affect.
+If you already use Git, a reviewed commit can be another recovery point. Check `git status` and review files before committing; use the [Git guide](git-and-diffs.md) to review exactly what changed and to [get back to a version that worked](git-and-diffs.md#getting-back-to-a-version-that-worked). Avoid commands that discard all changes unless you know exactly what they will affect.
 
 Write down what failed, what you restored, and what passed afterward. Note anything you didn't check. This drill restores files for a static page. A saved code version doesn't restore data in an external database.
 
@@ -111,4 +142,4 @@ A public URL makes the example reachable, not verified or ready to collect data.
 
 </details>
 
-**Next:** Try the optional [park shortlist](park-shortlist.md) to remember one choice in your browser, visit [when you get stuck](when-stuck.md), or return to [planning](02-planning.md).
+**Next:** [Read a little code](reading-code.md), then try the [park repair shop](debugging-playground.md) and the [park shortlist](park-shortlist.md). You can also visit [when you get stuck](when-stuck.md) or return to [planning](02-planning.md).

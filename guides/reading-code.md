@@ -67,3 +67,5 @@ You get `null`. Zero would be an actual count. And `"false"` is text, which Java
 </details>
 
 [MDN on JSON](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting/JSON) · [Read a real API example](ai-api-example.md) · [Read an error](reading-errors.md) · [Return to foundations](01-foundations.md)
+
+**Next:** [Fix five things in the park repair shop](debugging-playground.md).
