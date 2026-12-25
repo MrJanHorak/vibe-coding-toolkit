@@ -15,7 +15,7 @@ Your browser is often the **client**: it asks for something. A web server receiv
 **A private invoice:** Your browser sends a request to an application service. Trusted server-side logic verifies identity, checks permission and validates the input; the application may read or write a database before responding. If a managed backend is used instead, its data API and correctly configured access policies can perform those duties. The browser can help with usability, but cannot be the only guard for private data.
 
 ```mermaid
-flowchart LR
+flowchart TD
     Browser["Browser sends request"] --> Server["Server checks and responds"]
     Server --> Data["Database when needed"]
     Data --> Server

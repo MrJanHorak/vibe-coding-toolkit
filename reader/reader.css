@@ -32,8 +32,10 @@ input {background:transparent; border:none; font:inherit; color:inherit; width:0
 .matches {position:absolute; right:0; top:105%; z-index:2; background:white; width:min(90vw,26rem);
   max-height:55vh; overflow:auto; border:1px solid var(--rule); padding:1rem; box-shadow:0 10px 24px #122d291a}
 .search:not(:focus-within) .matches,.matches:has(#results[hidden]) {display:none}
-#results a,#directory a {display:block; padding:.5em 0; text-decoration:none}
-#results a:hover,#directory a:hover {text-decoration:underline}
+#results a {display:block; padding:.5em 0; text-decoration:none}
+#results a:hover {text-decoration:underline}
+#directory ul {margin:0 0 1.2em; padding-left:1.4em; max-width:46rem}
+#directory li {margin:.5em 0}
 footer {border-top:1px solid var(--pine); margin-top:3rem; padding-bottom:3rem}
 footer span {margin-left:auto}
 .hero,.contents,.workshop {display:grid; align-items:center; gap:6%}
@@ -57,6 +59,15 @@ figcaption {text-align:center; font-style:italic; color:var(--muted); font-size:
 aside {padding-left:12%; border-left:1px solid var(--rule)}
 aside h2 {font-style:italic}
 aside li {margin-bottom:.75em}
+.welcome {font-size:1.12em; line-height:1.6}
+.welcome > * {max-width:36em; margin-inline:auto}
+.welcome p:last-child {margin-bottom:0; font-style:italic}
+.path ol {margin:0; padding:0; list-style:none; counter-reset:step}
+.path ol li {counter-increment:step; border-top:1px solid var(--rule); padding:.85em 0 .85em 2.6rem; position:relative}
+.path ol li::before {content:counter(step); position:absolute; left:0; color:var(--rust); font:500 1rem/2 var(--sans)}
+.path ol a {font-size:1.25rem}
+.path ol p {margin:.25em 0 0}
+.path aside li {padding-left:1.1em; border-left:2px solid var(--rust); line-height:1.35}
 .workshop {grid-template-columns:36fr 58fr}
 .workshop p {max-width:44ch}
 .book {border:0; padding-bottom:0; max-width:60ch}
@@ -73,6 +84,13 @@ article h3,article h4 {margin-top:1.5em}
 article img {margin:1.7rem auto}
 article ul,article ol {padding-left:1.4em}
 article li {margin:.45em 0}
+article li.task {list-style:none; margin-left:-1.4em}
+.task label {display:flex; align-items:baseline; gap:.7em; cursor:pointer}
+.task input {flex:none; width:1.15em; height:1.15em; margin:0; accent-color:var(--pine); transform:translateY(.18em)}
+.task input:checked + span {color:var(--muted)}
+.ticks {font:.95rem/1.5 var(--sans); color:var(--muted)}
+button {font:inherit; color:var(--pine); background:none; border:1px solid var(--rule); padding:.4em .8em; cursor:pointer}
+button:hover {color:var(--rust)}
 blockquote {margin:1.6em 0; padding:.1em 0 .1em 1.2em; border-left:3px solid var(--rust)}
 blockquote p:last-child {margin:0}
 .scroll,pre {overflow:auto; margin:1.5em 0}
@@ -82,7 +100,7 @@ th,code,pre {background:var(--wash)}
 code {font-size:.86em}
 pre {padding:1rem; font-size:1rem; line-height:1.55}
 pre code {font-size:inherit}
-.mermaid {text-align:center; background:white}
+.diagram {text-align:center; background:white}
 .outline {font: .91rem/1.45 var(--sans); border-block:1px solid var(--rule)}
 .outline a {display:block; padding:.4em 0; text-decoration:none}
 .outline a:hover {text-decoration:underline}
@@ -112,6 +130,7 @@ pre code {font-size:inherit}
   footer span {width:100%}
 }
 @media print {
+  .ticks {display:none}
   .masthead,footer,.skip,.outline {display:none}
   body {background:white; font-size:11pt}
   main,article {max-width:none; width:100%}

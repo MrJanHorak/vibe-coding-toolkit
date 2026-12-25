@@ -30,7 +30,7 @@ There's no prize for spending two hours looking for a missing comma, either. Whe
 In a typical web app, the **frontend** is the part the user interacts with. It collects the form values and displays a result. The **backend** handles the request and applies rules: does this person have permission, and are these values acceptable? A **database** gives the app somewhere to keep records beyond the life of a page. An **API** is an interface with agreed inputs and outputs; here the browser uses it to ask the app to create an invoice.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Browser: submit form"] --> B["API: receive request"]
     B --> C{"Signed in, allowed, and valid?"}
     C -->|No| D["Return an error; do not save"]

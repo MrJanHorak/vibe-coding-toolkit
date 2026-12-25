@@ -29,7 +29,7 @@ A filter may still be better for a question with a definite yes/no answer, such 
 ## Follow a question through the app
 
 ```mermaid
-flowchart LR
+flowchart TD
     Visitor["Visitor asks"] --> App["App checks and prepares request"]
     App --> Model["AI model responds"]
     App --> Sources["Allowed park descriptions"]

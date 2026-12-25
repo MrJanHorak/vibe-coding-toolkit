@@ -39,7 +39,7 @@ If the agent keeps adding new ways to do the same job, [follow one video through
 Git tracks versions of source files. A **branch** gives a change its own line of work. A **commit** records a snapshot of the tracked project. It includes the changes you staged, not every change sitting on your computer. A **diff** shows what differs between two states, such as the branch and its base. A **pull request** is the place to propose bringing those changes together; opening one doesn't merge anything.
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["Read the requirement"] --> B["Work on a branch"]
     B --> C["Inspect the change"]
     C --> D["Run the planned checks"]
