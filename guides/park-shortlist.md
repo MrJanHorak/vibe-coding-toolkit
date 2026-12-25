@@ -67,4 +67,6 @@ A button change shows the interface updated; reload tests whether this browser r
 
 **Further reading:** [MDN: localStorage](https://developer.mozilla.org/en-US/docs/Web/API/Window/localStorage) explains browser storage and its limitations. The [Node.js HTTP documentation](https://nodejs.org/api/http.html) describes the server API used by this practice example.
 
+**Next:** [Build something that matters to you](your-own-project.md).
+
 **Return to:** [First practical project](first-project.md) · [Localhost and deployment](localhost-and-deployment.md) · [When you get stuck](when-stuck.md).

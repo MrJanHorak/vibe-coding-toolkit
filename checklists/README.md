@@ -22,7 +22,7 @@ Each item is a question you should be able to answer "yes" to, with a link to th
 
 ### Every time I ask for a change
 - [ ] Am I asking for **one** change, not five? → [Workflow](../guides/05-workflow.md#when-the-helper-adds-a-whole-new-room)
-- [ ] Did I save a version I can go back to (a Git commit or a named version in my builder) before the change? → [First project](../guides/first-project.md#4-make-a-change-and-practice-recovery)
+- [ ] Did I save a version I can go back to (a Git commit or a named version in my builder) before the change? → [First project](../guides/first-project.md#4-make-a-change-and-practice-recovery), [Getting back with Git](../guides/git-and-diffs.md#getting-back-to-a-version-that-worked)
 - [ ] After the change, did I try it myself instead of trusting "Done!"? → [Is the whole job done?](../guides/06-verification.md#is-the-whole-job-done)
 - [ ] Do I know which files changed, and does each one make sense for what I asked? → [Git and diffs](../guides/git-and-diffs.md#review-a-change-in-five-passes)
 - [ ] Did it add packages, services or permission changes I didn't ask for? If so, do I know why? → [Workflow](../guides/05-workflow.md#instructions-are-not-permissions)
@@ -35,7 +35,7 @@ Each item is a question you should be able to answer "yes" to, with a link to th
 - [ ] Can I reach and use every button and link with only the keyboard, and see where I am? → [Release](../guides/08-release.md#make-the-important-states-understandable)
 
 ### Housekeeping
-- [ ] Are there any passwords or API keys in my code, screenshots or chat? If so, have I cancelled and replaced them? → [If you expose a credential](../guides/07-security.md#if-you-expose-a-credential)
+- [ ] Are my code, screenshots and chats free of passwords and API keys, and have I cancelled and replaced any that slipped in? → [If you expose a credential](../guides/07-security.md#if-you-expose-a-credential)
 - [ ] Are my decisions written in a file (a plan, README or AGENTS.md), not just in the chat? → [Agent context](../guides/agent-context.md)
 
 ---

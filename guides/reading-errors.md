@@ -6,13 +6,13 @@ Imagine you clicked **Show next park** and got this in the [browser console](bro
 
 ```text
 TypeError: Cannot read properties of undefined (reading 'name')
-    at showPark (app.js:12:19)
+    at showPark (app.js:12:23)
     at nextPark (app.js:27:3)
 ```
 
-The first line tells us JavaScript tried to read `name` from a missing value. The lines below it form a **stack trace**, a record of which functions led us here. Start with the first location in your own code. Open `app.js`, line 12, column 19. The next line tells you who called `showPark`.
+The first line tells us JavaScript tried to read `name` from a missing value. The lines below it form a **stack trace**, a record of which functions led us here. Start with the first location in your own code. Open `app.js` and go to line 12, column 23. The column counts characters from the left, including the spaces that indent the line. The next line tells you who called `showPark`.
 
-Suppose line 12 reads `return parks[index].name;`. There are three parks. It works until you ask for the one after Oak Grove.
+Suppose line 12 reads `return parks[index].name;`, indented by two spaces. Column 23 is where `name` begins, the piece JavaScript was trying to read. There are three parks. It works until you ask for the one after Oak Grove.
 
 **Stop here.** Which two values would you inspect? What should the button do at the end of the list?
 

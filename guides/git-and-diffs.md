@@ -80,6 +80,50 @@ The exact Git setup and sign-in depend on your system and remote. If a command p
 
 A PR diff compares branches, and its content can change if new commits are pushed or the base changes. Before approving or merging, make sure you're reviewing the intended current changes. A green check shows that a particular check passed; inspect what it actually tested.
 
+## Getting back to a version that worked
+
+A saved version only helps if you know how to get back to it. Practice this once while nothing important is broken.
+
+Start by looking. These two commands don't change any files:
+
+```text
+git status
+git log --oneline
+```
+
+`git status` tells you whether you have work that isn't committed yet. `git log --oneline` lists your commits, newest first, each with a short ID. If the list fills the screen, press **q** to leave it. Yours will have different IDs:
+
+```text
+c4d5e6f Remove a park
+a1b2c3d Clarify fictional park notice
+```
+
+Then pick the row that matches what happened:
+
+| What happened | Command | What it does |
+|---|---|---|
+| You staged a file by mistake | `git restore --staged index.html` | Unstages the file. Your edit stays in the file. |
+| A commit broke something | `git revert --no-edit c4d5e6f` | Adds a new commit that undoes that one. The history stays, so you can change your mind. |
+| You want one file as it was in an older commit | `git restore --source=a1b2c3d index.html` | Replaces your current copy with the older one. Review it with `git diff`, then commit it. |
+| You haven't staged or committed an edit and want to throw it away | `git restore index.html` | Puts back the last saved version. **Git can't bring the discarded edit back.** |
+
+If you're not sure which row you're in, commit your work or copy the whole folder first. Then a wrong guess costs you very little.
+
+- **If a revert stops with a conflict**, later work touched the same lines. `git revert --abort` puts things back as they were before you started. Then ask for help with that one file.
+- **Be careful with `git reset --hard` and `git clean`.** Both can permanently delete work you haven't committed. If an agent suggests either one, ask it exactly what would be lost and whether `git revert` would do the job.
+- **Prefer buttons?** A merged pull request on GitHub usually has a **Revert** button that opens a new pull request undoing it.
+
+Git brings back files. It doesn't bring back records in a database, and a published site doesn't change until you deploy again. [Chapter 8](08-release.md#plan-two-ways-back) covers both.
+
+**Try it.** In a practice repository with your park page committed, delete River Walk and commit that change. Use `git log --oneline` to find the commit and revert it, then reload the page. Are all three parks back? Before you check, predict how many commits the log will show.
+
+<details>
+<summary>Check your prediction</summary>
+
+All three parks return, and the log is two commits longer than when you started: one that removed River Walk and one that undid it. Reverting didn't erase the mistake. It recorded the repair.
+
+</details>
+
 ## Try it: would you accept this change?
 
 The request is “Improve the fictional notice.” The PR shows:
@@ -100,6 +144,6 @@ The notice text and styling fit the request. The login and permission changes ar
 
 </details>
 
-**Further reading:** [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow), [reviewing changes in pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests), and [Git diff documentation](https://git-scm.com/docs/git-diff).
+**Further reading:** [GitHub flow](https://docs.github.com/en/get-started/using-github/github-flow), [reviewing changes in pull requests](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests), [Git diff documentation](https://git-scm.com/docs/git-diff), and [Git's guide to reset, restore and revert](https://git-scm.com/docs/git#_reset_restore_and_revert).
 
 **Return to:** [Agent workflow](05-workflow.md) · [First project](first-project.md) · [When you get stuck](when-stuck.md).

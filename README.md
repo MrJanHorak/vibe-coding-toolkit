@@ -12,6 +12,8 @@ Welcome. I'm glad you're here.
 
 **[Choose a starting point](#start-here)** · [See the journey](resources/learning-journey.md) · [Find a prompt](resources/quick-prompts.md)
 
+**[Open the reading edition](https://mrjanhorak.github.io/vibe-coding-toolkit/)** for search, a starter download and easier reading on a phone.
+
 A powerful tool makes work possible, but you still need to choose the right tool and understand the job. A jackhammer might put a picture on a wall, but the wall might not appreciate it. Planning gives your tools a useful job to do.
 
 ![A person holds a jackhammer beside a small framed picture; a regular hammer rests nearby.](assets/jackhammer-picture.webp)
@@ -32,7 +34,7 @@ Keep these in mind as you choose a path. Individual guides add specific precauti
 
 ## Start here
 
-- **New and ready to try something?** Begin with the [first project](guides/first-project.md): plan and check a small, fictional dog park page. The project links to [tool choices](guides/choosing-an-agent-tool.md) when you need them; you can also start with the included files without an agent.
+- **New and ready to try something?** Begin with the [first project](guides/first-project.md): plan and check a small, fictional dog park page. The project links to [tool choices](guides/choosing-an-agent-tool.md) when you need them; you can also start with the included files without an agent. From there, [read a little code](guides/reading-code.md), fix five things in the [park repair shop](guides/debugging-playground.md), make a page [remember a choice](guides/park-shortlist.md) and then [build your own idea](guides/your-own-project.md).
 - **Prefer to understand the ideas first?** Read [foundations](guides/01-foundations.md) and [planning](guides/02-planning.md), then try the first project when you're ready.
 - **Already building and stuck?** Start with [when you and the agent get stuck](guides/when-stuck.md) or [quick help](resources/quick-help.md).
 - **Getting ready for real users?** Work through [security](guides/07-security.md), [release](guides/08-release.md) and [maintenance](guides/maintenance.md), then the [checklists](checklists/README.md).
@@ -101,7 +103,7 @@ Use the [learning journey map](resources/learning-journey.md) to keep track of w
 - [It works. So why would I change it?](guides/technical-debt.md) Trace a video upload and decide what is safe to clean up.
 
 - [When you and the agent get stuck](guides/when-stuck.md)
-- [Learn Git and review a diff](guides/git-and-diffs.md)
+- [Learn Git and review a diff](guides/git-and-diffs.md) · [Get back to a version that worked](guides/git-and-diffs.md#getting-back-to-a-version-that-worked)
 - [Inspect a page with browser developer tools](guides/browser-developer-tools.md)
 - [Understand common app security failures](guides/common-app-security.md): learn where checks belong and practice with fictional examples.
 - [Testing and debugging](guides/06-verification.md)
@@ -152,7 +154,7 @@ Use the first project as a hands-on lab and the capstone as a paper review in cl
 
 ## About this toolkit
 
-Written and maintained by Jan Horak. I started from a Gemini Deep Research report, then rewrote, corrected and expanded it, checking claims against primary sources where I could. See the [research review](resources/research-review.md) for scope and limitations, [CONTRIBUTING](CONTRIBUTING.md) to suggest changes, and the [development plan](PLAN.md) for what's in progress.
+Written and maintained by Jan Horak. I started from a Gemini Deep Research report, then rewrote, corrected and expanded it, checking claims against primary sources where I could. I used AI assistants along the way to help draft, edit and review the pages and code. The decisions are mine, and so are any mistakes still in here. See the [research review](resources/research-review.md) for scope and limitations, [CONTRIBUTING](CONTRIBUTING.md) to suggest changes, and the [development plan](PLAN.md) for what's in progress.
 
 ## License and reuse
 

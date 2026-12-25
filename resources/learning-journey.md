@@ -21,14 +21,18 @@ flowchart TD
 
 [I have an idea](../guides/02-planning.md) · [I want to build](../guides/first-project.md) · [Something broke](../guides/when-stuck.md) · [I want to share](../guides/08-release.md)
 
-In words: plan a small outcome, build or inspect the first page, review a change, optionally try the local shortlist, and decide whether sharing is appropriate. You can revisit earlier stops whenever you need them.
+In words: there are four ways in. If you have an idea, plan one outcome and then try the park page. If you just want to build, go straight to the park page. If something broke, start by reading the error. Those three meet when you review and recover a change, then lead to a project of your own and a decision about sharing it. If you already have something to share, go straight to that decision. You can revisit earlier stops whenever you need them.
+
+**New to code?** Try these in order: [first project](../guides/first-project.md) → [reading code](../guides/reading-code.md) → [park repair shop](../guides/debugging-playground.md) → [park shortlist](../guides/park-shortlist.md) → [your own project](../guides/your-own-project.md). Pick up [reading errors](../guides/reading-errors.md) whenever something turns red.
 
 | When you're ready to... | Try this | Keep a small note |
 |---|---|---|
 | Explain one action through an app | [Foundations](../guides/01-foundations.md) | A sketch or paragraph: what each part does and what you don't yet know. |
 | Decide what to build | [Planning](../guides/02-planning.md) | One user outcome, scope and an observable check. |
 | Build or inspect a static page | [First project](../guides/first-project.md) | Which page and files you opened and what you checked. |
-| Review and recover a change | The recovery drill in the first project; [Git and diffs](../guides/git-and-diffs.md) if useful | What changed, what failed and how you confirmed recovery. |
+| Read a little code | [Reading code](../guides/reading-code.md) | One line you can explain now that you couldn't before. |
+| Find and fix a fault | [Park repair shop](../guides/debugging-playground.md) and [reading errors](../guides/reading-errors.md) | What you predicted, what you saw and why the repair worked. |
+| Review and recover a change | The recovery drill in the first project; [Git and diffs](../guides/git-and-diffs.md) and [getting back to a version that worked](../guides/git-and-diffs.md#getting-back-to-a-version-that-worked) if useful | What changed, what failed and how you confirmed recovery. |
 | Remember a choice on one device | [Park shortlist](../guides/park-shortlist.md) | What happened after reload, and what isn't shared. |
 | Make a sharing decision | [Security](../guides/07-security.md), [release](../guides/08-release.md) and the [capstone](../examples/invoice-tracker-capstone.md) | Your decision, evidence and unanswered questions. |
 
