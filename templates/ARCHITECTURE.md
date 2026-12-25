@@ -23,7 +23,7 @@ Imagine your first fictional dog park guide is a static page: visitors read thre
 **One visitor action:** Someone opens the page in a browser.
 
 ```mermaid
-flowchart LR
+flowchart TD
     Visitor["Visitor's browser"] -->|Requests page| Host["Static file host"]
     Host -->|Returns HTML and CSS| Visitor
 ```

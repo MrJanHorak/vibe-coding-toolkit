@@ -12,7 +12,8 @@ from book import build_book
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / '_site'
 WEB = ROOT / 'reader'
-DOCS = [ROOT / p for p in ('README.md', 'LICENSES.md', 'CONTRIBUTING.md', 'PLAN.md')]
+REPO = 'https://github.com/MrJanHorak/vibe-coding-toolkit'
+DOCS = [ROOT / p for p in ('README.md', 'LICENSES.md', 'CONTRIBUTING.md')]
 for folder in ('guides', 'examples', 'templates', 'checklists', 'resources'):
     DOCS.extend(sorted((ROOT / folder).glob('*.md')))
 
@@ -21,14 +22,47 @@ def slug(text, separator):
     return re.sub(r'[^\w -]', '', text.lower()).replace(' ', '-')
 
 
+def tasks(body):
+    """Turn '- [ ]' items into real checkboxes. reader.js remembers the ticks."""
+    body = re.sub(r'<li>\s*(?:<p>)?\[ \] (.*?)(?:</p>)?\s*</li>',
+                          r'<li class="task"><label><input type="checkbox"> <span>\1</span></label></li>',
+                          body, flags=re.S)
+    if '[ ] ' in re.sub(r'<code.*?</code>', '', body, flags=re.S):
+        raise ValueError('A checklist item was not turned into a checkbox')
+    return body
+
+
+def section(source, heading):
+    """Return the Markdown under one '## ' heading."""
+    return source.split(f'\n## {heading}\n', 1)[1].split('\n## ', 1)[0]
+
+
+def home_parts():
+    """The home page borrows its words from the README, so they are written once."""
+    readme = (ROOT / 'README.md').read_text(encoding='utf8')
+    welcome = readme.split('\n', 1)[1].split('**[Choose', 1)[0]
+    rules = re.findall(r'(?m)^- \*\*(.+?)\*\*', section(readme, 'Ground rules'))
+    listing = section(readme, 'Everything in the toolkit').split('</summary>', 1)[1].split('</details>', 1)[0]
+    groups = ''
+    for group in listing.split('\n### ')[1:]:
+        name, _, items = group.partition('\n')
+        groups += f'<details><summary>{escape(name)}</summary>{render(items.strip())}</details>'
+    if not (welcome.strip() and rules and groups):
+        raise ValueError('The README sections used by the home page have moved')
+    return {'@@welcome': render(welcome.strip()).replace("'", '’'),
+            '@@rules': ''.join(f'<li>{escape(rule)}</li>' for rule in rules),
+            '@@directory': groups}
+
+
 def render(source):
     source = source.replace('<details>', '<details markdown="1">')
     source = re.sub(r'(?m)^(#{1,6} .+)\n(?=[-*] )', r'\1\n\n', source)
     body = markdown.markdown(source, extensions=['extra', 'sane_lists', 'toc'],
                              extension_configs={'toc': {'slugify': slug}})
     body = re.sub(r'href="(?!https?:)([^"#]+)\.md(?=["#])', r'href="\1.html', body)
+    body = tasks(body)
     body = re.sub(r'<pre><code class="language-mermaid">(.*?)</code></pre>',
-                  r'<pre class="mermaid">\1</pre>', body, flags=re.S)
+                  r'<pre class="diagram">\1</pre>', body, flags=re.S)
     body = re.sub(r'<table>.*?</table>', r'<div class="scroll" tabindex="0">\g<0></div>', body, flags=re.S)
     return body.replace('<img ', '<img loading="lazy" ')
 
@@ -102,6 +136,10 @@ def build():
         for name in re.findall(r'assets/([\w.-]+\.(?:webp|png))', source):
             shutil.copyfile(ROOT / 'assets' / name, OUT / 'assets' / name)
         title = source.splitlines()[0].lstrip('# ')
+        if file == ROOT / 'README.md':
+            # Readers are already in the reading edition. The editorial plan stays on GitHub.
+            source = re.sub(r'(?m)^\*\*\[Open the reading edition\].*\n\n?', '', source)
+            source = source.replace('(PLAN.md)', f'({REPO}/blob/main/PLAN.md)')
         if file.name == 'first-project.md':
             # The reader offers a smaller archive than the repository download.
             start = source.index('The [starter HTML]')
@@ -132,7 +170,9 @@ def build():
         f'<span>{escape(title.partition(". ")[2])}</span></a></li>'
         for path, title, _ in entries if re.match(r'guides/(0\d)-', path))
     home = (WEB / 'home.html').read_text(encoding='utf8')
-    page(Path('index.html'), 'Start here', home.replace('@@chapters', chapters))
+    for token, html in {**home_parts(), '@@chapters': chapters}.items():
+        home = home.replace(token, html)
+    page(Path('index.html'), 'Start here', home)
     build_book(OUT / 'park-workshop.epub')
     validate()
 

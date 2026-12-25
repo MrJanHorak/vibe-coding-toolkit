@@ -65,16 +65,18 @@ Use the [learning journey map](resources/learning-journey.md) to keep track of w
 
 - [First practical project: a community dog park guide](guides/first-project.md): plan and check a small page.
 - [Next project: remember a park on one device](guides/park-shortlist.md): practice a small interactive feature.
+- [Build something that matters to you](guides/your-own-project.md): plan, build and demonstrate your own idea.
 - [Choose and start an AI coding tool](guides/choosing-an-agent-tool.md)
 - [Your first few minutes in a terminal](guides/terminal-basics.md)
 - [What is an IDE, and which editor should I use?](guides/editors-and-ides.md)
 
 ### Understand the pieces
 
-- [Read code and JSON](guides/reading-code.md) · [Make sense of an error](guides/reading-errors.md)
+- [Read code and JSON](guides/reading-code.md)
+- [Make sense of an error](guides/reading-errors.md)
 - [Follow a domain name through DNS and HTTPS](guides/internet.md)
-- [Test an idea and estimate a monthly bill](guides/project-costs.md) · [Understand dependencies and try an export](guides/before-you-commit.md)
-
+- [Test an idea and estimate a monthly bill](guides/project-costs.md)
+- [Understand dependencies and try an export](guides/before-you-commit.md)
 - [What is a server?](guides/what-is-a-server.md)
 - [Compare frameworks and libraries](guides/frameworks-and-libraries.md): understand React, Next.js, Django and other options.
 - [Understand localhost, previews and deployment](guides/localhost-and-deployment.md)
@@ -90,8 +92,9 @@ Use the [learning journey map](resources/learning-journey.md) to keep track of w
 
 ### Plan and work with your agent
 
-- [Skills, tools and MCP](guides/skills-and-tools.md) · [Working with parallel agents](guides/parallel-agents.md)
-
+- [Reusable prompts](resources/quick-prompts.md)
+- [Skills, tools and MCP](guides/skills-and-tools.md)
+- [Working with parallel agents](guides/parallel-agents.md)
 - [How to use the templates](templates/README.md): choose a document and check whether your draft is useful.
 - Templates: [initial prompt](templates/INITIAL_PROMPT.md), [product requirements](templates/PRD.md), [agent instructions](templates/AGENTS.md), [implementation plan](templates/PLAN.md), [architecture and decisions](templates/ARCHITECTURE.md), [data model](templates/DATA_MODEL.md), [design brief](templates/DESIGN.md)
 - [Set up AGENTS.md and troubleshoot context](guides/agent-context.md)
@@ -99,11 +102,11 @@ Use the [learning journey map](resources/learning-journey.md) to keep track of w
 ### Review and troubleshoot
 
 - [The park repair shop](guides/debugging-playground.md) gives you five broken features, hints and a way to check each repair.
-
 - [It works. So why would I change it?](guides/technical-debt.md) Trace a video upload and decide what is safe to clean up.
-
 - [When you and the agent get stuck](guides/when-stuck.md)
-- [Learn Git and review a diff](guides/git-and-diffs.md) · [Get back to a version that worked](guides/git-and-diffs.md#getting-back-to-a-version-that-worked)
+- [Quick help](resources/quick-help.md)
+- [Learn Git and review a diff](guides/git-and-diffs.md)
+- [Get back to a version that worked](guides/git-and-diffs.md#getting-back-to-a-version-that-worked)
 - [Inspect a page with browser developer tools](guides/browser-developer-tools.md)
 - [Understand common app security failures](guides/common-app-security.md): learn where checks belong and practice with fictional examples.
 - [Testing and debugging](guides/06-verification.md)
@@ -115,6 +118,7 @@ Use the [learning journey map](resources/learning-journey.md) to keep track of w
 - [Release, accessibility and recovery](guides/08-release.md)
 - [After launch: looking after your project](guides/maintenance.md)
 - [Checklists](checklists/README.md)
+- [Checklist for an AI feature](checklists/ai-feature.md)
 
 ### Go deeper (intermediate)
 

@@ -5,16 +5,28 @@ function assert(v,label){if(!v)throw Error(label)}
 function go(p){return new Promise(r=>{frame.onload=()=>r(frame.contentDocument);frame.src=p})}
 (async()=>{for(let w of [375,1240]){
 frame.width=w;
-for(let p of ['index.html','guides/reading-code.html','guides/project-costs.html','guides/first-project.html','examples/debug-lab/index.html']){
+for(let p of ['index.html','checklists/README.html','guides/reading-code.html','guides/project-costs.html','guides/first-project.html','examples/debug-lab/index.html']){
 let d=await go(p),q=s=>d.querySelector(s);
 assert(d.documentElement.scrollWidth<=w,p+' exceeds '+w);
 if(p==='index.html'){
   assert(q('.hero img').naturalWidth>0,'hero');
   assert(d.querySelectorAll('.chapters li a').length===8,'contents');
+  assert(d.querySelectorAll('.path ol li').length===5,'learning order');
+  assert(d.querySelectorAll('#directory details').length>5,'directory groups');
+  assert(q('.welcome').innerText.includes('Jan Horak'),'welcome');
   q('input').focus();q('input').value='JSON';q('input').dispatchEvent(new Event('input'));
   assert(q('#results').innerText.includes('Reading code') && q('#results').offsetWidth,'search');
   q('input').dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true}));
   assert(q('#results').hidden,'dismiss search');
+}
+if(p.includes('checklists')){
+  assert(!q('article').innerText.includes('[ ]'),'checkbox markup');
+  q('.task input').click();
+  d=await go(p);
+  assert(q('.task input').checked && !d.querySelectorAll('.task input')[1].checked,'tick remembered');
+  q('.ticks button').click();
+  d=await go(p);
+  assert(!q('.task input').checked,'ticks cleared');
 }
 if(p.includes('first-project')){
   assert(q('.outline').open===(w>=1140),'section list');
